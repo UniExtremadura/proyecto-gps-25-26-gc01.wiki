@@ -1,0 +1,1 @@
+Normas éticas y de trabajo del equipo GC01. 
