@@ -61,4 +61,12 @@ Seguidamente, se procede a mapear cada **historia de usuario** con su respectivo
 | HU29: Filtros de búsquedas en los productos | - Elección en el apartado de **Buscar** de todos los filtros que puedes introducir | Media |
 | HU30: Visualizar stock de producto antes de comprarlo | - Añadir información de disponibilidad de stock al lado del nombre del producto desplegado | Media - Baja |
 | HU31: Seleccionar número de unidades que se desea comprar | - Añadir un proceso de pago por pasos en el que se pregunte al usuario mientras está realizando la compra, el número de unidades que desea comprar | Media |
-                              
+
+# Requisitos Fuera de Alcance
+
+Los requisitos **fuera de alcance** son aquellos que, por limitaciones técnicas, falta de conocimiento o causas externas, se descartan de la fase de planificación y **no se desarrollarán inicialmente**.
+
+Todos los requisitos identificados anteriormente pueden ser desarrollados por el equipo, ya que cada miembro tiene experiencia en proyectos previos con funcionalidades a implementar muy parecidas.
+Sin embargo, se catalogan como fuera de alcance los siguientes requisitos debido a su complejidad y a la falta de experiencia específica del equipo para su desarrollo futuro:
+* Comparar estadísticas semanales para identificar anomalías.
+* Estadísticas de rendimiento de la aplicación.                              
