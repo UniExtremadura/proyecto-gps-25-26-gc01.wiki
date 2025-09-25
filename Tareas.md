@@ -12,7 +12,7 @@ En un primer momento se centrará en las entregas de **GPS**, y posteriormente s
 ---
 # Entregable 1. GPS. 
 - Fecha de entrega: Viernes 10 de octubre de 2025.
-- Total: 17 tareas. 
+- Total: 18 tareas. 
 - Esfuerzo percibido: 6/10.
 
 El objetivo de esta práctica es que los estudiantes definan la empresa, el equipo, el producto y los requisitos iniciales de un proyecto software, estableciendo además el modelo y proceso de desarrollo a seguir. También deben elaborar el product backlog, planificar las iteraciones, estimar esfuerzos, costes y tiempos, y presentar un informe documentando todo el proceso.
