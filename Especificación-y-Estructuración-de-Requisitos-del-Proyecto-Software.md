@@ -178,3 +178,18 @@ RE8: El sistema debe gestionar el merchandising
 |   └── CA54: Añadir información de disponibilidad de stock al lado del nombre del producto desplegado
 └── HU31: Seleccionar número de unidades que se desea comprar
     └── CA55: Añadir un proceso de pago por pasos en el que se pregunte al usuario mientras está realizando la compra, el número de unidades que desea comprar
+```
+
+# Importancia de la granularidad
+
+La granularidad en los requisitos define el nivel de detalle con el que se describen y permite evaluar qué está listo para diseño e implementación. Su adecuada aplicación facilita la gestión de la complejidad, mejora la comunicación entre el equipo, orienta la priorización y ayuda a identificar el nivel de criticidad de cada requisito. De este modo, se obtienen especificaciones más claras, consistentes y verificables, lo que repercute en una mejor calidad del proyecto, reducción de redundancias y soporte a la toma de decisiones.
+
+En este proyecto se identificaron tres niveles de granularidad: Alta, Media y Baja.
+
+* La granularidad alta corresponde a los requisitos épicos, obtenidos principalmente de entrevistas con el cliente y demás interesados.
+
+* A partir de ellos, se desciende al nivel de granularidad media, donde se definen las historias de usuario, que permiten concretar qué se espera de la aplicación.
+
+* Finalmente, en el nivel de granularidad baja, se identifican los criterios de aceptación, que recogen los aspectos técnicos y funcionales necesarios para verificar el cumplimiento de cada historia.
+
+Este proceso asegura trazabilidad desde la necesidad inicial hasta su validación en la implementación.
