@@ -30,37 +30,37 @@ A continuación se realizará un mapeo de **requisitos épicos** con su respecti
 Seguidamente, se procede a mapear cada **historia de usuario** con su respectivo **criterio de aceptación** e **importacia**:
 | Historia de Usuario | Criterio de Aceptación | Importancia |
 |---------------------|------------------------|-------------|
-| HU1: Visualizar contenido de compra | - Realizar un deploy en formato grid 4fr del contenido<br>- Schroll vertical para acceder a más contenido<br>- Botón para "ver menos contenido" | Media - Alta |
-| HU2: Visualizar métodos de pago | - Definir los métodos de pago que van a existir en la aplicación<br>- Utilizar APIs de terceros para configurarlas en nuestra aplicación<br>- Realizar testing de las APIs para comprobar el flujo de pagos | Media - Alta |
-| HU3: Visualizar reseñas de producto | - Insertar nuevo atributo a la tabla de productos con una lista de reseñas asociada a cada tupla<br>- Botón para añadir reseñas de un producto<br>- Mostrar las reseñas de un producto al clickarle para ver más detalles sobre él | Media - Baja |
-| HU4: Notificar al comprar | - Notificar control de errores en los inputs<br>- Personalizar las notificaciones con librerías externas para que se muestren mejor las notificaciones | Media - Baja |
-| HU5: Aplicar filtro por artista | - Elección en el apartado de **Buscar** para "filtrar por artista"<br>- Mostrar en el input de **Buscar** los nombres de todos los artistas registrados en la aplicación para mayor accesibilidad | Media - Baja |
-| HU6: Búsquedas más recientes | - Botón cerca del apartado de **Buscar** que indique "Más recientes"<br>- Guardar en las tuplas de la tabla de Usuarios el atributo **recientes** donde almacenar las busquedas recientes y se haga reset al cerrar la aplicación | Baja |
-| HU7: Filtros por género musical | - Elección en el apartado de **Buscar** para "filtrar por género"<br>- Mostrar en el input de **Buscar** los nombre de todos los géneros registrados en la aplicación<br>- Posibilidad de aplicar más de un filtro por género | Media - Baja |
-| HU8: Filtrar por ventas | - Elección en el apartado de **Buscar** para "filtrar por ventas"<br>- Crear checkbox para filtrar por "mas vendidos", "menos vendidos", "rango de precios" | Media - Baja |
-| HU9: Credenciales privadas | - Guardar la sesión creada de un usuario en Coockies o en JWT<br>- Aplicar OAUTH<br>- Almacenar en la tabla de usuarios las credenciales de cada usuario | Media - Alta |
-| HU10: Privacidad método de pago | - Guardar información relacionada a método de pago en sesión Coockies | Media - Alta |
-| HU11: Crear cuenta | - Vista dedicada a la creación de cuenta<br> - Introducir inputs habituales para crear una cuenta en cualquier aplicación | Bajo |
-| HU12: Editar datos personales | - Botón en el perfil de usuario para poder editar los datos personales | Bajo |
-| HU13: Posibilidad de eliminar cuenta | - Botón en el perfil de  usuario indicando la posibilidad de eliminar cuenta<br> - Eliminar usuario de la base de datos y toda su información | Media |
-| HU14: Asignar roles para controlar permisos | - Definir roles que participan en la aplicación<br> - Restringir accesos a ciertas partes de la aplicación o acciones en base a tu rol<br> - Añadir reglas en las bases de datos según el rol que se tenga | Media - Alta |
-| HU15: Géneros musicales al registrarte | - Desplegar todos los géneros que tiene la aplicación como modo de selección al registrarse un usuario | Media - Baja |
-| HU16: Visualizar perfil con información personalizada | - Botón en el navbar relacionado con el usuario para acceder al perfil<br> - Posibilidad de a través de un botón dentro del perfil, editar información personalizada | Media - Baja |
-| HU17: Notificar al completar acción | - Personalizar las notificaciones con librerías externas para que se muestren mejor las notificaciones | Media - Baja |
-| HU18: Notificar al actualizar catálogo productos | - Personalizar este tipo de notificaciones para llamar la atención y enviar a través de correo electrónico asociado al usuario, además de notificarlo en la aplicación | Media |
-| HU19: Notificar promociones y descuentos | - Personalizar este tipo de notificaciones para llamar la atención y enviar a través de correo electrónico asociado al usuario, además de notificarlo en la aplicación | Media |
-| HU20: Reproducir canciones dentro de la aplicación | - Crear un reproductor musical dentro de la aplicación y al seleccionar una canción, se reproduce<br> - Añadir al reproductor los iconos de pausar-reproducir-repetir-siguiente-anterior si se escucha un álbum | Media |
-| HU21: Acceder al perfil del artista desde canción/álbum | - Añadir enlace hacia artista debajo de cada título de las canciones mostradas al usuario<br>- Añadir enlace a artista en el reproductor de una canción | Media - Baja |
-| HU22: Añadir comentarios dentro de canción/álbum | - Botón en el reproductor musical para poder añadir comentarios<br> - En la descripción de la canción/álbum añadir botón para añadir comentarios | Media - Baja |
-| HU23: Interacción con el contenido sin interrupciones | - Formato sencillo de interacción con el contenido, incluyendo animaciones sencillas que se ejecuten en un instante de tiempo mínimo | Media - Baja |
-| HU24: Estadísticas de uso de la aplicación | - Recoger datos proporcionados por las APIs de los microservicios implementados para construir las estadísticas<br> - Guardar en la tabla de usuario el atributo "tiempo de uso diario" y "tiempo de uso semanal" para cada tupla y así poder hacer balances de tiempo de uso | Media |
-| HU25: Estadísticas de rendimiento de aplicación | - Aplicar software de terceros en monitorización para crear las estadísticas<br>- Usar Lansweeper API | Media - Alta |
-| HU26: Comparar estadísticas semanales para identificar anomalías | - Guardar en la base de datos de estadísticas, las estadísticas semanales para mostrarlas al administrador y remarcar anomalías | Media - Baja |
-| HU27: Recomendaciones sobre mejoras de rendimiento | - Entrenar modelo de machine learning con datos recogidos de Lansweeper y nos de recomendaciones automatizadas en base a esos datos | Media - Baja |
-| HU28: Visualizar el catálogo de productos disponibles | - Realizar un deploy en formato grid 4fr del contenido<br>- Schroll vertical para acceder a más contenido<br>- Botón para "ver menos contenido" | Media - Alta |
-| HU29: Filtros de búsquedas en los productos | - Elección en el apartado de **Buscar** de todos los filtros que puedes introducir | Media |
-| HU30: Visualizar stock de producto antes de comprarlo | - Añadir información de disponibilidad de stock al lado del nombre del producto desplegado | Media - Baja |
-| HU31: Seleccionar número de unidades que se desea comprar | - Añadir un proceso de pago por pasos en el que se pregunte al usuario mientras está realizando la compra, el número de unidades que desea comprar | Media |
+| HU1: Visualizar contenido de compra | - CA00: Realizar un deploy en formato grid 4fr del contenido<br>- CA01: Schroll vertical para acceder a más contenido<br>- CA02: Botón para "ver menos contenido" | Media - Alta |
+| HU2: Visualizar métodos de pago | - CA03: Definir los métodos de pago que van a existir en la aplicación<br>- CA04: Utilizar APIs de terceros para configurarlas en nuestra aplicación<br>- CA05: Realizar testing de las APIs para comprobar el flujo de pagos | Media - Alta |
+| HU3: Visualizar reseñas de producto | - CA06: Insertar nuevo atributo a la tabla de productos con una lista de reseñas asociada a cada tupla<br>- CA07: Botón para añadir reseñas de un producto<br>- CA08: Mostrar las reseñas de un producto al clickarle para ver más detalles sobre él | Media - Baja |
+| HU4: Notificar al comprar | - CA09: Notificar control de errores en los inputs<br>- CA10: Personalizar las notificaciones con librerías externas para que se muestren mejor las notificaciones | Media - Baja |
+| HU5: Aplicar filtro por artista | - CA11: Elección en el apartado de **Buscar** para "filtrar por artista"<br>- CA12: Mostrar en el input de **Buscar** los nombres de todos los artistas registrados en la aplicación para mayor accesibilidad | Media - Baja |
+| HU6: Búsquedas más recientes | - CA13: Botón cerca del apartado de **Buscar** que indique "Más recientes"<br>- CA14: Guardar en las tuplas de la tabla de Usuarios el atributo **recientes** donde almacenar las busquedas recientes y se haga reset al cerrar la aplicación | Baja |
+| HU7: Filtros por género musical | - CA15: Elección en el apartado de **Buscar** para "filtrar por género"<br>- CA16: Mostrar en el input de **Buscar** los nombre de todos los géneros registrados en la aplicación<br>- CA17: Posibilidad de aplicar más de un filtro por género | Media - Baja |
+| HU8: Filtrar por ventas | - CA18: Elección en el apartado de **Buscar** para "filtrar por ventas"<br>- CA19: Crear checkbox para filtrar por "mas vendidos", "menos vendidos", "rango de precios" | Media - Baja |
+| HU9: Credenciales privadas | - CA20: Guardar la sesión creada de un usuario en Coockies o en JWT<br>- CA21: Almacenar en la tabla de usuarios las credenciales de cada usuario | Media - Alta |
+| HU10: Privacidad método de pago | - CA22: Guardar información relacionada a método de pago en sesión Coockies | Media - Alta |
+| HU11: Crear cuenta | - CA23: Vista dedicada a la creación de cuenta<br> - CA24: Introducir inputs habituales para crear una cuenta en cualquier aplicación | Bajo |
+| HU12: Editar datos personales | - CA25: Botón en el perfil de usuario para poder editar los datos personales | Bajo |
+| HU13: Posibilidad de eliminar cuenta | - CA26: Botón en el perfil de  usuario indicando la posibilidad de eliminar cuenta<br> - CA27: Eliminar usuario de la base de datos y toda su información | Media |
+| HU14: Asignar roles para controlar permisos | - CA28: Definir roles que participan en la aplicación<br>- CA29: Restringir accesos a ciertas partes de la aplicación o acciones en base a tu rol<br> - CA30: Añadir reglas en las bases de datos según el rol que se tenga | Media - Alta |
+| HU15: Géneros musicales al registrarte | - CA31: Desplegar todos los géneros que tiene la aplicación como modo de selección al registrarse un usuario | Media - Baja |
+| HU16: Visualizar perfil con información personalizada | - CA32: Botón en el navbar relacionado con el usuario para acceder al perfil<br>- CA33: Posibilidad de a través de un botón dentro del perfil, editar información personalizada | Media - Baja |
+| HU17: Notificar al completar acción | - CA34: Personalizar las notificaciones con librerías externas para que se muestren mejor las notificaciones | Media - Baja |
+| HU18: Notificar al actualizar catálogo productos | - CA35: Personalizar este tipo de notificaciones para llamar la atención y enviar a través de correo electrónico asociado al usuario, además de notificarlo en la aplicación | Media |
+| HU19: Notificar promociones y descuentos | - CA36: Personalizar este tipo de notificaciones para llamar la atención y enviar a través de correo electrónico asociado al usuario, además de notificarlo en la aplicación | Media |
+| HU20: Reproducir canciones dentro de la aplicación | - CA37: Crear un reproductor musical dentro de la aplicación y al seleccionar una canción, se reproduce<br> - CA38: Añadir al reproductor los iconos de pausar-reproducir-repetir-siguiente-anterior si se escucha un álbum | Media |
+| HU21: Acceder al perfil del artista desde canción/álbum | - CA39: Añadir enlace hacia artista debajo de cada título de las canciones mostradas al usuario<br>- CA40: Añadir enlace a artista en el reproductor de una canción | Media - Baja |
+| HU22: Añadir comentarios dentro de canción/álbum | - CA41: Botón en el reproductor musical para poder añadir comentarios<br>- CA42: En la descripción de la canción/álbum añadir botón para añadir comentarios | Media - Baja |
+| HU23: Interacción con el contenido sin interrupciones | - CA43: Formato sencillo de interacción con el contenido, incluyendo animaciones sencillas que se ejecuten en un instante de tiempo mínimo | Media - Baja |
+| HU24: Estadísticas de uso de la aplicación | - CA44: Recoger datos proporcionados por las APIs de los microservicios implementados para construir las estadísticas<br> - CA45: Guardar en la tabla de usuario el atributo "tiempo de uso diario" y "tiempo de uso semanal" para cada tupla y así poder hacer balances de tiempo de uso | Media |
+| HU25: Estadísticas de rendimiento de aplicación | - CA46: Aplicar software de terceros en monitorización para crear las estadísticas<br>- CA47 Usar Lansweeper API | Media - Alta |
+| HU26: Comparar estadísticas semanales para identificar anomalías | - CA48: Guardar en la base de datos de estadísticas, las estadísticas semanales para mostrarlas al administrador y remarcar anomalías | Media - Baja |
+| HU27: Recomendaciones sobre mejoras de rendimiento | - CA49: Entrenar modelo de machine learning con datos recogidos de Lansweeper y nos de recomendaciones automatizadas en base a esos datos | Media - Baja |
+| HU28: Visualizar el catálogo de productos disponibles | - CA50: Realizar un deploy en formato grid 4fr del contenido<br>- CA51: Schroll vertical para acceder a más contenido<br>- CA52: Botón para "ver menos contenido" | Media - Alta |
+| HU29: Filtros de búsquedas en los productos | - CA53: Elección en el apartado de **Buscar** de todos los filtros que puedes introducir | Media |
+| HU30: Visualizar stock de producto antes de comprarlo | - CA54: Añadir información de disponibilidad de stock al lado del nombre del producto desplegado | Media - Baja |
+| HU31: Seleccionar número de unidades que se desea comprar | - CA55: Añadir un proceso de pago por pasos en el que se pregunte al usuario mientras está realizando la compra, el número de unidades que desea comprar | Media |
 
 # Requisitos Fuera de Alcance
 
@@ -74,5 +74,107 @@ Sin embargo, se catalogan como fuera de alcance los siguientes requisitos debido
 # Relación entre Requisitos y Granularidad
 
 A continuación se presentará un diagrama simple en árbol para que de forma visual se identifique claramente las relaciones entre requisitos según su granularidad:
+```text
+RE1: El sistema debe permitir comprar un artículo en la tienda
+├── HU01: Visualizar contenido de compra
+|   ├── CA00: Desplegar información en formato GRID 4fr del contenido
+|   ├── CA01: Schroll vertical para acceder a más contenido
+|   └── CA02: Botón para "ver más contenido" o "ver menos contenido"
+├── HU02: Visualizar métodos de pago
+|   ├── CA03: Definición de métodos de pago
+|   ├── CA04: Uso de APIs de terceros relacionadas con pasarelas de pago para configurarlas en nuestra aplicación
+|   └── CA05: Realizar testing de APIs para comprobar flujo de pago
+├── HU03: Visualizar reseñas de productos
+|   ├── CA06: Inserción de nuevo atributo a tabla de Productos que esté formado por una lista de reseñas asociada a cada tupla de la tabla
+|   ├── CA07: Botón para añadir reseñas de un producto
+|   └── CA08: Al clickar en un producto, poder ver todas sus reseñas
+└── HU04: Notificar al comprar
+    ├── CA09: Notificar control de errores en los inputs
+    └── CA10: Personalizar notificaciones con librerías externas para mostrar mejor las notificaciones
 
-# Importancia de la Granularidad                           
+
+RE2: El sistema debe permitir buscar contenido
+├── HU05: Aplicar filtro por artista
+|    ├── CA11: Elección en el apartado de **Buscar** para "filtrar por artistas"
+|    └── CA12: Mostrar en el input de **Buscar** los nombres de todos los artistas registrados en la aplicación para mayor accesibilidad
+├── HU06: Búsquedas más recientes
+|   ├── CA13: Botón cerca del apartado de Buscar que indique "Más recientes"
+|   └── CA14: Guardar en las tuplas de la tabla Usuarios el atributo recientes que almacenar las búsquedas recientes 
+├── HU07: Filtros por género musical
+|   ├── CA15: Elección en el apartado de **Buscar** para "filtrar por género"
+|   ├── CA16: Mostrar en el input de Buscar los nombre de todos los géneros registrados en la aplicación
+|   └── CA17: Posibilidad de aplicar más de un filtro por género
+└── HU08: Filtrar por ventas
+    ├── CA18: Elección en el apartado de **Buscar** para "filtrar por ventas"
+    └── CA19: Crear checkbox para filtrar por "mas vendidos", "menos vendidos", "rango de precios"
+
+RE3: El sistema debe ser seguro
+├── HU09: Credenciales privadas
+|   ├── CA20: Guardar la sesión creada de un usuario en Coockies o en JWT
+|   └── CA21: Almacenar en la tabla de usuarios las credenciales de cada usuario
+└── HU10: Privacidad métodos de pago
+    └── CA22: Guardar información relacionada a método de pago en sesión Coockies
+
+RE4: El sistema debe gestionar usuarios
+├── HU11: Crear cuenta
+|   ├── CA23: Vista dedicada a la creación de cuenta
+|   └── CA24: Introducir inputs habituales para crear una cuenta en cualquier aplicación
+├── HU12: Editar datos personales
+|   └── CA25: Botón en el perfil de usuario para poder editar los datos personales
+├── HU13: Posibilidad de eliminar cuenta
+|   ├── CA26: Botón en el perfil de usuario indicando la posibilidad de eliminar cuenta
+|   └── CA27: Eliminar usuario de la base de datos y toda su información
+├── HU14: Asignar roles para controlar permisos
+|   ├── CA28: Definir roles que participan en la aplicación
+|   ├── CA29: Restringir accesos a ciertas partes de la aplicación o acciones en base a tu rol
+|   └── CA30: Añadir reglas en las bases de datos según el rol que se tenga
+├── HU15: Géneros musicales al registrarse 
+|   └── CA31: Desplegar todos los géneros que tiene la aplicación como modo de selección al registrarse un usuario
+└── HU16: Visualizar perfil con información personalizada
+    ├── CA32: Botón en el navbar relacionado con el usuario para acceder al perfil
+    └── CA33: Posibilidad de a través de un botón dentro del perfil, editar información personalizada
+
+RE5: El sistema debe gestionar notificaciones
+├── HU17: Notificar al completar acción
+|   └── CA34: Personalizar las notificaciones con librerías externas para que se muestren mejor las notificaciones
+├── HU18: Notificar al actualizar catálogo de productos
+|   └── CA35: Personalizar notificaciones y enviar a través de correo electrónico asociado al usuario, además de notificarlo en la aplicación
+└── HU19: Notificar promociones y descuentos
+    └── CA36: Personalizar notificaciones y enviar a través de correo electrónico asociado al usuario, además de notificarlo en la aplicación
+
+RE6: El sistema debe permitir reproducir contenido musical
+├── HU20: Reproducir canciones dentro de la aplicación
+|   ├── CA37: Crear un reproductor musical dentro de la aplicación y al seleccionar una canción, se reproduce
+|   └── CA38: Añadir al reproductor los iconos de pausar-reproducir-repetir-siguiente-anterior si se escucha un álbum
+├── HU21: Acceder a perfil del artista desde canción/álbum
+|   ├── CA39: Añadir enlace hacia artista debajo de cada título de las canciones mostradas al usuario
+|   └── CA40: Añadir enlace a artista en el reproductor de una canción
+├── HU22: Añadir comentarios dentro de canción/álbum
+|   ├── CA41: Botón en el reproductor musical para poder añadir comentarios
+|   └── CA42: En la descripción de la canción/álbum añadir botón para añadir comentarios
+└── HU23: Interacción con el contenido sin interrupciones
+    └── CA43: Formato sencillo de interacción con el contenido, incluyendo animaciones sencillas que se ejecuten en un instante de tiempo mínimo
+
+RE7: El sistema debe mostrar estadísticas
+├── HU24: Estadísticas de uso de la aplicación
+|   ├── CA44: Recoger datos proporcionados por las APIs de los microservicios implementados para construir las estadísticas
+|   └── CA45: Guardar en la tabla de usuario atributo "tiempo de uso diario" y "tiempo de uso semanal" para cada tupla y poder hacer balances de tiempo de uso
+├── HU25: Estadísticas de rendimiento de aplicación
+|   ├── CA46: Aplicar software de terceros en monitorización para crear las estadísticas
+|   └── CA47: Usar Lansweeper API
+├── HU26: Comparar estadísticas semanales para identificar anomalías
+|   └── CA48: Guardar en la base de datos de estadísticas, las estadísticas semanales para mostrarlas al administrador y remarcar anomalías
+└── HU27: Recomendaciones sobre mejoras de rendimiento
+    └── CA49: Entrenar modelo de machine learning con datos recogidos de Lansweeper y nos de recomendaciones automatizadas en base a esos datos
+
+RE8: El sistema debe gestionar el merchandising
+├── HU28: Visualizar el catálogo de productos disponibles
+|   ├── CA50: Realizar un deploy en formato grid 4fr del contenido
+|   ├── CA51: Schroll vertical para acceder a más contenido
+|   └── CA52: Botón para "ver más contenido" o "ver menos contenido"
+├── HU29: Filtros de búsqueda en los productos
+|   └── CA53: Elección en el apartado de Buscar de todos los filtros que puedes introducir
+├── HU30: Visualizar stock del producto antes de comprarlo
+|   └── CA54: Añadir información de disponibilidad de stock al lado del nombre del producto desplegado
+└── HU31: Seleccionar número de unidades que se desea comprar
+    └── CA55: Añadir un proceso de pago por pasos en el que se pregunte al usuario mientras está realizando la compra, el número de unidades que desea comprar
