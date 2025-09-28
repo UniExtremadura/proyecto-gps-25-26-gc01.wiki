@@ -5,12 +5,14 @@ En esta sección de la wiki se definen las actas de cada reunión que tenga el e
 ---
 
 ## Sesión 1 de GPS
-* Día 
-* Asistentes
+* Día: 24 de octubre de 2025
+* Asistentes: 
+ - 
+
 * Asunto
 
 ### Temas a tratar
 
-### Conclusiones
+### Asignación de tareas
 
 ---
