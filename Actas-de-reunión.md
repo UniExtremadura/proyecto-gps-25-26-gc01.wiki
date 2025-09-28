@@ -39,7 +39,8 @@ El profesor define la primera entrega del proyecto. Explica el sistema que vamos
 
 | 🛠️ Tarea                 | 👤 Miembro asignado | 📅 Fecha de entrega | 📊 Estado                          | ⚖️ Esfuerzo percibido |
 |--------------------------|---------------------|---------------------|------------------------------------|-----------------------|
-| Acta del 24/09/25        | Abdel               | 24/09/25            | ❌ Finalizado (atraso, 28/09/25)   | 2/10                  |
+| Especificación de tareas para E1   | Abdel     | 24/09/25            | ✅ Finalizado                      | 2/10                  |              
+| Acta del 24/09/25        | Abdel               | 24/09/25            | ❌ Finalizado (atraso, 28/09/25)   | 3/10                  |
 | Team Charter             | Todo el equipo      | 24/09/25            | ✅ Finalizado                      | 2/10                  |
 | Definición de requisitos | Álvaro              | 01/10/25            | ✅ Finalizado                      |                       |
 | Definición del negocio   | Javier              | 01/10/25            | ✅ Finalizado                      |                       |
