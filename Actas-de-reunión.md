@@ -1,18 +1,47 @@
-# Actas de reuniones
+# 📑 Actas de reuniones
 
-En esta sección de la wiki se definen las actas de cada reunión que tenga el equipo GC01.
+En esta sección de la wiki se definen las actas de cada reunión del equipo GC01.
 
 ---
 
-## Sesión 1 de GPS
-* Día: 24 de octubre de 2025
-* Asistentes: 
- - 
+## 🗓️ Sesión 1 de GPS
+- **Día:** 24 de octubre de 2025  
 
-* Asunto
+- **Asistentes:**  
 
-### Temas a tratar
+    - Álvaro Mendo Martín  
+    - Joel Estrella Berrocal  
+    - Abdel Wahed Mahfoud Mouhandizi  
+    - Aberto Chamizo Barrio  
+    - Javier Costillo Palacios  
 
-### Asignación de tareas
+- **Resumen:**  
+El profesor define la primera entrega del proyecto. Explica el sistema que vamos a usar, en concreto GitHub con sus Wikis. Además se presenta el equipo, se definen roles, se concreta el Team Charter y se reparten las tareas de la primera parte de la entrega 1.  
+
+##
+
+### 📌 Temas tratados
+- **Entrega 1:** Definir método de desarrollo y planificación del proyecto. Se desarrollará en 4 sesiones con entrega final el 10 de octubre de 2025. En esta primera sesión se abordan tres tareas: definición de la empresa de desarrollo software, definición del equipo de trabajo y elaboración del Team Charter.  
+
+- **Team Charter:** Se discuten las normas de convivencia y organización del trabajo. El documento se entrega en la misma sesión.  
+
+- **Reparto de roles:**  
+    - Álvaro → Product Owner  
+    - Joel → Scrum Master  
+    - Abdel → Tech Lead  
+    - Javier → DevOps  
+    - Alberto → Developer  
+
+### ⭐ Puntos destacables
+- El profesor insiste en detallar claramente la asignación de cada tarea a los miembros del equipo.  
+
+### 📋 Tareas asignadas
+
+| 🛠️ Tarea                 | 👤 Miembro asignado | 📅 Fecha de entrega | 📊 Estado                          | ⚖️ Esfuerzo percibido |
+|--------------------------|---------------------|---------------------|------------------------------------|-----------------------|
+| Acta del 24/09/25        | Abdel               | 24/09/25            | ❌ Finalizado (atraso, 28/09/25)   | 2/10                  |
+| Team Charter             | Todo el equipo      | 24/09/25            | ✅ Finalizado                      | 2/10                  |
+| Definición de requisitos | Álvaro              | 01/10/25            | ✅ Finalizado                      |                       |
+| Definición del negocio   | Javier              | 01/10/25            | ✅ Finalizado                      |                       |
 
 ---
