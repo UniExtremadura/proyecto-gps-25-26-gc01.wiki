@@ -3,4 +3,5 @@ Lo que verdaderamente distingue a este proyecto es su visión de comercio integr
 * Artistas y Creadores: El eje central, quienes publican su música y gestionan su catálogo de productos.
 * Usuarios Comunes (Fans/Consumidores): Aquellos cuya actividad principal es explorar, escuchar música y, por supuesto, adquirir los productos digitales y físicos para apoyar a sus artistas favoritos.
 * Visitantes No Registrados: Dado que se busca crear una aplicación accesible, existirá la opción de navegar y experimentar una versión limitada de la aplicación sin necesidad de un registro. Esto facilita el primer contacto con el catálogo, aunque las funcionalidades avanzadas (como la compra directa) requerirán crear una cuenta.
+
 En esencia, este proyecto busca erigir un puente sólido y equitativo entre el talento musical y su audiencia, creando un ciclo virtuoso de apoyo y consumo cultural en el entorno digital.
