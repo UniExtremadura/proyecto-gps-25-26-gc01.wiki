@@ -34,17 +34,3 @@ El profesor define la primera entrega del proyecto. Explica el sistema que vamos
 
 ### ⭐ Puntos destacables
 - El profesor insiste en detallar claramente la asignación de cada tarea a los miembros del equipo.  
-
-### 📋 Tareas asignadas
-
-| 🛠️ Tarea                 | 👤 Miembro asignado | 📅 Fecha de entrega | 📊 Estado                          | ⚖️ Esfuerzo percibido |
-|--------------------------|---------------------|---------------------|------------------------------------|-----------------------|
-| Especificación de tareas para E1   | Abdel     | 24/09/25            | ✅ Finalizado                      | 2/10                  |              
-| Acta del 24/09/25              | Abdel               | 24/09/25            | ❌ Finalizado (atraso, 28/09/25)   | 3/10                  |
-| T-1.0 Team Charter             | Todo el equipo      | 24/09/25            | ✅ Finalizado                      | 2/10                  |
-| T-1.2 Definir roles            | Todo el equipo      | 24/09/25            | ✅ Finalizado                      | 0/10                  |
-| T-1.4 Definición de requisitos | Álvaro              | 01/10/25            | ✅ Finalizado                      |                       |
-| T-1.1 Definición del negocio   | Javier              | 01/10/25            | ✅ Finalizado                      |                       |
-| T-1.1 Definición de la empresa | Alberto             | 01/10/25            | ✅ Finalizado                      | 0/10                  | 
-
----
