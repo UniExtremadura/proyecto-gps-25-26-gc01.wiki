@@ -1,0 +1,1 @@
+Tabla con la información de reparto de tareas
