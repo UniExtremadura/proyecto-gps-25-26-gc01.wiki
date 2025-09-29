@@ -45,6 +45,6 @@ El profesor define la primera entrega del proyecto. Explica el sistema que vamos
 | T-1.2 Definir roles            | Todo el equipo      | 24/09/25            | ✅ Finalizado                      | 0/10                  |
 | T-1.4 Definición de requisitos | Álvaro              | 01/10/25            | ✅ Finalizado                      |                       |
 | T-1.1 Definición del negocio   | Javier              | 01/10/25            | ✅ Finalizado                      |                       |
-| T-1.1 Definición de la empresa | Alberto             | 29/09/25            | ✅ Finalizado                      | 0/10                  | 
+| T-1.1 Definición de la empresa | Alberto             | 01/10/25            | ✅ Finalizado                      | 0/10                  | 
 
 ---
