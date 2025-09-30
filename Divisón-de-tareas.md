@@ -11,5 +11,6 @@ Tabla con la información de reparto de tareas
 | T-1.4 Definición de requisitos | Álvaro              | 01/10/25            | ✅ Finalizado                      |                       |
 | T-1.1 Definición del negocio   | Javier              | 01/10/25            | ✅ Finalizado                      |                       |
 | T-1.1 Definición de la empresa | Alberto             | 01/10/25            | ✅ Finalizado                      | 0/10                  | 
+| T-1.5 Definición del modelo    | Joel                | 01/10/25            | ✅ Finalizado                      | 1/10                  | 
 
 ---
