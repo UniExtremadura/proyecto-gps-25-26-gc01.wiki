@@ -1,10 +1,10 @@
-# 🧠 Acerca del Equipo
+# Acerca del Equipo
 
 Somos una empresa especializada en el **desarrollo de software a medida**, centrada en ofrecer soluciones tecnológicas innovadoras y adaptadas a las necesidades de nuestros clientes. Nuestro enfoque combina metodologías ágiles, herramientas modernas y un equipo multidisciplinar comprometido con la calidad y la mejora continua.
 
 Nuestro equipo está formado por profesionales con experiencia y habilidades complementarias, que colaboran estrechamente para llevar cada proyecto a buen puerto.
 
-## 👥 Miembros del Equipo
+## Miembros del Equipo
 
 - **Álvaro Mendo Martín**
 - **Joel Estrella Berrocal**
@@ -12,7 +12,7 @@ Nuestro equipo está formado por profesionales con experiencia y habilidades com
 - **Alberto Chamizo Barrio**
 - **Javier Costillo Palacios**
 
-## 🛠️ Roles y Funciones
+## Roles y Funciones
 
 Los roles han sido asignados en función de las **capacidades, experiencia y aptitudes técnicas y organizativas** de cada miembro del equipo. De esta forma, cada integrante puede aportar su mayor valor desde una posición que potencia sus fortalezas individuales dentro del flujo de trabajo colectivo.
 
