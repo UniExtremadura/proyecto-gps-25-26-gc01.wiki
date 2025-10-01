@@ -193,3 +193,88 @@ En este proyecto se identificaron tres niveles de granularidad: Alta, Media y Ba
 * Finalmente, en el nivel de granularidad baja, se identifican los criterios de aceptación, que recogen los aspectos técnicos y funcionales necesarios para verificar el cumplimiento de cada historia.
 
 Este proceso asegura trazabilidad desde la necesidad inicial hasta su validación en la implementación.
+
+## Interdependencias
+
+Dentro del proyecto cabe destacar que para llevar acabo ciertas acciones es necesario implementar otras antes; ya sean requisitos épicos, historias de usuarios o casos de aceptación.
+
+### **1. Interdependencias entre Requisitos Épicos**
+- **RE1 (Comprar) ↔ RE2 (Buscar)**: La búsqueda (RE2) es prerrequisito para encontrar productos para comprar (RE1)
+- **RE1 (Comprar) ↔ RE3 (Seguro)**: Las compras requieren seguridad en datos y pagos
+- **RE1 (Comprar) ↔ RE4 (Usuarios)**: Necesita usuarios registrados para completar compras
+- **RE4 (Usuarios) ↔ RE6 (Reproducir)**: Los usuarios personalizan su experiencia musical
+- **RE7 (Estadísticas) ↔ RE8 (Merchandising)**: Las estadísticas mejoran la gestión del catálogo
+
+### **2. Interdependencias Funcionales Críticas**
+
+#### **FLUJO DE COMPRA (RE1)**
+```
+HU01 (Visualizar) → HU02 (Pagos) → HU04 (Notificar)
+     ↓
+HU03 (Reseñas) → Influencia en decisión de compra
+```
+
+#### **FLUJO DE USUARIO (RE4)**
+```
+HU11 (Crear cuenta) → HU12 (Editar) → HU16 (Perfil)
+     ↓
+HU15 (Géneros) → Personaliza RE2 (Búsquedas) y RE6 (Reproducción)
+```
+
+### **3. Dependencias Técnicas Específicas**
+
+#### **BASES DE DATOS**
+- **CA06** (Reseñas) depende de **CA31** (Géneros musicales) - estructura de productos
+- **CA14** (Búsquedas recientes) depende de **CA21** (Credenciales usuarios)
+- **CA45** (Estadísticas uso) depende de **CA21** (Tabla usuarios)
+
+#### **APIs Y SERVICIOS EXTERNOS**
+- **CA04** (APIs pagos) → **CA05** (Testing APIs) → **CA22** (Seguridad pagos)
+- **CA46** (Monitorización) → **CA47** (Lansweeper) → **CA49** (Machine Learning)
+
+#### **INTERFAZ DE USUARIO**
+- **CA00** (Grid compra) ↔ **CA50** (Grid merchandising) - Componente reutilizable
+- **CA34** (Notificaciones) ↔ **CA09** (Control errores) - Sistema de notificaciones unificado
+
+### **4. Dependencias de Implementación**
+
+#### **PRIORIDADES DE DESARROLLO**
+1. **CORE**: RE4 (Usuarios) + RE3 (Seguridad) → Fundamentales para otros RE
+2. **BÚSQUEDA**: RE2 (Buscar) → Requerido para RE1 (Comprar) y RE8 (Merchandising)
+3. **COMPRA**: RE1 (Comprar) → Depende de RE2, RE3, RE4
+4. **EXPERIENCIA**: RE6 (Reproducir) + RE5 (Notificaciones) → Mejoran engagement
+
+### **5. Dependencias de Datos**
+```
+Tabla Usuarios (CA21) 
+    → Búsquedas recientes (CA14)
+    → Estadísticas (CA45)
+    → Personalización (CA31, CA33)
+
+Tabla Productos (CA06) 
+    → Reseñas (CA07, CA08)
+    → Stock (CA54)
+    → Ventas (CA19)
+```
+
+### **6. Posibles Conflictos/Cruces**
+
+#### **NOTIFICACIONES DUPLICADAS**
+- **CA10** (Personalizar notificaciones) vs **CA34** (Personalizar notificaciones) - Misma funcionalidad en diferentes HUs
+
+#### **GESTIÓN DE FILTROS**
+- **CA53** (Filtros productos) podría consolidar: CA11, CA12, CA15, CA16, CA17, CA18, CA19
+
+## 🎯 RECOMENDACIONES DE IMPLEMENTACIÓN
+
+1. **Comenzar con RE4 + RE3** (Usuarios y Seguridad) - Base fundamental
+2. **Desarrollar componentes reutilizables**:
+   - Sistema de grid (CA00/CA50)
+   - Motor de búsqueda (RE2)
+   - Sistema de notificaciones (CA10/CA34)
+3. **Gestionar dependencias APIs** externas temprano (pagos, monitorización)
+4. **Consolidar funcionalidades duplicadas** antes de implementación
+
+¿Te gustaría que profundice en alguna de estas interdependencias o que analice las dependencias técnicas específicas de algún requisito en particular?
+
+
