@@ -1,5 +1,4 @@
-Este apartado de la wiki tiene como objetivo describir las tareas asignadas en cada fase del proyecto.  
-En un primer momento se centrará en las entregas de **GPS**, y posteriormente se incorporarán las tareas propias de **ASEE**.
+Este apartado de la wiki tiene como objetivo describir las tareas asignadas en cada fase del proyecto de **GPS**.
 
 ---
 
