@@ -5,14 +5,14 @@ En esta sección de la wiki se definen las actas de cada reunión del equipo GC0
 ---
 
 ## 🗓️ Sesión 1 de GPS
-- **Día:** 24 de octubre de 2025  
+- **Día:** 24 de septiembre de 2025  
 
 - **Asistentes:**  
 
     - Álvaro Mendo Martín  
     - Joel Estrella Berrocal  
     - Abdel Wahed Mahfoud Mouhandizi  
-    - Aberto Chamizo Barrio  
+    - Alberto Chamizo Barrio  
     - Javier Costillo Palacios  
 
 - **Resumen:**  
@@ -34,3 +34,31 @@ El profesor define la primera entrega del proyecto. Explica el sistema que vamos
 
 ### ⭐ Puntos destacables
 - El profesor insiste en detallar claramente la asignación de cada tarea a los miembros del equipo.  
+
+## 🗓️ Sesión 2 de GPS
+- **Día:** 1 de octubre de 2025  
+
+- **Asistentes:**  
+
+    - Álvaro Mendo Martín  
+    - Joel Estrella Berrocal  
+    - Abdel Wahed Mahfoud Mouhandizi  
+    - Alberto Chamizo Barrio  
+    - Javier Costillo Palacios  
+
+- **Resumen:**  
+Se ha 
+
+##
+
+### 📌 Tareas realizadas en laboratorio:
+- Realización de tabla con disponibilidad de cada miembro
+- Priorización de requisitos (MoSCoW)
+- Estimación de requisitos por horas (Planning Poker)
+
+### 📌 Tareas pendientes:
+- Viabilidad por general y por rol (Excel)
+
+
+### ⭐ Puntos destacables
+
