@@ -194,7 +194,7 @@ En este proyecto se identificaron tres niveles de granularidad: Alta, Media y Ba
 
 Este proceso asegura trazabilidad desde la necesidad inicial hasta su validación en la implementación.
 
-## Interdependencias
+## Dependencias
 
 Dentro del proyecto cabe destacar que para llevar acabo ciertas acciones es necesario implementar otras antes; ya sean requisitos épicos, historias de usuarios o casos de aceptación.
 
