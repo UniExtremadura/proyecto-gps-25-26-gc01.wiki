@@ -9,5 +9,6 @@ Tabla con la información de reparto de tareas
 | Creación de YAML               | Todo el equipo      | 05/10/25            | ❌ Por hacer                  | ?/10                 |
 | Esqueleto del modelo E/R       | Álvaro              | 01/10/25            | ❌ Por hacer                  | ?/10                 |
 | Definición de modelo E/R       | Todo el equipo      | 05/10/25            | ❌ Por hacer                  | ?/10                 |
+| Tutorial del stack       | Abdel     | 05/10/25            | ❌ Por hacer                  | ?/10                 |
 
 ---
