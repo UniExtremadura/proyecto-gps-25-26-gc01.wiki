@@ -20,20 +20,52 @@ Para aplicar esta técnica a nuestro entorno de trabajo, utilizamos la herramien
 5. **Debate**: si existen diferencias notables, se abre una discusión para que cada miembro exponga los motivos de su elección y se compartan distintos puntos de vista.
 6. **Iteración**: el proceso se repite hasta consensuar la estimación de cada __issue__ que el Scrum Master tenía preparado.
 
-Imagen en la que se muestra el proceso de participación en el juego junto a los integrantes del grupo:
-
-
-
 ## Resultado Final
 El proceso concluye con una **tabla resumen de estimaciones**, que refleja el esfuerzo o la complejidad asociada a cada historia de usuario definidas en el proyecto. Esta tabla sirve como base para la planificación del proyecto.  
 
 
-Tabla resultante:
+<div align="center">
+ <h3>TABLA RESULTANTE</h3>
+</div>
+
+| HU  | Abdel | Alvaro | Joel | Alberto | Javier | Media |
+|:-----:|:-------:|:--------:|:------:|:---------:|:--------:|:-------:|
+| 1   | M - Perfeccionismo en el frontend. No es trivial     |  S     |  M    |  S     |  S     |  S     |
+| 2   | S     | M - Profundización con pasarela     |   S   |   S    |   M    | S     |
+| 3   | L     | L      | M    | M     | L      | L     |
+| 4   | S     | S      | S    | S     | S      | S     |
+| 5   | S     | M      | M    | S     | M      | M     |
+| 6   | XS    | M      | L    | L     | L      | M     |
+| 7   | S     | S      | S    | XS    | S      | S     |
+| 8   | L     | M      | M    | L     | M      | M     |
+| 9   | XS    | S      | S    | XS    | L      | S     |
+| 10  | XL    | L      | L    | L     | XL     | L     |
+| 11  | S     | S      | S    | XS    | S      | S     |
+| 12  | M     | M      | M    | M     | M      | M     |
+| 13  | XS    | XS     | XS   | XS    | XS     | XS    |
+| 14  | XS    | XS     | S    | XS    | XS     | XS    |
+| 15  | M     | M      | M    | M     | M      | M     |
+| 16  | S     | S      | XS   | S     | S      | S     |
+| 17  | S     | S      | XS   | S     | S      | S     |
+| 18  | **Descartado**      |  **Descartado**      | **Descartado**     | **Descartado**      | **Descartado**       |  **Descartado**     |
+| 19  | M     | M      | L    | M     | M      | M     |
+| 20  | L     | L      | L    | L     | L      |  L     |
+| 21  | XS    | XS     | S    | XS    | XS       |   XS    |
+| 22  | S     | S      | M    | S     | S      |    S   |
+| 23  | S     | S      | M    | S     | XS     |     S  |
+| 24  | M     | L      | L    | L     | L      |   L    |
+| 25  | M     | L      | L    | L     | L      |   L   |
+| 26  | **Descartado**      |  **Descartado**      | **Descartado**     | **Descartado**      |  **Descartado**      | **Descartado**      |
+| 27  | **Descartado**      |  **Descartado**      |  **Descartado**    | **Descartado**      |  **Descartado**      | **Descartado**      |
+| 28  | S     | S      | S    | S     | S      |  S     |
+| 29  | S     | S      | M    | S     | M      |  S     |
+| 30  | XS    | XS     | XS   | XS    | XS     |  XS    |
+| 31  | XS    | XS     | XS   | XS    | XS     |   XS  |
 
 
 ## Anexo: Leyenda del método de votación (T-shirts)
 | Carta | Significado | Descripción |
-|-------|-------------|-------------|
+|:-------:|:-------------:|:-------------:|
 |**XS**| Muy baja complejidad | La tarea es sencilla, rápida de implementar y con poco riesgo. |
 |**S**|Baja complejidad | La tarea requiere algo más de esfuerzo, pero sigue siendo manejable sin complicaciones. |
 |**M**|Complejidad media | La tarea implica un esfuerzo notable, con cierta incertidumbre o dependencias. |
