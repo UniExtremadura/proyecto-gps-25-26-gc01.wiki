@@ -47,7 +47,7 @@ El profesor define la primera entrega del proyecto. Explica el sistema que vamos
     - Javier Costillo Palacios  
 
 - **Resumen:**  
-Se ha 
+El grupo ha trabajado en conjunto para realizar la segunda parte de la primera práctica. Haciendo una estimación de las horas dedicadas a la asignatura, priorizando los requisitos por importancia y clasificándolos según la dificultad de implementación.
 
 ##
 
@@ -57,6 +57,7 @@ Se ha
 - Estimación de requisitos por horas (Planning Poker)
 
 ### 📌 Tareas pendientes:
+- Formatear tablas a la wiki
 - Viabilidad por general y por rol (Excel)
 
 
