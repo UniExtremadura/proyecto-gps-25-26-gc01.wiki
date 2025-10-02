@@ -20,8 +20,13 @@ Para aplicar esta técnica a nuestro entorno de trabajo, utilizamos la herramien
 5. **Debate**: si existen diferencias notables, se abre una discusión para que cada miembro exponga los motivos de su elección y se compartan distintos puntos de vista.
 6. **Iteración**: el proceso se repite hasta consensuar la estimación de cada __issue__ que el Scrum Master tenía preparado.
 
+Imagen en la que se muestra el proceso de participación en el juego junto a los integrantes del grupo:
+
+
+
 ## Resultado Final
 El proceso concluye con una **tabla resumen de estimaciones**, que refleja el esfuerzo o la complejidad asociada a cada historia de usuario definidas en el proyecto. Esta tabla sirve como base para la planificación del proyecto.  
+
 
 Tabla resultante:
 
