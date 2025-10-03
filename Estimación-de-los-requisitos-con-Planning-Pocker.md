@@ -1,4 +1,4 @@
-# Estimación del proyecto con __Planning Pocker__
+# Estimación de los requisitos con __Planning Pocker__
 ## ¿Qué es __Planning Pocker__?
 __Planning pocker__ es una técnica de estimación basada en el consenso del equipo.   
 Se utiliza principalmente para estimar el esfuerzo o el tamaño relativo de las **tareas de desarrollo de software**.   
