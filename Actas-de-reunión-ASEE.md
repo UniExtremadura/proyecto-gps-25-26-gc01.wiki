@@ -2,7 +2,7 @@
 En esta sección de la wiki se definen las actas de cada reunión del equipo GA01.
 
 ## 🗓️ Sesión 2 de ASEE
-Día: 29 de octubre de 2025
+Día: 29 de Septiembre de 2025
 
 Asistentes:
 
@@ -35,3 +35,21 @@ Javier → DevOps
 Alberto → Developer
 ## ⭐ Puntos destacables
 El profesor insiste en detallar claramente la asignación de cada tarea a los miembros del equipo.
+
+## 🗓️ Sesión 3 de ASEE
+Día: 6 de octubre de 2025
+
+Asistentes:
+
+Álvaro Mendo Martín
+Joel Estrella Berrocal
+Abdel Wahed Mahfoud Mouhandizi
+Alberto Chamizo Barrio
+Javier Costillo Palacios
+
+## 📌 Temas tratados
+Se han puesto en común los .YAML y se han decidido como implementar la comunicación entre los requisitos
+
+
+## ⭐ Puntos destacables
+Se ha decidido descartar el servicio de estadísticas.
