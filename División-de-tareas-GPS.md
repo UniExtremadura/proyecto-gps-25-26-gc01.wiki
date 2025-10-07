@@ -12,7 +12,7 @@ Tabla con la información de reparto de tareas
 | T-1.1 Definición del negocio   | Javier              | 01/10/25            | ✅ Finalizado                      | 30 min                  |
 | T-1.1 Definición de la empresa | Alberto             | 01/10/25            | ✅ Finalizado                      | 30 min                  | 
 | T-1.5 Definición del modelo    | Joel                | 01/10/25            | ✅ Finalizado                      | 1 hora                  | 
-| Formatear tablas de esfuerzo en la wiki       | Álvaro              | 08/10/25            | ✅ Finalizado       | 2 hora                  | 
-| Gráficas de viabilidad (Excel)      | Álvaro, Joel y Javier        | 08/10/25            | ✅ Finalizado                     |       4 hora          | 
+| Formatear tablas de esfuerzo en la wiki       | Álvaro              | 08/10/25            | ✅ Finalizado       | 2 horas                  | 
+| Gráficas de viabilidad (Excel)      | Álvaro, Joel y Javier        | 08/10/25            | ✅ Finalizado                     |       4 horas          | 
 
 ---
