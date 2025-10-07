@@ -1,1 +1,14 @@
-Welcome to the proyecto-gps-25-26-gc01 wiki!
+Somos el Grupo GC01, de la asignatura GPS del curso 25/26. Esta wiki es el centro de documentación oficial de nuestro grupo, diseñada para que cualquier miembro o visitante pueda entender y seguir el progreso de nuestros proyectos. También se ha decidido utilizar esta wiki para guardar ciertos documentos de la asignatura ASEE, debido a que los proyectos de ambas asignaturas son complementarios.
+
+Aquí encontrarás:
+
+✅ Documentación técnica: guías, manuales y referencias sobre nuestras herramientas y tecnologías.
+
+📂 Proyectos y repositorios: información detallada sobre los proyectos que estamos desarrollando.
+
+📝 Procedimientos y buenas prácticas: cómo trabajamos, normas de codificación y flujo de colaboración.
+
+💡 Las actas de reunión y repartición de tareas de ambas asignaturas [Actas de reunión GPS](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/Actas-de-reuni%C3%B3n-GPS)
+
+Nuestro objetivo es mantener la información organizada y accesible, fomentando la colaboración y la transparencia.
+
