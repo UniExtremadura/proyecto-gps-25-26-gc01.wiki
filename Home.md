@@ -2,13 +2,17 @@ Somos el Grupo GC01, de la asignatura GPS del curso 25/26. Esta wiki es el centr
 
 Aquí encontrarás:
 
-✅ Documentación técnica: guías, manuales y referencias sobre nuestras herramientas y tecnologías.
+✅ [Definición del equipo](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/Definici%C3%B3n-de-la-empresa-de-desarrollo-software-y-del-equipo)
 
-📂 Proyectos y repositorios: información detallada sobre los proyectos que estamos desarrollando.
+📂 Nuestro flujo de trabajo mediante [Scrum](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/Definici%C3%B3n-del-proceso-de-desarrollo)
 
-📝 Procedimientos y buenas prácticas: cómo trabajamos, normas de codificación y flujo de colaboración.
+📝 Nuestras normas de codificación: [Team Charter](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/Team-Charter)
 
-💡 Las actas de reunión y repartición de tareas de ambas asignaturas [Actas de reunión GPS](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/Actas-de-reuni%C3%B3n-GPS)
+💡 Las actas de reunión y repartición de tareas de ambas asignaturas:
+- [Actas de reunión GPS](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/Actas-de-reuni%C3%B3n-GPS)
+- [División de tareas GPS](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/Divisi%C3%B3n-de-tareas-GPS)
+- [Actas de reunión ASEE](hhttps://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/Actas-de-reuni%C3%B3n-ASEE)
+- [División de tareas ASEE](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/Divisi%C3%B3n-de-tareas-ASEE)
 
 Nuestro objetivo es mantener la información organizada y accesible, fomentando la colaboración y la transparencia.
 
