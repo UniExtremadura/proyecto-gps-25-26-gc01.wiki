@@ -11,7 +11,7 @@ Aquí encontrarás:
 💡 Las actas de reunión y repartición de tareas de ambas asignaturas:
 - [Actas de reunión GPS](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/Actas-de-reuni%C3%B3n-GPS)
 - [División de tareas GPS](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/Divisi%C3%B3n-de-tareas-GPS)
-- [Actas de reunión ASEE](hhttps://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/Actas-de-reuni%C3%B3n-ASEE)
+- [Actas de reunión ASEE](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/Actas-de-reuni%C3%B3n-ASEE)
 - [División de tareas ASEE](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/Divisi%C3%B3n-de-tareas-ASEE)
 
 Nuestro objetivo es mantener la información organizada y accesible, fomentando la colaboración y la transparencia.
