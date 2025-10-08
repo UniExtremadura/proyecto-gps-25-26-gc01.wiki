@@ -1,4 +1,4 @@
-# Acerca del Equipo
+# ¿Quiénes somos?
 
 Somos una empresa especializada en el **desarrollo de software a medida**, centrada en ofrecer soluciones tecnológicas innovadoras y adaptadas a las necesidades de nuestros clientes. Nuestro enfoque combina metodologías ágiles, herramientas modernas y un equipo multidisciplinar comprometido con la calidad y la mejora continua.
 
