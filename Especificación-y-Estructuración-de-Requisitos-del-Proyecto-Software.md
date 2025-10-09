@@ -12,6 +12,10 @@ Podemos pensar en tres categorías en las que medir la abstracción de los requi
 * **Historias de usuario / casos de uso**: Más concretos, derivan de los épicos.
 * **Tareas / criterios de aceptación**: Nivel más bajo, fácilmente verificables.
 
+
+[<- Volver al índice](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/%C3%8Dndice-Primera-Entrega-GPS)
+
+
 # Definición de Requisitos
 
 A continuación se realizará un mapeo de **requisitos épicos** con su respectiva **historia/s de usuario**:
