@@ -8,3 +8,5 @@ Scrum organiza el trabajo en sprints, que suelen durar entre dos y cuatro semana
 ## Ventajas del modelo de desarrollo elegido
 Entre las principales ventajas de Scrum se encuentran la fácil visibilidad en el progreso del proyecto y la capacidad de adaptación rápida a los posibles cambios. Además, fomenta una comunicación fluida entre los miembros del equipo mediante reuniones diarias y revisiones periódicas.   
 Gracias a estas características, confiamos en que Scrum nos ayudará a mantener un ritmo de desarrollo constante, reducir riesgos y lograr un producto de calidad que cumpla con los objetivos establecidos en la asignatura.
+
+[<- Volver al índice](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/%C3%8Dndice-Primera-Entrega-GPS)
