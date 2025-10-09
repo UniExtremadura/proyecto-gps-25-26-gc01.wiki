@@ -8,3 +8,7 @@ Durante el fin de semana, se llevará a cabo una reunión de seguimiento con tod
 
 ## Conclusiones de cada Sprint
 Al finalizar cada sprint, el equipo llevará a cabo una revisión del sprint con los interesados en el proyecto. En esta sesión se presentará el incremento del producto desarrollado, se recogerán comentarios y observaciones, y se identificarán los ajustes o mejoras a incorporar en el siguiente sprint. A lo largo de la elaboración del proyecto se realizará una gráfica en la que se vaya marcando como completado cada uno de los requisitos.
+
+
+
+[<- Volver al índice](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/%C3%8Dndice-Primera-Entrega-GPS)
