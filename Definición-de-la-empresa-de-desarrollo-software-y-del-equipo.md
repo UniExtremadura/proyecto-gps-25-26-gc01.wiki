@@ -23,3 +23,7 @@ Los roles han sido asignados en función de las **capacidades, experiencia y apt
 | **Abdel Wahed Mahfoud Mouhandizi** | **Tech Lead**     | Responsable de las decisiones técnicas. Supervisa la arquitectura, revisa código y guía al equipo en el uso de tecnologías adecuadas y buenas prácticas.   |
 | **Javier Costillo Palacios**     | **DevOps**        | Administra la infraestructura, CI/CD, despliegues y monitorización. Garantiza entornos estables y automatizados para el desarrollo y producción.          |
 | **Alberto Chamizo Barrio**       | **Developer**     | Implementa funcionalidades siguiendo los estándares del equipo. Participa activamente en la entrega de valor continuo al cliente mediante desarrollo ágil. |
+
+
+
+[<- Volver al índice](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/%C3%8Dndice-Primera-Entrega-GPS)
