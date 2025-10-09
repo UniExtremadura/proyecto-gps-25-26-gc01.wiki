@@ -73,4 +73,4 @@ El proceso concluye con una **tabla resumen de estimaciones**, que refleja el es
 |**XL**|Muy alta complejidad | La tarea es extensa, crítica o difícil de abordar sin dividirla en subtareas más pequeñas. |
 |**?**|Incertidumbre|No se dispone de suficiente información para estimar la tarea. Es necesario aclarar requisitos o dependencias. |
  
- 
+ [<- Volver al índice](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/%C3%8Dndice-Primera-Entrega-GPS)
