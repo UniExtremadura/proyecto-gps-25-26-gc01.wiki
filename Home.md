@@ -2,6 +2,8 @@ Somos el Grupo GC01, de la asignatura GPS del curso 25/26. Esta wiki es el centr
 
 Aquí encontrarás:
 
+🧾[Índice Primera Entrega GPS](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/%C3%8Dndice-Primera-Entrega-GPS)
+
 ✅ [Definición del equipo](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/Definici%C3%B3n-de-la-empresa-de-desarrollo-software-y-del-equipo)
 
 📂 Nuestro flujo de trabajo mediante [Scrum](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/Definici%C3%B3n-del-proceso-de-desarrollo)
