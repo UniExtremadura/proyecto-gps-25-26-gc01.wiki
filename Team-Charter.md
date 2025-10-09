@@ -68,3 +68,6 @@ Este documento recoge el acuerdo global al que cada miembro del equipo se compro
 - **Javier** → Responsable de despliegue con Docker y documentación  
 - **Joel** → Scrum Master (fomentar comunicación, feedback y mejorar el flujo de trabajo)  
 - **Alberto** → Developer (crear, diseñar y mantener el software)  
+
+
+[<- Volver al índice](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/%C3%8Dndice-Primera-Entrega-GPS)
