@@ -17,3 +17,6 @@ En cuanto a la estructura de usuarios, el ecosistema está diseñado para acoger
 * **Visitantes No Registrados**: Dado que se busca crear una aplicación accesible, existirá la opción de navegar y experimentar una versión limitada de la aplicación sin necesidad de un registro. Esto facilita el primer contacto con el catálogo, aunque las funcionalidades avanzadas (como la compra directa) requerirán crear una cuenta.
 
 En esencia, este proyecto busca erigir un puente sólido y equitativo entre el talento musical y su audiencia, creando un ciclo virtuoso de apoyo y consumo cultural en el entorno digital.
+
+
+[<- Volver al índice](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/%C3%8Dndice-Primera-Entrega-GPS)
