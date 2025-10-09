@@ -2,7 +2,7 @@
 
 Listado de las distintas actividades a realizar en la primera entrega de GPS:
 
-* [Definición de la empresa de desarrollo software y del equipo](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/Definici%C3%B3n-de-laempresa-de-desarrollo-software-y-del-equipo)
+* [Definición de la empresa de desarrollo software y del equipo](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/Definici%C3%B3n-de-la-empresa-de-desarrollo-software-y-del-equipo)
 
 
 * [Team Charter](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/Team-Charter)
