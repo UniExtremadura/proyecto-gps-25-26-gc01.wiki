@@ -63,3 +63,6 @@ H26 - Comparar estadísticas semanales para identificar anomalías| Won’t | 0 
 H27 - Recomendaciones sobre mejoras de rendimiento| Won’t | 0 | —
 
 Sumando el esfuerzo de todos los requisitos, nos da un total de 104 horas dedicadas a la implementación de lo mismo. Esto nos da un margen de 25 horas para corregir imprevistos o implementar requisitos menos prioritarios.
+
+
+[<- Volver al índice](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/%C3%8Dndice-Primera-Entrega-GPS)
