@@ -55,5 +55,6 @@ Con las categorías de esta tabla se puede definir la prioridad de los requisito
 | HU31| Seleccionar número de unidades que se desea comprar               | Must have     |
 
 
+[<- Volver al índice](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/%C3%8Dndice-Primera-Entrega-GPS)
 
   
