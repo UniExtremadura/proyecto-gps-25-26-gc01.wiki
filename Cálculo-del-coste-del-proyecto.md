@@ -18,6 +18,11 @@ Para la catalogación de los mismo se ha tenido en cuenta la prioridad de desarr
 Se ha optado por declarar un total de 7 recursos. 5 de ellos de tipo trabajo puesto que va a corresponder con los roles del equipo y los 2 restantes de tipo material puesto que van a representar las necesidades materiales que vaya a tener el equipo durante el desarrollo completo del proyecto.  
 Con respecto a la asignación de tareas, se ha optado por llevar una ideología de organización en la cual todos los integrantes del equipo trabajen en todos los sprints definidos, junto a una media de 8 horas de trabajo en cada sprint, teniendo 2 días de descanso entre tareas asignadas dentro del mismo.
 
+## Camino Crítico del proyecto
+El camino de desarrollo del proyecto se ha puesto que comienza en 29/10/2025 puesto que los profesores de la asignatura han aclarado que ese día dará comienzo el primer sprint.   
+A fecha de hoy 10/10/2025 no existe camino crítico en la planificación del proyecto con Project Libre puesto que el desarrollo de la implementación del proyecto no ha comenzado, por lo que no hay tareas que se puedan retrasar y alteren la fecha de fin del proyecto.   
+Una vez pasado el 29/10/2025, sí habrá registro en Project Libre del camino crítico del proyecto.
+
 ## Tabla de Presupuesto
 | Concepto | Cálculo | Coste Total |
 |----------|---------|-------------|
