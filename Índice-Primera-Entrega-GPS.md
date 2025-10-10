@@ -20,3 +20,4 @@ Listado de las distintas actividades a realizar en la primera entrega de GPS:
   * [Priorización de los requisitos](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/Priorizaci%C3%B3n-de-los-requisitos)
   * [Estimación de los requisitos con Planning Pocker](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/Estimaci%C3%B3n-de-los-requisitos-con-Planning-Pocker)
   * [Cálculo del esfuerzo del equipo](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/C%C3%A1lculo-del-esfuerzo-del-equipo)
+  * [Cálculo del coste del proyecto](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/C%C3%A1lculo-del-coste-del-proyecto)
