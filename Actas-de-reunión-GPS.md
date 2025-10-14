@@ -61,5 +61,20 @@ El grupo ha trabajado en conjunto para realizar la segunda parte de la primera p
 - Viabilidad por general y por rol (Excel)
 
 
-### ⭐ Puntos destacables
+# 🗓️ Sesión 3 de GPS
+- **Día:** 8 de octubre de 2025  
 
+- **Asistentes:**  
+
+    - Álvaro Mendo Martín  
+    - Joel Estrella Berrocal  
+    - Abdel Wahed Mahfoud Mouhandizi  
+    - Alberto Chamizo Barrio  
+    - Javier Costillo Palacios  
+
+- **Resumen:**  
+El grupo ha puesto en común el trabajo realizado, las tareas pendientes se han completado y se han consultado las dudas al profesor. Por otro lado, en esta sesión se empezó a trabajar en la elaboración de la planificación de los requisitos en ProjectLibre.
+##
+
+### 📌 Tareas pendientes:
+- Planificación en ProjectLibre
