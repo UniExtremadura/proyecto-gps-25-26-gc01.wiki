@@ -13,6 +13,8 @@ Listado de las distintas actividades a realizar en la primera entrega de GPS:
 
 * [Definición del proceso de desarrollo](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/Definici%C3%B3n-del-proceso-de-desarrollo)
 
+* [Viabilidad General](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/Viabilidad-General)
+
 
 * [Definición de idea o producto a desarrollar](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/Definici%C3%B3n-de-idea-o-producto-a-desarrollar)
 * Creación y clasificación de Requisitos
