@@ -78,3 +78,27 @@ El grupo ha puesto en común el trabajo realizado, las tareas pendientes se han 
 
 ### 📌 Tareas pendientes:
 - Planificación en ProjectLibre
+
+
+# 🗓️ Sesión 4 de GPS
+- **Día:** 15 de octubre de 2025  
+
+- **Asistentes:**  
+
+    - Álvaro Mendo Martín  
+    - Joel Estrella Berrocal  
+    - Abdel Wahed Mahfoud Mouhandizi  
+    - Javier Costillo Palacios  
+
+- **Resumen:**  
+El profesor introdujo la práctica 2, la cual se realizará con Jira, un software de gestión de proyectos. Se realizó un ejercicio para familiarizarse con la página. Acto seguido se creó el grupo dentro de la aplicación y se distribuyó el trabajo entre los distintos miembros del grupo
+##
+
+### 📌 Tareas pendientes:
+Realización del segunda práctica trabajando con Jira, se reparte el trabajo por Sprints:
+Alberto - Sprint 1
+Joel - Sprint 2 y retocar wiki Práctica 1
+Abdel - Sprint 3 y Management
+
+Álvaro - ProjectLibre 
+Javier - Documentación Práctica 2
