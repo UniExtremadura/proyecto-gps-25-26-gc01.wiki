@@ -4,4 +4,4 @@ Una vez realizados los diagramas Sprint, se utilizará un entorno de JIRA para c
 * TAREA: serán nuestras historias de usuario, cada una estará contenida dentro de cada requisito.
 * SUBTAREA: casos de aceptación, cada historia de usuario tendrá varios dentro de esta.
 
-Una vez hecho esto, se asignarán las tareas a determinados usuarios para llevarlas a cabo, así como también se determinará la fecha de inicio y el fin de estas.
+Una vez hecho esto, se asignarán las tareas a determinados usuarios para llevarlas a cabo, así como también se determinará la fecha de inicio y el fin de estas. El enlace al proyecto es el siguiente: https://gc01-gps-25.atlassian.net/browse/GG.
