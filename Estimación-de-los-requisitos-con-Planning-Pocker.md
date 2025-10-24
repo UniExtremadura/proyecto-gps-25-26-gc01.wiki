@@ -30,37 +30,36 @@ El proceso concluye con una **tabla resumen de estimaciones**, que refleja el es
 
 | HU  | Abdel | Alvaro | Joel | Alberto | Javier | Media |
 |:-----:|:-------:|:--------:|:------:|:---------:|:--------:|:-------:|
-| 1   | M - Perfeccionismo en el frontend. No es trivial     |  S     |  M    |  S     |  S     |  S     |
-| 2   | S     | M - Profundización con pasarela     |   S   |   S    |   M    | S     |
-| 3   | L     | L      | M    | M     | L      | L     |
-| 4   | S     | S      | S    | S     | S      | S     |
-| 5   | S     | M      | M    | S     | M      | M     |
-| 6   | XS    | M      | L    | L     | L      | M     |
-| 7   | S     | S      | S    | XS    | S      | S     |
-| 8   | L     | M      | M    | L     | M      | M     |
-| 9   | XS    | S      | S    | XS    | L      | S     |
-| 10  | XL    | L      | L    | L     | XL     | L     |
-| 11  | S     | S      | S    | XS    | S      | S     |
-| 12  | M     | M      | M    | M     | M      | M     |
-| 13  | XS    | XS     | XS   | XS    | XS     | XS    |
-| 14  | XS    | XS     | S    | XS    | XS     | XS    |
-| 15  | M     | M      | M    | M     | M      | M     |
-| 16  | S     | S      | XS   | S     | S      | S     |
-| 17  | S     | S      | XS   | S     | S      | S     |
-| 18  | **Descartado**      |  **Descartado**      | **Descartado**     | **Descartado**      | **Descartado**       |  **Descartado**     |
-| 19  | M     | M      | L    | M     | M      | M     |
-| 20  | L     | L      | L    | L     | L      |  L     |
-| 21  | XS    | XS     | S    | XS    | XS       |   XS    |
-| 22  | S     | S      | M    | S     | S      |    S   |
-| 23  | S     | S      | M    | S     | XS     |     S  |
-| 24  | M     | L      | L    | L     | L      |   L    |
-| 25  | M     | L      | L    | L     | L      |   L   |
-| 26  | **Descartado**      |  **Descartado**      | **Descartado**     | **Descartado**      |  **Descartado**      | **Descartado**      |
-| 27  | **Descartado**      |  **Descartado**      |  **Descartado**    | **Descartado**      |  **Descartado**      | **Descartado**      |
-| 28  | S     | S      | S    | S     | S      |  S     |
-| 29  | S     | S      | M    | S     | M      |  S     |
-| 30  | XS    | XS     | XS   | XS    | XS     |  XS    |
-| 31  | XS    | XS     | XS   | XS    | XS     |   XS  |
+| HU1: Visualizar contenido de compra  | M - Perfeccionismo en el frontend. No es trivial     |  S     |  M    |  S     |  S     |  S     |
+| HU2: Visualizar métodos de pago  | S     | M - Profundización con pasarela     |   S   |   S    |   M    | S     |
+| HU3: Visualizar reseñas de producto  | L     | L      | M    | M     | L      | L     |
+| HU4: Aplicar filtro por artista  | S     | M      | M    | S     | M      | M     |
+| HU5: Búsquedas más recientes  | XS    | M      | L    | L     | L      | M     |
+| HU6: Filtros por género musical   | S     | S      | S    | XS    | S      | S     |
+| HU7: Filtrar por ventas   | L     | M      | M    | L     | M      | M     |
+| HU8: Credenciales privadas   | XS    | S      | S    | XS    | L      | S     |
+| HU9: Privacidad método de pago  | XL    | L      | L    | L     | XL     | L     |
+| HU10: Crear cuenta  | S     | S      | S    | XS    | S      | S     |
+| HU11: Editar datos personales  | M     | M      | M    | M     | M      | M     |
+| HU12: Posibilidad de eliminar cuenta  | XS    | XS     | XS   | XS    | XS     | XS    |
+| HU13: Asignar roles para controlar permisos  | XS    | XS     | S    | XS    | XS     | XS    |
+| HU14: Géneros musicales al registrarte  | M     | M      | M    | M     | M      | M     |
+| HU15: Visualizar perfil con información personalizada  | S     | S      | XS   | S     | S      | S     |
+| HU16: Notificar al completar acción  | S     | S      | XS   | S     | S      | S     |
+| HU17: Notificar al actualizar catálogo productos | **Descartado**      |  **Descartado**      | **Descartado**     | **Descartado**      | **Descartado**       |  **Descartado**     |
+| HU18: Notificar promociones y descuentos  | S     | S      | XS    | M     | S      | S    |
+| HU19: Notificar interacciones entre artistas y seguidores  | S     | L      | M    | M     | L      |  M     |
+| HU20: Personalización de notificaciones  | M    | M     | S    | L    | M       |   M    |
+| HU21: Historial y gestión de notificaciones  | S     | S      | M    | S     | S      |    S   |
+| HU22: Reproducir canciones dentro de la aplicación  | M     | M      | M    | S     | L     |     M  |
+| HU23: Acceder al perfil del artista desde canción/álbum  | M     | L      | L    | L     | L      |   L    |
+| HU24: Añadir comentarios dentro de canción/álbum  | XS     | XS      | XS    | XS     | S      |   XS   |
+| HU25: Interacción con el contenido sin interrupciones  | S      |  M      | S     | S      |  XS      | S      |
+| HU26: Listar compras por filtros  | M      |  S     |  M    | M      |  L      | M     |
+| HU27: Conocer estado de la compra  | S     | S      | S    | S     | S      |  S     |
+| HU28: Visualizar información de la compra  | S     | S      | M    | S     | M      |  S     |
+| HU29: Modificar información de compra  | M    | M     | L   | L    | S     |  M    |
+| HU30: Borrar productos de la compra  | XS    | XS     | XS   | XS    | XS     |   XS  |
 
 
 ## Anexo: Leyenda del método de votación (T-shirts)
