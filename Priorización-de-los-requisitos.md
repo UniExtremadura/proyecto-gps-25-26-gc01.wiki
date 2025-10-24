@@ -25,34 +25,33 @@ Con las categorías de esta tabla se puede definir la prioridad de los requisito
 | HU1 | Visualizar contenido de compra                                    | Must have     |
 | HU2 | Visualizar métodos de pago                                        | Must have     |
 | HU3 | Visualizar reseñas de producto                                    | Should have   |
-| HU4 | Notificar al comprar                                              | Must have     |
-| HU5 | Aplicar filtro por artista                                        | Should have   |
-| HU6 | Búsquedas más recientes                                           | Could have    |
-| HU7 | Filtros por género musical                                        | Must have     |
-| HU8 | Filtrar por ventas                                                | Could have    |
-| HU9 | Credenciales privadas                                             | Must have     |
-| HU10| Privacidad método de pago                                         | Must have     |
-| HU11| Crear cuenta                                                      | Must have     |
-| HU12| Editar datos personales                                           | Should have   |
-| HU13| Posibilidad de eliminar cuenta                                    | Must have     |
-| HU14| Asignar roles para controlar permisos                             | Must have     |
-| HU15| Géneros musicales al registrarte                                   | Could have    |
-| HU16| Visualizar perfil con información personalizada                  | Should have   |
-| HU17| Notificar al completar acción                                     | Could have    |
-| HU18| Notificar al actualizar catálogo productos                        | Won’t have    |
-| HU19| Notificar promociones y descuentos                                | Could have    |
-| HU20| Reproducir canciones dentro de la aplicación                      | Must have     |
-| HU21| Acceder al perfil del artista desde canción/álbum                | Should have   |
-| HU22| Añadir comentarios dentro de canción/álbum                        | Should have   |
-| HU23| Interacción con el contenido sin interrupciones                   | Must have     |
-| HU24| Estadísticas de uso de la aplicación                               | Should have   |
-| HU25| Estadísticas de rendimiento de aplicación                         | Must have     |
-| HU26| Comparar estadísticas semanales para identificar anomalías        | Won’t have    |
-| HU27| Recomendaciones sobre mejoras de rendimiento                      | Won’t have    |
-| HU28| Visualizar el catálogo de productos disponibles                   | Must have     |
-| HU29| Filtros de búsquedas en los productos                              | Must have     |
-| HU30| Visualizar stock de producto antes de comprarlo                   | Could have    |
-| HU31| Seleccionar número de unidades que se desea comprar               | Must have     |
+| HU4 | Aplicar filtro por artista                                        | Should have   |
+| HU5 | Búsquedas más recientes                                           | Could have    |
+| HU6 | Filtros por género musical                                        | Must have     |
+| HU7 | Filtrar por ventas                                                | Could have    |
+| HU8 | Credenciales privadas                                             | Must have     |
+| HU9| Privacidad método de pago                                         | Must have     |
+| HU10| Crear cuenta                                                      | Must have     |
+| HU11| Editar datos personales                                           | Should have   |
+| HU12| Posibilidad de eliminar cuenta                                    | Must have     |
+| HU13| Asignar roles para controlar permisos                             | Must have     |
+| HU14| Géneros musicales al registrarte                                   | Could have    |
+| HU15| Visualizar perfil con información personalizada                  | Should have   |
+| HU16| Notificar al completar acción                                     | Could have    |
+| HU17| Notificar al actualizar catálogo productos                        | Won’t have    |
+| HU18| Notificar promociones y descuentos                                | Could have    |
+| HU19| Notificar interacciones entre artistas y seguidores               | Should have       |
+| HU20| Personalización de notificaciones                                 | Should have    |
+| HU21| Historial y gestión de notificaciones                             | Must have |
+| HU22| Reproducir canciones dentro de la aplicación                      | Must have     |
+| HU23| Acceder al perfil del artista desde canción/álbum                | Should have   |
+| HU24| Añadir comentarios dentro de canción/álbum                        | Should have   |
+| HU25| Interacción con el contenido sin interrupciones                   | Must have     |
+| HU26| Listar compras por filtros                                       | Must have     |
+| HU27| Conocer estado de la compra                                     | Could have     |
+| HU28| Visualizar información de la compra                             | Should have    |
+| HU29| Modificar información de compra                                 | Must have     |
+| HU30|  Borrar productos de la compra                                  | Should have     |
 
 
 [<- Volver al índice](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/%C3%8Dndice-Primera-Entrega-GPS)
