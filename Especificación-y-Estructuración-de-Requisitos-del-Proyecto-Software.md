@@ -29,7 +29,7 @@ A continuación se realizará un mapeo de **requisitos épicos** con su respecti
 | RE5: El sistema debe gestionar notificaciones | _- HU17: Como usuario, quiero recibir notificaciones al completar una acción (comprar, amigos, novedades, etc.)<br>- HU18: Como usuario, quiero recibir notificaciones cuando se actualice el catálogo de productos<br>- HU19: Como usuario, quiero recibir notificaciones de promociones o descuentos a aplicar_ |
 | RE6: El sistema debe permitir reproducir contenido musical | _- HU20: Como usuario, quiero reproducir canciones dentro de la aplicación<br>- HU21: Como usuario, quiero acceder al perfil del artista desde una canción o álbum<br>- HU22: Como usuario, quiero dejar comentarios dentro de una canción o álbum<br>- HU23: Como usuario, quiero interactuar con el contenido sin interrupciones_ |
 | RE7: El sistema debe permitir la publicación de productos | _- HU24: Como usuario, quiero ver estadísticas de mi uso de la aplicación<br>- HU25: Como administrador, quiero ver estadísticas relacionadas con el rendimiento de la aplicación<br>- HU26: Como administrador, quiero comparar estadísticas semanales para identificar anomalías en la aplicación<br>- HU27: Como administrador, quiero recibir recomendaciones sobre mejoras de rendimiento_ |
-| RE8: El sistema debe gestionar compras | _- HU28: Como usuario, quiero visualizar el catálogo de productos disponibles<br>- HU29: Como usuario, quiero aplicar filtros de búsqueda en los productos<br>- HU30: Como usuario, quiero ver el stock del producto antes de comprarlo<br>- HU31: Como usuario, quiero seleccionar el número de unidades que deseo comprar_ |
+| RE8: El sistema debe gestionar compras | _- HU28: Como usuario, quiero listar las compras realizadas aplicando filtros<br>- HU29: Como usuario, quiero conocer el estado en el que se encuentra mi compra<br>- HU30: Como usuario, quiero poder modificar información de una compra pendiente<br>- HU31: Como usuario, quiero poder añadir o borrar uno o varios productos a la compra_ |
 
 Seguidamente, se procede a mapear cada **historia de usuario** con su respectivo **criterio de aceptación** e **importacia**:
 | Historia de Usuario | Criterio de Aceptación | Importancia |
@@ -61,10 +61,11 @@ Seguidamente, se procede a mapear cada **historia de usuario** con su respectivo
 | HU25: Estadísticas de rendimiento de aplicación | - CA46: Aplicar software de terceros en monitorización para crear las estadísticas<br>- CA47 Usar Lansweeper API | Media - Alta |
 | HU26: Comparar estadísticas semanales para identificar anomalías | - CA48: Guardar en la base de datos de estadísticas, las estadísticas semanales para mostrarlas al administrador y remarcar anomalías | Media - Baja |
 | HU27: Recomendaciones sobre mejoras de rendimiento | - CA49: Entrenar modelo de machine learning con datos recogidos de Lansweeper y nos de recomendaciones automatizadas en base a esos datos | Media - Baja |
-| HU28: Visualizar el catálogo de productos disponibles | - CA50: Realizar un deploy en formato grid 4fr del contenido<br>- CA51: Schroll vertical para acceder a más contenido<br>- CA52: Botón para "ver menos contenido" | Media - Alta |
-| HU29: Filtros de búsquedas en los productos | - CA53: Elección en el apartado de **Buscar** de todos los filtros que puedes introducir | Media |
-| HU30: Visualizar stock de producto antes de comprarlo | - CA54: Añadir información de disponibilidad de stock al lado del nombre del producto desplegado | Media - Baja |
-| HU31: Seleccionar número de unidades que se desea comprar | - CA55: Añadir un proceso de pago por pasos en el que se pregunte al usuario mientras está realizando la compra, el número de unidades que desea comprar | Media |
+| HU28: Listar compras por filtros | - CA50: Filtrar compras por fecha de realización, vendedor o estado.<br>- CA51: Definición de los campos asociados a cada compra. Mostrar ID del producto, fecha, lista de productos, estado, precio total.<br>- CA52: Si no se aplican filtros en el listado, mostrar todas las compras realizadas por el usuario.<br> -CA53: Aislamiento de datos. Usuario A solo puede ver sus compras, no las del usuario B.<br>- CA54: Ordenar la información por fecha. Mostrar compras más recientes primero. | Media - Alta |
+| HU29: Conocer estado de la compra | - CA55: Definir estados: Implementar el flujo de Confirmado -> En preparación -> Enviado -> Entregado/Cancelado.<br>- CA56: Mostrar estado: Mostrar estado de la compra en el despliegue de su información y en la información de compra.<br>- CA57: Mostrar progreso del estado: Si el estado es "Enviado", mostrar ubicación de recogida. | Media - Baja |
+| HU30: Visualizar información de la compra |- CA58: Visualizar precio total de la compra.<br>- CA59: Mostrar secciones completas: - Pedido: Id, Fecha, Estado, Total. - Envío: Dirección completa. Productos: Nombre, imagen, precio, total | Media |
+| HU31: Modificar información de compra | | Media |
+| HU32: Borrar productos de la compra  | | Media |
 
 # Requisitos Fuera de Alcance
 
@@ -172,16 +173,21 @@ RE7: El sistema debe mostrar estadísticas
     └── CA49: Entrenar modelo de machine learning con datos recogidos de Lansweeper y nos de recomendaciones automatizadas en base a esos datos
 
 RE8: El sistema debe gestionar el merchandising
-├── HU28: Visualizar el catálogo de productos disponibles
-|   ├── CA50: Realizar un deploy en formato grid 4fr del contenido
-|   ├── CA51: Schroll vertical para acceder a más contenido
-|   └── CA52: Botón para "ver más contenido" o "ver menos contenido"
-├── HU29: Filtros de búsqueda en los productos
-|   └── CA53: Elección en el apartado de Buscar de todos los filtros que puedes introducir
-├── HU30: Visualizar stock del producto antes de comprarlo
-|   └── CA54: Añadir información de disponibilidad de stock al lado del nombre del producto desplegado
-└── HU31: Seleccionar número de unidades que se desea comprar
-    └── CA55: Añadir un proceso de pago por pasos en el que se pregunte al usuario mientras está realizando la compra, el número de unidades que desea comprar
+├── HU28: Listar compras por filtros
+|   ├── CA50: Filtrar compras por campos
+|   ├── CA51: Definición de campos asociados a cada compra
+|   ├── CA52: Mostrar todas las compras si no existen filtrados
+|   ├── CA53: Aislamiento de datos
+|   └── CA54: Ordenar por fecha
+├── HU29: Conocer estado de la compra
+|   ├── CA55: Definir estados
+|   ├── CA56: Mostrar estados
+|   └── CA57: Mostrar progreso de estado
+├── HU30: Visualizar información de la compra
+|   ├── CA58: Visualizar precio total de compra
+|   └── CA59: Visualizar secciones completas
+├── HU31: Modificar información de compra
+└── HU32: Borrar productos de la compra
 ```
 
 # Importancia de la granularidad
