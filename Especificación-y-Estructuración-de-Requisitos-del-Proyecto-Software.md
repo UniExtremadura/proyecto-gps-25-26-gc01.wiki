@@ -28,7 +28,7 @@ A continuación se realizará un mapeo de **requisitos épicos** con su respecti
 | RE4: El sistema debe gestionar usuarios | _- HU11: Como usuario, quiero poder crear mi cuenta en la aplicación<br>- HU12: Como usuario, quiero poder editar mis datos personales<br>- HU13: Como usuario, quiero poder eliminar mi cuenta si lo deseo<br>- HU14: Como administrador, quiero asignar roles para controlar permisos<br>- HU15: Como usuario, quiero establecer mis géneros musicales favoritos al registrarme<br>- HU16: Como usuario, quiero visualizar mi perfil con mi información personalizada_ |
 | RE5: El sistema debe gestionar notificaciones | _- HU17: Como usuario, quiero recibir notificaciones al completar una acción (comprar, amigos, novedades, etc.)<br>- HU18: Como usuario, quiero recibir notificaciones cuando se actualice el catálogo de productos<br>- HU19: Como usuario, quiero recibir notificaciones de promociones o descuentos a aplicar<br>- HU20: Como usuario, quiero que se notifique la interacción entre artistas y seguidores<br>- HU21: Como usuario, quiero poder personalizar qué tipos de notificaciones recibir y por qué canal<br>- HU22: Como usuario, quiero poder visualizar el historial de mis notificaciones dentro de la aplicación_ |
 | RE6: El sistema debe permitir reproducir contenido musical | _- HU23: Como usuario, quiero reproducir canciones dentro de la aplicación<br>- HU24: Como usuario, quiero acceder al perfil del artista desde una canción o álbum<br>- HU25: Como usuario, quiero dejar comentarios dentro de una canción o álbum<br>- HU26: Como usuario, quiero interactuar con el contenido sin interrupciones_ |
-| RE7: El sistema debe gestionar compras | _- HU27: Como usuario, quiero listar las compras realizadas aplicando filtros<br>- HU28: Como usuario, quiero conocer el estado en el que se encuentra mi compra<br>- HU29: Como usuario, quiero poder modificar información de una compra pendiente<br>- HU30: Como usuario, quiero poder añadir o borrar uno o varios productos a la compra_ |
+| RE7: El sistema debe gestionar compras | _- HU27: Como usuario, quiero listar las compras realizadas aplicando filtros<br>- HU28: Como usuario, quiero conocer el estado en el que se encuentra mi compra<br>- HU29: Como usuario, quiero obtener información de la compra realizada<br>- HU30: Como usuario, quiero poder modificar información de una compra pendiente<br>- HU31: Como usuario, quiero poder añadir o borrar uno o varios productos a la compra_ |
 
 Seguidamente, se procede a mapear cada **historia de usuario** con su respectivo **criterio de aceptación** e **importacia**:
 | Historia de Usuario | Criterio de Aceptación | Importancia |
@@ -52,19 +52,18 @@ Seguidamente, se procede a mapear cada **historia de usuario** con su respectivo
 | HU17: Notificar al completar acción | - CA34: Personalizar las notificaciones con librerías externas para que se muestren mejor las notificaciones | Media - Baja |
 | HU18: Notificar al actualizar catálogo productos | - CA35: Personalizar este tipo de notificaciones para llamar la atención y enviar a través de correo electrónico asociado al usuario, además de notificarlo en la aplicación | Media |
 | HU19: Notificar promociones y descuentos | - CA36: Personalizar este tipo de notificaciones para llamar la atención y enviar a través de correo electrónico asociado al usuario, además de notificarlo en la aplicación | Media |
-| HU20: Reproducir canciones dentro de la aplicación | - CA37: Crear un reproductor musical dentro de la aplicación y al seleccionar una canción, se reproduce<br> - CA38: Añadir al reproductor los iconos de pausar-reproducir-repetir-siguiente-anterior si se escucha un álbum | Media |
-| HU21: Acceder al perfil del artista desde canción/álbum | - CA39: Añadir enlace hacia artista debajo de cada título de las canciones mostradas al usuario<br>- CA40: Añadir enlace a artista en el reproductor de una canción | Media - Baja |
-| HU22: Añadir comentarios dentro de canción/álbum | - CA41: Botón en el reproductor musical para poder añadir comentarios<br>- CA42: En la descripción de la canción/álbum añadir botón para añadir comentarios | Media - Baja |
-| HU23: Interacción con el contenido sin interrupciones | - CA43: Formato sencillo de interacción con el contenido, incluyendo animaciones sencillas que se ejecuten en un instante de tiempo mínimo | Media - Baja |
-| HU24: Estadísticas de uso de la aplicación | - CA44: Recoger datos proporcionados por las APIs de los microservicios implementados para construir las estadísticas<br> - CA45: Guardar en la tabla de usuario el atributo "tiempo de uso diario" y "tiempo de uso semanal" para cada tupla y así poder hacer balances de tiempo de uso | Media |
-| HU25: Estadísticas de rendimiento de aplicación | - CA46: Aplicar software de terceros en monitorización para crear las estadísticas<br>- CA47 Usar Lansweeper API | Media - Alta |
-| HU26: Comparar estadísticas semanales para identificar anomalías | - CA48: Guardar en la base de datos de estadísticas, las estadísticas semanales para mostrarlas al administrador y remarcar anomalías | Media - Baja |
-| HU27: Recomendaciones sobre mejoras de rendimiento | - CA49: Entrenar modelo de machine learning con datos recogidos de Lansweeper y nos de recomendaciones automatizadas en base a esos datos | Media - Baja |
-| HU28: Listar compras por filtros | - CA50: Filtrar compras por fecha de realización, vendedor o estado.<br>- CA51: Definición de los campos asociados a cada compra. Mostrar ID del producto, fecha, lista de productos, estado, precio total.<br>- CA52: Si no se aplican filtros en el listado, mostrar todas las compras realizadas por el usuario.<br> -CA53: Aislamiento de datos. Usuario A solo puede ver sus compras, no las del usuario B.<br>- CA54: Ordenar la información por fecha. Mostrar compras más recientes primero. | Media - Alta |
-| HU29: Conocer estado de la compra | - CA55: Definir estados: Implementar el flujo de Confirmado -> En preparación -> Enviado -> Entregado/Cancelado.<br>- CA56: Mostrar estado: Mostrar estado de la compra en el despliegue de su información y en la información de compra.<br>- CA57: Mostrar progreso del estado: Si el estado es "Enviado", mostrar ubicación de recogida. | Media - Baja |
-| HU30: Visualizar información de la compra |- CA58: Visualizar precio total de la compra.<br>- CA59: Mostrar secciones completas: - Pedido: Id, Fecha, Estado, Total. - Envío: Dirección completa. Productos: Nombre, imagen, precio, total | Media |
-| HU31: Modificar información de compra | | Media |
-| HU32: Borrar productos de la compra  | | Media |
+| HU20: Notificar interacciones entre artistas y seguidores | - CA01: Cuando un usuario comienza a seguir a un artista se genera una notificación tipo “nuevo seguidor” para el artista.<br>- CA02: Cuando un artista publica un nuevo álbum o canción se envía una notificación a todos los seguidores del artista indicando el nombre del lanzamiento. | Media |
+| HU21: Personalización de notificaciones | - CA01: El usuario puede activar o desactivar tipos específicos de notificaciones (por ejemplo: lanzamientos, compras, seguidores, promociones).<br>- CA02: El usuario puede seleccionar el canal de recepción (correo electrónico, notificación en la app o ambos). | Media |
+| HU22: Historial y gestión de notificaciones | - CA01: El sistema debe almacenar todas las notificaciones generadas, con su tipo, fecha, hora y estado (leída/no leída).<br>- CA02: El usuario puede consultar su historial de notificaciones a través de la interfaz web.<br>- CA03: El usuario puede marcar notificaciones como leídas o no leídas manualmente. | Media |
+| HU23: Reproducir canciones dentro de la aplicación | - CA37: Crear un reproductor musical dentro de la aplicación y al seleccionar una canción, se reproduce<br> - CA38: Añadir al reproductor los iconos de pausar-reproducir-repetir-siguiente-anterior si se escucha un álbum | Media |
+| HU24: Acceder al perfil del artista desde canción/álbum | - CA39: Añadir enlace hacia artista debajo de cada título de las canciones mostradas al usuario<br>- CA40: Añadir enlace a artista en el reproductor de una canción | Media - Baja |
+| HU25: Añadir comentarios dentro de canción/álbum | - CA41: Botón en el reproductor musical para poder añadir comentarios<br>- CA42: En la descripción de la canción/álbum añadir botón para añadir comentarios | Media - Baja |
+| HU26: Interacción con el contenido sin interrupciones | - CA43: Formato sencillo de interacción con el contenido, incluyendo animaciones sencillas que se ejecuten en un instante de tiempo mínimo | Media - Baja |
+| HU27: Listar compras por filtros | - CA50: Filtrar compras por fecha de realización, vendedor o estado.<br>- CA51: Definición de los campos asociados a cada compra. Mostrar ID del producto, fecha, lista de productos, estado, precio total.<br>- CA52: Si no se aplican filtros en el listado, mostrar todas las compras realizadas por el usuario.<br> -CA53: Aislamiento de datos. Usuario A solo puede ver sus compras, no las del usuario B.<br>- CA54: Ordenar la información por fecha. Mostrar compras más recientes primero. | Media - Alta |
+| HU28: Conocer estado de la compra | - CA55: Definir estados: Implementar el flujo de Confirmado -> En preparación -> Enviado -> Entregado/Cancelado.<br>- CA56: Mostrar estado: Mostrar estado de la compra en el despliegue de su información y en la información de compra.<br>- CA57: Mostrar progreso del estado: Si el estado es "Enviado", mostrar ubicación de recogida. | Media - Baja |
+| HU29: Visualizar información de la compra |- CA58: Visualizar precio total de la compra.<br>- CA59: Mostrar secciones completas: - Pedido: Id, Fecha, Estado, Total. - Envío: Dirección completa. Productos: Nombre, imagen, precio, total | Media |
+| HU30: Modificar información de compra | | Media |
+| HU31: Borrar productos de la compra  | | Media |
 
 # Requisitos Fuera de Alcance
 
@@ -92,10 +91,6 @@ RE1: El sistema debe permitir comprar un artículo en la tienda
 |   ├── CA06: Inserción de nuevo atributo a tabla de Productos que esté formado por una lista de reseñas asociada a cada tupla de la tabla
 |   ├── CA07: Botón para añadir reseñas de un producto
 |   └── CA08: Al clickar en un producto, poder ver todas sus reseñas
-└── HU04: Notificar al comprar
-    ├── CA09: Notificar control de errores en los inputs
-    └── CA10: Personalizar notificaciones con librerías externas para mostrar mejor las notificaciones
-
 
 RE2: El sistema debe permitir buscar contenido
 ├── HU05: Aplicar filtro por artista
@@ -145,6 +140,19 @@ RE5: El sistema debe gestionar notificaciones
 |   └── CA35: Personalizar notificaciones y enviar a través de correo electrónico asociado al usuario, además de notificarlo en la aplicación
 └── HU19: Notificar promociones y descuentos
     └── CA36: Personalizar notificaciones y enviar a través de correo electrónico asociado al usuario, además de notificarlo en la aplicación
+ HU20: Notificar interacciones entre artistas y seguidores 
+ CA01: Cuando un usuario comienza a seguir a un artista se genera una notificación tipo “nuevo seguidor” para el artista.
+ CA02: Cuando un artista publica un nuevo álbum o canción se envía una notificación a todos los seguidores del artista indicando el nombre del lanzamiento. 
+ HU21: Personalización de notificaciones 
+ CA01: El usuario puede activar o desactivar tipos específicos de notificaciones (por ejemplo: lanzamientos, compras, seguidores, promociones).
+ CA02: El usuario puede seleccionar el canal de recepción (correo electrónico, notificación en la app o ambos). 
+ HU22: Historial y gestión de notificaciones 
+ CA01: El sistema debe almacenar todas las notificaciones generadas, con su tipo, fecha, hora y estado (leída/no leída).
+ CA02: El usuario puede consultar su historial de notificaciones a través de la interfaz web.
+ CA03: El usuario puede marcar notificaciones como leídas o no leídas manualmente. 
+
+└── HU19: Notificar promociones y descuentos
+    └── CA36: Personalizar notificaciones y enviar a través de correo electrónico asociado al usuario, además de notificarlo en la aplicación
 
 RE6: El sistema debe permitir reproducir contenido musical
 ├── HU20: Reproducir canciones dentro de la aplicación
@@ -159,17 +167,7 @@ RE6: El sistema debe permitir reproducir contenido musical
 └── HU23: Interacción con el contenido sin interrupciones
     └── CA43: Formato sencillo de interacción con el contenido, incluyendo animaciones sencillas que se ejecuten en un instante de tiempo mínimo
 
-RE7: El sistema debe mostrar estadísticas
-├── HU24: Estadísticas de uso de la aplicación
-|   ├── CA44: Recoger datos proporcionados por las APIs de los microservicios implementados para construir las estadísticas
-|   └── CA45: Guardar en la tabla de usuario atributo "tiempo de uso diario" y "tiempo de uso semanal" para cada tupla y poder hacer balances de tiempo de uso
-├── HU25: Estadísticas de rendimiento de aplicación
-|   ├── CA46: Aplicar software de terceros en monitorización para crear las estadísticas
-|   └── CA47: Usar Lansweeper API
-├── HU26: Comparar estadísticas semanales para identificar anomalías
-|   └── CA48: Guardar en la base de datos de estadísticas, las estadísticas semanales para mostrarlas al administrador y remarcar anomalías
-└── HU27: Recomendaciones sobre mejoras de rendimiento
-    └── CA49: Entrenar modelo de machine learning con datos recogidos de Lansweeper y nos de recomendaciones automatizadas en base a esos datos
+
 
 RE8: El sistema debe gestionar el merchandising
 ├── HU28: Listar compras por filtros
@@ -212,7 +210,6 @@ Dentro del proyecto cabe destacar que para llevar acabo ciertas acciones es nece
 - **RE1 (Comprar) ↔ RE3 (Seguro)**: Las compras requieren seguridad en datos y pagos
 - **RE1 (Comprar) ↔ RE4 (Usuarios)**: Necesita usuarios registrados para completar compras
 - **RE4 (Usuarios) ↔ RE6 (Reproducir)**: Los usuarios personalizan su experiencia musical
-- **RE7 (Estadísticas) ↔ RE8 (Merchandising)**: Las estadísticas mejoran la gestión del catálogo
 
 ### **2. Interdependencias Funcionales Críticas**
 
