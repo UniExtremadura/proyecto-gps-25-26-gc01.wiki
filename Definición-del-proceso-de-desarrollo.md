@@ -13,8 +13,21 @@ Se emplea la nomenclatura oficial del marco Scrum para definir las actividades y
 | Product Backlog Refinement | Priorización y declaración de requisitos | Sí |
 | Sprint Planning | Planificación del sprint: Selección de historias de usuario a realizar y estimación de esfuerzo | Sí |
 | Daily Scrum | Reunicón diaria de seguimiento (15 min) | 2 días a la semana |
+| Sprint Execution | Implementación de historias de usuario asignadas | Sí |
 | Sprint Review | Revisión del trabajo realizado en el sprint y presentación del mismo a los interesados | Sí |
 | Sprint Restrospective | Revisión y reflexión interna del equipo para mejorar en el siguiente Sprint | Sí | 
+
+### Secuencialidad entre las actividades definidas
+```mermaid
+flowchart TD
+    A[Product Backlog Refinement] --> | Refinamiento | B(Sprint Planning)
+    B --> | Asignación Trabajo | C(Sprint Execution)
+    C --> D{Fin del Sprint}
+    D --> | Sí | E(Sprint Review)
+    E --> | Retroalimentación interna | F(Sprint Restrospective)
+    D --> | No | C
+    F --> | Comienzo de nuevo sprint | A 
+```
 
 ## Definition of Ready (DoR)
 La **Definición de Ready** establece los criterios mínimos por los que debe de pasar y cumplir cada historia de usuario registrada en el **Product Backlog**  antes de ser seleccionada para su desarrollo dentro de un Sprint.
