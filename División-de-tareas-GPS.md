@@ -16,6 +16,6 @@ Tabla con la información de reparto de tareas
 | Gráficas de viabilidad (Excel)      | Álvaro y Joel        | 08/10/25            | ✅ Finalizado                     |       3 horas cada uno         | 
 | Planificación en ProjectLibre | Álvaro        | 10/10/25            | ✅ Finalizado                     |       4 horas          | 
 | Mejora práctica | Álvaro y Joel       | 24/10/25            | ✅ Finalizado                     |       4 horas cada uno         | 
-| Mejora con feedbak práctica 1 | 25/10/25 | ✅ Finalizado | 3h, 20min |
+| Mejora con feedbak práctica 1 | Álvaro | 25/10/25 | ✅ Finalizado | 3h, 20min |
 
 ---
