@@ -8,22 +8,33 @@ La capacidad de un equipo es la cantidad de trabajo que dicho equipo puede compl
 # Planificación de la capacidad del equipo
 La planificación debe recoger, por semana en nuestro caso, las horas que cada miembro dedica a actividades relacionadas con GPS y ASEE, separando reuniones (sesiones) del trabajo productivo (creación de requisitos, desarrollo, etc.). Con esos datos obtenemos las horas-esfuerzo del equipo.
 
-Tabla Horas-Esfuerzo Semanales
-| Miembros | Media horas/semana GPS | Horas ASEE (no requisitos) | Horas sesiones GPS+ASEE | Horas implementación ASEE | Horas totales proyecto ASEE + GPS |
+## Tabla Horas-Esfuerzo Semanales
+| Miembros | Horas Gestión/Trabajo | Otras tareas | Horas sesiones GPS+ASEE | Horas implementación | Total horas dedicadas |
 |:----------:|:---------:|:-----------:|:---------:|:---------:|:---------:|
-| Álvaro | 6 | 7 | 4 | 9 | 26 |
-| Abdel | 3 | 7 | 4 | 10 | 24 |
-| Joel | 7 | 8 | 4 | 6 | 25 |
-| Javier | 5 | 6 | 4 | 7 | 22 |
-| Alberto | 3 | 8 | 4 | 11 | 26 |
+| Product Owner | 5 | 5 | 8 | 9 | 27 |
+| Tech Leader | 3 | 4 | 8 | 10 | 25 |
+| Scrum Master | 6 | 6 | 8 | 7 | 27 |
+| DevOps | 5 | 6 | 8 | 9 | 28 |
+| Developer | 1 | 3 | 8 | 11 | 23 |
+
+### Significado de las columnas asociadas a la tabla
+- **Horas Gestión/Trabajo**: Horas dedicadas cada semana a la documentación y gestión de cada una de los entregables de GPS y ASEE.
+- **Otras tareas**: Horas dedicadas cada semana al aprendizaje tecnologías necesarias para completar las funcionalidades de las historias de usuario.
+- **Horas sesiones GPS+ASEE**: Horas dedicada cada semana a las clases de teoría y práctica de las asignaturas ASEE + GPS.
+- **Horas implementación**: Horas dedicadas cada semana a la implementación de las funcionalidades requeridas para completar las historias de usuario.
+- **Total horas dedicadas**: Total de horas semanales dedicadas por cada miembro del equipo al conjunto de asignaturas de ASEE-GPS. 
 
 ## Fórmulas utilizadas
-* **Horas totales por miembro**: Media GPS + Horas ASEE (no reqs) + Horas sesiones + Horas creación requisitos.
-* **Capacidad equipo** = ∑(Horas totales por miembroᵢ) = 100h/semana 
-* **Capacidad efectiva** = Capacidad equipo * (1 - buffer) -> 100 * 0.8 = 80h/semana
+* **Horas totales por miembro**: Horas Gestión/Trabajo + Otras tareas + Horas sesiones GPS+ASEE + Horas implementación.
+* **Capacidad equipo** = ∑(Horas totales por miembroᵢ) = 130h/semana 
+* **Capacidad efectiva del equipo** = Capacidad equipo * (1 - buffer) -> 130 * 0.8 = 104h/semana
+* **Capacidad efectiva Product Owner** = Horas totales por miembro * (1 - buffer) -> 27 * 0.8 = 21,6 h/semana
+* **Capacidad efectiva Tech Leader** = Horas totales por miembro * (1 - buffer) -> 25 * 0.8 = 20 h/semana
+* **Capacidad efectiva Scrum Master** = Horas totales por miembro * (1- buffer) -> 27 * 0,8 = 21,6 h/semana
+* **Capacidad efectiva DevOps** = Horas totales por miembro * (1 - buffer) -> 28 * 0,8 = 22,4 h/semana
+* **Capacidad efectiva Developer** = Horas totales por miembro * (1 - buffer) -> 23 * 0,8 = 18,4 h/semana
 
 El buffer hace referencia a horas relacionadas a imprevistos, ausencias y retrasos. De esta manera, no se utiliza el 100% de capacidad efectiva para planificar tareas. Sería lo ideal, pero no se puede conseguir.
-
 
 ## Esfuerzo de requisitos
 Teniendo en cuenta la prioridad asignada a los requisitos [MoSCow](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/Priorizaci%C3%B3n-de-los-requisitos) y la complejidad de realización de los mismos [Planning Poker](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/Estimaci%C3%B3n-de-los-requisitos-con-Planning-Pocker), se ha estimado el tiempo aproximado de implementación, así como el sprint en el que se llevarán a cabo.
@@ -64,5 +75,7 @@ H27 - Recomendaciones sobre mejoras de rendimiento| Won’t | 0 | —
 
 Sumando el esfuerzo de todos los requisitos, nos da un total de 104 horas dedicadas a la implementación de lo mismo. Esto nos da un margen de 25 horas para corregir imprevistos o implementar requisitos menos prioritarios.
 
+> ¡IMPORTANTE! -> La capacidad efectiva que tiene un miembro del equipo a la semana, para ASE+GPS, no tiene por qué completarse al 100%, pueden existir variaciones que luego se compensarán en la tarea de **TESTING**, dedicada para ser realizada en el tercer sprint.
+Además, en las horas estimadas a cada historia de usuario, se hace uso de las horas representadas en la columna **Horas implementación** en la **Tabla Horas-Esfuerzo Semanales**
 
 [<- Volver al índice](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/%C3%8Dndice-Primera-Entrega-GPS)
