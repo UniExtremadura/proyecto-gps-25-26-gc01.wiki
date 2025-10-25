@@ -6,8 +6,15 @@ Cada sprint iniciará los miércoles durante la hora de laboratorio, donde se re
 
 Durante el fin de semana, se llevará a cabo una reunión de seguimiento con todos los miembros del grupo para revisar los avances, exponer posibles problemas y coordinar soluciones. En caso de surgir inconvenientes específicos, se programarán reuniones adicionales con los miembros cuyo rol esté directamente relacionado con el requisito afectado. Todas las reuniones deberán quedar documentadas para mantener un historial claro del progreso y las decisiones tomadas.
 
-## Conclusiones de cada Sprint
-Al finalizar cada sprint, el equipo llevará a cabo una revisión del sprint con los interesados en el proyecto. En esta sesión se presentará el incremento del producto desarrollado, se recogerán comentarios y observaciones, y se identificarán los ajustes o mejoras a incorporar en el siguiente sprint. A lo largo de la elaboración del proyecto se realizará una gráfica en la que se vaya marcando como completado cada uno de los requisitos.
+## Nomenclatura de metodología Scrum seguida
+Se emplea la nomenclatura oficial del marco Scrum para definir las actividades y artefactos:
+| Evento Scrum | Descripción | ¿Se realiza? |
+|--------------|-------------|--------------|
+| Product Backlog Refinement | Priorización y declaración de requisitos | Sí |
+| Sprint Planning | Planificación del sprint: Selección de historias de usuario a realizar y estimación de esfuerzo | Sí |
+| Daily Scrum | Reunicón diaria de seguimiento (15 min) | 2 días a la semana |
+| Sprint Review | Revisión del trabajo realizado en el sprint y presentación del mismo a los interesados | Sí |
+| Sprint Restrospective | Revisión y reflexión interna del equipo para mejorar en el siguiente Sprint | Sí | 
 
 ## Definition of Ready (DoR)
 La **Definición de Ready** establece los criterios mínimos por los que debe de pasar y cumplir cada historia de usuario registrada en el **Product Backlog**  antes de ser seleccionada para su desarrollo dentro de un Sprint.
@@ -47,5 +54,8 @@ Se ha actualizado la documentación asociada a la funcionalidad, detallando su f
 El código respeta las normas establecidas para el proyecto (principio de responsabilidad única, legibilidad, documentación interna, etc)
 7. **Aprobación del Product Owner**:
 El Product Owner confirma que la funcionalidad cumple con los criterios de aceptación definidos en el **backlog**.
+
+## Conclusiones de cada Sprint
+Al finalizar cada sprint, el equipo llevará a cabo una revisión del sprint con los interesados en el proyecto. En esta sesión se presentará el incremento del producto desarrollado, se recogerán comentarios y observaciones, y se identificarán los ajustes o mejoras a incorporar en el siguiente sprint. A lo largo de la elaboración del proyecto se realizará una gráfica en la que se vaya marcando como completado cada uno de los requisitos.
 
 [<- Volver al índice](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/%C3%8Dndice-Primera-Entrega-GPS)
