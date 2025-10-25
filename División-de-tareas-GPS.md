@@ -14,7 +14,7 @@ Tabla con la información de reparto de tareas
 | T-1.5 Definición del modelo    | Joel                | 01/10/25            | ✅ Finalizado                      | 1 hora                  | 
 | Formatear tablas de esfuerzo en la wiki       | Álvaro              | 08/10/25            | ✅ Finalizado       | 2 horas                  | 
 | Gráficas de viabilidad (Excel)      | Álvaro y Joel        | 08/10/25            | ✅ Finalizado                     |       3 horas cada uno         | 
-| Planificación en ProjectLibre | Álvaro        | 10/10/25            | ✅ Finalizado                     |       4 horas          | 
+| Planificación en ProjectLibre | Álvaro        | 25/10/25            | ✅ Finalizado                     |       6 horas          | 
 | Mejora práctica | Álvaro y Joel       | 24/10/25            | ✅ Finalizado                     |       4 horas cada uno         | 
 | Mejora con feedbak práctica 1 | Álvaro | 25/10/25 | ✅ Finalizado | 3h, 20min |
 
