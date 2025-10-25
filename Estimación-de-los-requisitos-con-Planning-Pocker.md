@@ -30,46 +30,46 @@ El proceso concluye con una **tabla resumen de estimaciones**, que refleja el es
 
 | HU  | Abdel | Alvaro | Joel | Alberto | Javier | Media |
 |:-----:|:-------:|:--------:|:------:|:---------:|:--------:|:-------:|
-| HU1: Visualizar contenido de compra  | M - Perfeccionismo en el frontend. No es trivial     |  S     |  M    |  S     |  S     |  S     |
-| HU2: Visualizar métodos de pago  | S     | M - Profundización con pasarela     |   S   |   S    |   M    | S     |
-| HU3: Visualizar reseñas de producto  | L     | L      | M    | M     | L      | L     |
-| HU4: Aplicar filtro por artista  | S     | M      | M    | S     | M      | M     |
-| HU5: Búsquedas más recientes  | XS    | M      | L    | L     | L      | M     |
+| HU1: Visualizar contenido de compra  | M  |  M     |  M    |  S     |  S     |  M     |
+| HU2: Visualizar métodos de pago  | S   | M   |   M   |   S    |   M    | M   |
+| HU3: Visualizar reseñas de producto  | M     | S  | S  | S     | L      | S     |
+| HU4: Aplicar filtro por artista  | S  | M      | S    | S     | M      | S     |
+| HU5: Búsquedas más recientes  | XS    | M      | S    | S     | L      | S     |
 | HU6: Filtros por género musical   | S     | S      | S    | XS    | S      | S     |
 | HU7: Filtrar por ventas   | L     | M      | M    | L     | M      | M     |
 | HU8: Credenciales privadas   | XS    | S      | S    | XS    | L      | S     |
 | HU9: Privacidad método de pago  | XL    | L      | L    | L     | XL     | L     |
 | HU10: Crear cuenta  | S     | S      | S    | XS    | S      | S     |
-| HU11: Editar datos personales  | M     | M      | M    | M     | M      | M     |
-| HU12: Posibilidad de eliminar cuenta  | XS    | XS     | XS   | XS    | XS     | XS    |
+| HU11: Editar datos personales  | S     | S      | S   | S    | M      | S     |
+| HU12: Posibilidad de eliminar cuenta  | XS    | XS     | S   | XS    | S     | S    |
 | HU13: Asignar roles para controlar permisos  | XS    | XS     | S    | XS    | XS     | XS    |
-| HU14: Géneros musicales al registrarte  | M     | M      | M    | M     | M      | M     |
+| HU14: Géneros musicales al registrarte  | M     | S      | S    | S     | M      | S     |
 | HU15: Visualizar perfil con información personalizada  | S     | S      | XS   | S     | S      | S     |
 | HU16: Notificar al completar acción  | S     | S      | XS   | S     | S      | S     |
 | HU17: Notificar al actualizar catálogo productos | **Descartado**      |  **Descartado**      | **Descartado**     | **Descartado**      | **Descartado**       |  **Descartado**     |
 | HU18: Notificar promociones y descuentos  | S     | S      | XS    | M     | S      | S    |
-| HU19: Notificar interacciones entre artistas y seguidores  | S     | L      | M    | M     | L      |  M     |
-| HU20: Personalización de notificaciones  | M    | M     | S    | L    | M       |   M    |
-| HU21: Historial y gestión de notificaciones  | S     | S      | M    | S     | S      |    S   |
+| HU19: Notificar interacciones entre artistas y seguidores  | S     | L      | S    | S     | L      |  S     |
+| HU20: Personalización de notificaciones  | M    | S     | S    | L    | M       |   S    |
+| HU21: Historial y gestión de notificaciones  | S     | M      | M    | M     | S      |    M   |
 | HU22: Reproducir canciones dentro de la aplicación  | M     | M      | M    | S     | L     |     M  |
-| HU23: Acceder al perfil del artista desde canción/álbum  | M     | L      | L    | L     | L      |   L    |
-| HU24: Añadir comentarios dentro de canción/álbum  | XS     | XS      | XS    | XS     | S      |   XS   |
+| HU23: Acceder al perfil del artista desde canción/álbum  | S     | S      | S    | S     | S      |   S    |
+| HU24: Añadir comentarios dentro de canción/álbum  | S     | S      | M    | XS     | S      |   S   |
 | HU25: Interacción con el contenido sin interrupciones  | S      |  M      | S     | S      |  XS      | S      |
 | HU26: Listar compras por filtros  | M      |  S     |  M    | M      |  L      | M     |
-| HU27: Conocer estado de la compra  | S     | S      | S    | S     | S      |  S     |
-| HU28: Visualizar información de la compra  | S     | S      | M    | S     | M      |  S     |
+| HU27: Conocer estado de la compra  | S     | M      | M    | M     | S      |  M    |
+| HU28: Visualizar información de la compra  | S     | M      | M    | S     | M      |  M |
 | HU29: Modificar información de compra  | M    | M     | L   | L    | S     |  M    |
 | HU30: Borrar productos de la compra  | XS    | XS     | XS   | XS    | XS     |   XS  |
 
 
 ## Anexo: Leyenda del método de votación (T-shirts)
-| Carta | Significado | Descripción |
-|:-------:|:-------------:|:-------------:|
-|**XS**| Muy baja complejidad | La tarea es sencilla, rápida de implementar y con poco riesgo. |
-|**S**|Baja complejidad | La tarea requiere algo más de esfuerzo, pero sigue siendo manejable sin complicaciones. |
-|**M**|Complejidad media | La tarea implica un esfuerzo notable, con cierta incertidumbre o dependencias. |
-|**L**|Alta complejidad | La tarea requiere bastante trabajo, coordinación o puede tener riesgos importantes. |
-|**XL**|Muy alta complejidad | La tarea es extensa, crítica o difícil de abordar sin dividirla en subtareas más pequeñas. |
-|**?**|Incertidumbre|No se dispone de suficiente información para estimar la tarea. Es necesario aclarar requisitos o dependencias. |
+| Carta | Significado | Descripción | Horas Estimadas |
+|:-------:|:-------------:|:-------------:|:------------:|
+|**XS**| Muy baja complejidad | La tarea es sencilla, rápida de implementar y con poco riesgo. | 3 horas |
+|**S**|Baja complejidad | La tarea requiere algo más de esfuerzo, pero sigue siendo manejable sin complicaciones. | 3 horas |
+|**M**|Complejidad media | La tarea implica un esfuerzo notable, con cierta incertidumbre o dependencias. | 4 a 6 horas |
+|**L**|Alta complejidad | La tarea requiere bastante trabajo, coordinación o puede tener riesgos importantes. | 7 a 9 horas |
+|**XL**|Muy alta complejidad | La tarea es extensa, crítica o difícil de abordar sin dividirla en subtareas más pequeñas. | 10+ horas |
+|**?**|Incertidumbre|No se dispone de suficiente información para estimar la tarea. Es necesario aclarar requisitos o dependencias. | ? |
  
  [<- Volver al índice](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/%C3%8Dndice-Primera-Entrega-GPS)
