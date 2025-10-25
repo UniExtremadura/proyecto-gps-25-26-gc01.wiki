@@ -22,7 +22,7 @@ A continuación se realizará un mapeo de **requisitos épicos** con su respecti
 
 | Necesidad (Requisito Épico) | Historias de usuario asociadas |
 |-----------------------------|--------------------------------|
-| RE1: El sistema debe permitir pagar en la tienda<br>| _- HU1: Como usuario, me gustaría poder visualizar el contenido a comprar<br>- HU2: Como usuario, quiero ver los métodos de pago<br>- HU3: Como usuario, quiero ver reseñas de otros usuarios |
+| RE1: El sistema debe permitir pagar en la tienda<br>| - HU1: Como usuario, me gustaría poder visualizar el contenido a comprar<br>- HU2: Como usuario, quiero ver los métodos de pago<br>- HU3: Como usuario, quiero ver reseñas de otros usuarios |
 | RE2: El sistema debe permitir buscar contenido | _- HU4: Como usuario, quiero aplicar filtros por artista<br>- HU5: Como usuario quiero acceder a búsquedas más recientes<br>- HU6: Como usuario, me gustaría poder aplicar filtros por géneros musicales<br>- HU7: Como usuario, me gustaría acceder a búsquedas en base a ventas_ |
 | RE3: El sistema debe ser seguro | _- HU8: Como usuario, me gustaría que mis credenciales no sean públicas<br>- HU9: Como usuario, me gustaría que no se filtrara información de mi método de pago aplicado_ |
 | RE4: El sistema debe gestionar usuarios | _- HU10: Como usuario, quiero poder crear mi cuenta en la aplicación<br>- HU11: Como usuario, quiero poder editar mis datos personales<br>- HU12: Como usuario, quiero poder eliminar mi cuenta si lo deseo<br>- HU13: Como administrador, quiero asignar roles para controlar permisos<br>- HU14: Como usuario, quiero establecer mis géneros musicales favoritos al registrarme<br>- HU15: Como usuario, quiero visualizar mi perfil con mi información personalizada_ |
@@ -33,36 +33,36 @@ A continuación se realizará un mapeo de **requisitos épicos** con su respecti
 Seguidamente, se procede a mapear cada **historia de usuario** con su respectivo **criterio de aceptación** e **importacia**:
 | Historia de Usuario | Criterio de Aceptación | Importancia |
 |---------------------|------------------------|-------------|
-| HU1: Visualizar contenido de compra | - CA00: Realizar un deploy en formato grid 4fr del contenido<br>- CA01: Schroll vertical para acceder a más contenido<br>- CA02: Botón para "ver menos contenido" | Media - Alta |
-| HU2: Visualizar métodos de pago | - CA03: Definir los métodos de pago que van a existir en la aplicación<br>- CA04: Utilizar APIs de terceros para configurarlas en nuestra aplicación<br>- CA05: Realizar testing de las APIs para comprobar el flujo de pagos | Media - Alta |
-| HU3: Visualizar reseñas de producto | - CA06: Insertar nuevo atributo a la tabla de productos con una lista de reseñas asociada a cada tupla<br>- CA07: Botón para añadir reseñas de un producto<br>- CA08: Mostrar las reseñas de un producto al clickarle para ver más detalles sobre él | Media - Baja |
-| HU4: Aplicar filtro por artista | - CA11: Elección en el apartado de **Buscar** para "filtrar por artista"<br>- CA12: Mostrar en el input de **Buscar** los nombres de todos los artistas registrados en la aplicación para mayor accesibilidad | Media - Baja |
-| HU5: Búsquedas más recientes | - CA13: Botón cerca del apartado de **Buscar** que indique "Más recientes"<br>- CA14: Guardar en las tuplas de la tabla de Usuarios el atributo **recientes** donde almacenar las busquedas recientes y se haga reset al cerrar la aplicación | Baja |
-| HU6: Filtros por género musical | - CA15: Elección en el apartado de **Buscar** para "filtrar por género"<br>- CA16: Mostrar en el input de **Buscar** los nombre de todos los géneros registrados en la aplicación<br>- CA17: Posibilidad de aplicar más de un filtro por género | Media - Baja |
-| HU7: Filtrar por ventas | - CA18: Elección en el apartado de **Buscar** para "filtrar por ventas"<br>- CA19: Crear checkbox para filtrar por "mas vendidos", "menos vendidos", "rango de precios" | Media - Baja |
-| HU8: Credenciales privadas | - CA20: Guardar la sesión creada de un usuario en Coockies o en JWT<br>- CA21: Almacenar en la tabla de usuarios las credenciales de cada usuario | Media - Alta |
-| HU9: Privacidad método de pago | - CA22: Guardar información relacionada a método de pago en sesión Coockies | Media - Alta |
-| HU10: Crear cuenta | - CA23: Vista dedicada a la creación de cuenta<br> - CA24: Introducir inputs habituales para crear una cuenta en cualquier aplicación | Bajo |
-| HU11: Editar datos personales | - CA25: Botón en el perfil de usuario para poder editar los datos personales | Bajo |
-| HU12: Posibilidad de eliminar cuenta | - CA26: Botón en el perfil de  usuario indicando la posibilidad de eliminar cuenta<br> - CA27: Eliminar usuario de la base de datos y toda su información | Media |
-| HU13: Asignar roles para controlar permisos | - CA28: Definir roles que participan en la aplicación<br>- CA29: Restringir accesos a ciertas partes de la aplicación o acciones en base a tu rol<br> - CA30: Añadir reglas en las bases de datos según el rol que se tenga | Media - Alta |
-| HU14: Géneros musicales al registrarte | - CA31: Desplegar todos los géneros que tiene la aplicación como modo de selección al registrarse un usuario | Media - Baja |
-| HU15: Visualizar perfil con información personalizada | - CA32: Botón en el navbar relacionado con el usuario para acceder al perfil<br>- CA33: Posibilidad de a través de un botón dentro del perfil, editar información personalizada | Media - Baja |
-| HU16: Notificar al completar acción | - CA34: Personalizar las notificaciones con librerías externas para que se muestren mejor las notificaciones | Media - Baja |
-| HU17: Notificar al actualizar catálogo productos | - CA35: Personalizar este tipo de notificaciones para llamar la atención y enviar a través de correo electrónico asociado al usuario, además de notificarlo en la aplicación | Media |
-| HU18: Notificar promociones y descuentos | - CA36: Personalizar este tipo de notificaciones para llamar la atención y enviar a través de correo electrónico asociado al usuario, además de notificarlo en la aplicación | Media |
+| HU1: Visualizar contenido de compra | - CA01: Realizar un deploy en formato grid 4fr del contenido<br>- CA02: Schroll vertical para acceder a más contenido<br>- CA03: Botón para "ver menos contenido" | Media - Alta |
+| HU2: Visualizar métodos de pago | - CA01: Definir los métodos de pago que van a existir en la aplicación<br>- CA02: Utilizar APIs de terceros para configurarlas en nuestra aplicación<br>- CA03: Realizar testing de las APIs para comprobar el flujo de pagos | Media - Alta |
+| HU3: Visualizar reseñas de producto | - CA01: Insertar nuevo atributo a la tabla de productos con una lista de reseñas asociada a cada tupla<br>- CA02: Botón para añadir reseñas de un producto<br>- CA03: Mostrar las reseñas de un producto al clickarle para ver más detalles sobre él | Media - Baja |
+| HU4: Aplicar filtro por artista | - CA01: Elección en el apartado de **Buscar** para "filtrar por artista"<br>- CA02: Mostrar en el input de **Buscar** los nombres de todos los artistas registrados en la aplicación para mayor accesibilidad | Media - Baja |
+| HU5: Búsquedas más recientes | - CA01: Botón cerca del apartado de **Buscar** que indique "Más recientes"<br>- CA02: Guardar en las tuplas de la tabla de Usuarios el atributo **recientes** donde almacenar las busquedas recientes y se haga reset al cerrar la aplicación | Baja |
+| HU6: Filtros por género musical | - CA01: Elección en el apartado de **Buscar** para "filtrar por género"<br>- CA02: Mostrar en el input de **Buscar** los nombre de todos los géneros registrados en la aplicación<br>- CA03: Posibilidad de aplicar más de un filtro por género | Media - Baja |
+| HU7: Filtrar por ventas | - CA01: Elección en el apartado de **Buscar** para "filtrar por ventas"<br>- CA02: Crear checkbox para filtrar por "mas vendidos", "menos vendidos", "rango de precios" | Media - Baja |
+| HU8: Credenciales privadas | - CA01: Guardar la sesión creada de un usuario en Coockies o en JWT<br>- CA02: Almacenar en la tabla de usuarios las credenciales de cada usuario | Media - Alta |
+| HU9: Privacidad método de pago | - CA01: Guardar información relacionada a método de pago en sesión Coockies | Media - Alta |
+| HU10: Crear cuenta | - CA01: Vista dedicada a la creación de cuenta<br> - CA02: Introducir inputs habituales para crear una cuenta en cualquier aplicación | Bajo |
+| HU11: Editar datos personales | - CA01: Botón en el perfil de usuario para poder editar los datos personales | Bajo |
+| HU12: Posibilidad de eliminar cuenta | - CA01: Botón en el perfil de  usuario indicando la posibilidad de eliminar cuenta<br> - CA02: Eliminar usuario de la base de datos y toda su información | Media |
+| HU13: Asignar roles para controlar permisos | - CA01: Definir roles que participan en la aplicación<br>- CA02: Restringir accesos a ciertas partes de la aplicación o acciones en base a tu rol<br> - CA03: Añadir reglas en las bases de datos según el rol que se tenga | Media - Alta |
+| HU14: Géneros musicales al registrarte | - CA01: Desplegar todos los géneros que tiene la aplicación como modo de selección al registrarse un usuario | Media - Baja |
+| HU15: Visualizar perfil con información personalizada | - CA01: Botón en el navbar relacionado con el usuario para acceder al perfil<br>- CA02: Posibilidad de a través de un botón dentro del perfil, editar información personalizada | Media - Baja |
+| HU16: Notificar al completar acción | - CA01: Personalizar las notificaciones con librerías externas para que se muestren mejor las notificaciones | Media - Baja |
+| HU17: Notificar al actualizar catálogo productos | - CA01: Personalizar este tipo de notificaciones para llamar la atención y enviar a través de correo electrónico asociado al usuario, además de notificarlo en la aplicación | Media |
+| HU18: Notificar promociones y descuentos | - CA01: Personalizar este tipo de notificaciones para llamar la atención y enviar a través de correo electrónico asociado al usuario, además de notificarlo en la aplicación | Media |
 | HU19: Notificar interacciones entre artistas y seguidores | - CA01: Cuando un usuario comienza a seguir a un artista se genera una notificación tipo “nuevo seguidor” para el artista.<br>- CA02: Cuando un artista publica un nuevo álbum o canción se envía una notificación a todos los seguidores del artista indicando el nombre del lanzamiento. | Media |
 | HU20: Personalización de notificaciones | - CA01: El usuario puede activar o desactivar tipos específicos de notificaciones (por ejemplo: lanzamientos, compras, seguidores, promociones).<br>- CA02: El usuario puede seleccionar el canal de recepción (correo electrónico, notificación en la app o ambos). | Media |
 | HU21: Historial y gestión de notificaciones | - CA01: El sistema debe almacenar todas las notificaciones generadas, con su tipo, fecha, hora y estado (leída/no leída).<br>- CA02: El usuario puede consultar su historial de notificaciones a través de la interfaz web.<br>- CA03: El usuario puede marcar notificaciones como leídas o no leídas manualmente. | Media |
-| HU22: Reproducir canciones dentro de la aplicación | - CA37: Crear un reproductor musical dentro de la aplicación y al seleccionar una canción, se reproduce<br> - CA38: Añadir al reproductor los iconos de pausar-reproducir-repetir-siguiente-anterior si se escucha un álbum | Media |
-| HU23: Acceder al perfil del artista desde canción/álbum | - CA39: Añadir enlace hacia artista debajo de cada título de las canciones mostradas al usuario<br>- CA40: Añadir enlace a artista en el reproductor de una canción | Media - Baja |
-| HU24: Añadir comentarios dentro de canción/álbum | - CA41: Botón en el reproductor musical para poder añadir comentarios<br>- CA42: En la descripción de la canción/álbum añadir botón para añadir comentarios | Media - Baja |
-| HU25: Interacción con el contenido sin interrupciones | - CA43: Formato sencillo de interacción con el contenido, incluyendo animaciones sencillas que se ejecuten en un instante de tiempo mínimo | Media - Baja |
-| HU26: Listar compras por filtros | - CA50: Filtrar compras por fecha de realización, vendedor o estado.<br>- CA51: Definición de los campos asociados a cada compra. Mostrar ID del producto, fecha, lista de productos, estado, precio total.<br>- CA52: Si no se aplican filtros en el listado, mostrar todas las compras realizadas por el usuario.<br> -CA53: Aislamiento de datos. Usuario A solo puede ver sus compras, no las del usuario B.<br>- CA54: Ordenar la información por fecha. Mostrar compras más recientes primero. | Media - Alta |
-| HU27: Conocer estado de la compra | - CA55: Definir estados: Implementar el flujo de Confirmado -> En preparación -> Enviado -> Entregado/Cancelado.<br>- CA56: Mostrar estado: Mostrar estado de la compra en el despliegue de su información y en la información de compra.<br>- CA57: Mostrar progreso del estado: Si el estado es "Enviado", mostrar ubicación de recogida. | Media - Baja |
-| HU28: Visualizar información de la compra |- CA58: Visualizar precio total de la compra.<br>- CA59: Mostrar secciones completas: - Pedido: Id, Fecha, Estado, Total. - Envío: Dirección completa. Productos: Nombre, imagen, precio, total | Media |
-| HU29: Modificar información de compra | | Media |
-| HU30: Borrar productos de la compra  | | Media |
+| HU22: Reproducir canciones dentro de la aplicación | - CA01: Crear un reproductor musical dentro de la aplicación y al seleccionar una canción, se reproduce<br> - CA02: Añadir al reproductor los iconos de pausar-reproducir-repetir-siguiente-anterior si se escucha un álbum | Media |
+| HU23: Acceder al perfil del artista desde canción/álbum | - CA01: Añadir enlace hacia artista debajo de cada título de las canciones mostradas al usuario<br>- CA02: Añadir enlace a artista en el reproductor de una canción | Media - Baja |
+| HU24: Añadir comentarios dentro de canción/álbum | - CA01: Botón en el reproductor musical para poder añadir comentarios<br>- CA02: En la descripción de la canción/álbum añadir botón para añadir comentarios | Media - Baja |
+| HU25: Interacción con el contenido sin interrupciones | - CA01: Formato sencillo de interacción con el contenido, incluyendo animaciones sencillas que se ejecuten en un instante de tiempo mínimo | Media - Baja |
+| HU26: Listar compras por filtros | - CA01: Filtrar compras por fecha de realización, vendedor o estado.<br>- CA02: Definición de los campos asociados a cada compra. Mostrar ID del producto, fecha, lista de productos, estado, precio total.<br>- CA03: Si no se aplican filtros en el listado, mostrar todas las compras realizadas por el usuario.<br> -CA04: Aislamiento de datos. Usuario A solo puede ver sus compras, no las del usuario B.<br>- CA05: Ordenar la información por fecha. Mostrar compras más recientes primero. | Media - Alta |
+| HU27: Conocer estado de la compra | - CA01: Definir estados: Implementar el flujo de Confirmado -> En preparación -> Enviado -> Entregado/Cancelado.<br>- CA02: Mostrar estado: Mostrar estado de la compra en el despliegue de su información y en la información de compra.<br>- CA03: Mostrar progreso del estado: Si el estado es "Enviado", mostrar ubicación de recogida. | Media - Baja |
+| HU28: Visualizar información de la compra |- CA01: Visualizar precio total de la compra.<br>- CA02: Mostrar secciones completas: - Pedido: Id, Fecha, Estado, Total. - Envío: Dirección completa. Productos: Nombre, imagen, precio, total | Media |
+| HU29: Modificar información de compra |- CA01: El usuario puede acceder a la lista de compras realizadas que aún no han sido entregadas.<br>- CA02: El usuario puede seleccionar una compra específica para modificarla.<br>- CA03: Solo se puede modificar información de compras que tengan estado “pendiente” o equivalente; compras entregadas no deben permitir modificaciones.<br>- CA04: El usuario puede cambiar atributos como dirección de entrega, cantidad de productos o fecha estimada de entrega (según los datos que se consideren editables).<br>- CA05: Una vez realizadas las modificaciones, el sistema valida que los datos sean correctos (por ejemplo, cantidades mayores a cero, dirección completa, productos existentes).<br>- CA06: El sistema confirma al usuario que la modificación ha sido realizada correctamente mediante mensaje visible o notificación.<br>- CA07: Las modificaciones quedan registradas en el historial de la compra para futuras referencias. | Media |
+| HU30: Borrar productos de la compra |- CA01: El usuario puede acceder a la compra pendiente y ver todos los productos actualmente añadidos.<br>- CA02: El usuario puede añadir uno o varios productos nuevos a la compra, seleccionando producto y cantidad.<br>- CA03: El usuario puede eliminar uno o varios productos existentes de la compra.<br>- CA04: El sistema valida que los productos añadidos existan en inventario y que la cantidad sea válida.<br>- CA05: El sistema impide que la compra quede vacía tras eliminar productos; debe mostrar advertencia si esto sucede.<br>- CA06: El precio total y el resumen de la compra se actualizan automáticamente tras añadir o eliminar productos.<br>- CA07: El sistema confirma al usuario mediante mensaje que los cambios se han guardado correctamente. | Media |
 
 # Requisitos Fuera de Alcance
 
@@ -79,111 +79,122 @@ A continuación se presentará un diagrama simple en árbol para que de forma vi
 ```text
 RE1: El sistema debe permitir comprar un artículo en la tienda
 ├── HU01: Visualizar contenido de compra
-|   ├── CA00: Desplegar información en formato GRID 4fr del contenido
-|   ├── CA01: Schroll vertical para acceder a más contenido
-|   └── CA02: Botón para "ver más contenido" o "ver menos contenido"
+|   ├── CA01: Desplegar información en formato GRID 4fr del contenido
+|   ├── CA02: Schroll vertical para acceder a más contenido
+|   └── CA03: Botón para "ver más contenido" o "ver menos contenido"
 ├── HU02: Visualizar métodos de pago
-|   ├── CA03: Definición de métodos de pago
-|   ├── CA04: Uso de APIs de terceros relacionadas con pasarelas de pago para configurarlas en nuestra aplicación
-|   └── CA05: Realizar testing de APIs para comprobar flujo de pago
-├── HU03: Visualizar reseñas de productos
-|   ├── CA06: Inserción de nuevo atributo a tabla de Productos que esté formado por una lista de reseñas asociada a cada tupla de la tabla
-|   ├── CA07: Botón para añadir reseñas de un producto
-|   └── CA08: Al clickar en un producto, poder ver todas sus reseñas
+|   ├── CA01: Definición de métodos de pago
+|   ├── CA02: Uso de APIs de terceros relacionadas con pasarelas de pago para configurarlas en nuestra aplicación
+|   └── CA03: Realizar testing de APIs para comprobar flujo de pago
+└── HU03: Visualizar reseñas de productos
+    ├── CA01: Inserción de nuevo atributo a tabla de Productos que esté formado por una lista de reseñas asociada a cada tupla de la tabla
+    ├── CA02: Botón para añadir reseñas de un producto
+    └── CA03: Al clickar en un producto, poder ver todas sus reseñas
 
 RE2: El sistema debe permitir buscar contenido
-├── HU05: Aplicar filtro por artista
-|    ├── CA11: Elección en el apartado de **Buscar** para "filtrar por artistas"
-|    └── CA12: Mostrar en el input de **Buscar** los nombres de todos los artistas registrados en la aplicación para mayor accesibilidad
-├── HU06: Búsquedas más recientes
-|   ├── CA13: Botón cerca del apartado de Buscar que indique "Más recientes"
-|   └── CA14: Guardar en las tuplas de la tabla Usuarios el atributo recientes que almacenar las búsquedas recientes 
-├── HU07: Filtros por género musical
-|   ├── CA15: Elección en el apartado de **Buscar** para "filtrar por género"
-|   ├── CA16: Mostrar en el input de Buscar los nombre de todos los géneros registrados en la aplicación
-|   └── CA17: Posibilidad de aplicar más de un filtro por género
-└── HU08: Filtrar por ventas
-    ├── CA18: Elección en el apartado de **Buscar** para "filtrar por ventas"
-    └── CA19: Crear checkbox para filtrar por "mas vendidos", "menos vendidos", "rango de precios"
+├── HU04: Aplicar filtro por artista
+|    ├── CA01: Elección en el apartado de **Buscar** para "filtrar por artistas"
+|    └── CA02: Mostrar en el input de **Buscar** los nombres de todos los artistas registrados en la aplicación para mayor accesibilidad
+├── HU05: Búsquedas más recientes
+|   ├── CA01: Botón cerca del apartado de Buscar que indique "Más recientes"
+|   └── CA02: Guardar en las tuplas de la tabla Usuarios el atributo recientes que almacenar las búsquedas recientes 
+├── HU06: Filtros por género musical
+|   ├── CA01: Elección en el apartado de **Buscar** para "filtrar por género"
+|   ├── CA02: Mostrar en el input de Buscar los nombre de todos los géneros registrados en la aplicación
+|   └── CA03: Posibilidad de aplicar más de un filtro por género
+└── HU07: Filtrar por ventas
+    ├── CA01: Elección en el apartado de **Buscar** para "filtrar por ventas"
+    └── CA02: Crear checkbox para filtrar por "mas vendidos", "menos vendidos", "rango de precios"
 
 RE3: El sistema debe ser seguro
-├── HU09: Credenciales privadas
-|   ├── CA20: Guardar la sesión creada de un usuario en Coockies o en JWT
-|   └── CA21: Almacenar en la tabla de usuarios las credenciales de cada usuario
-└── HU10: Privacidad métodos de pago
-    └── CA22: Guardar información relacionada a método de pago en sesión Coockies
+├── HU08: Credenciales privadas
+|   ├── CA01: Guardar la sesión creada de un usuario en Coockies o en JWT
+|   └── CA02: Almacenar en la tabla de usuarios las credenciales de cada usuario
+└── HU09: Privacidad métodos de pago
+    └── CA01: Guardar información relacionada a método de pago en sesión Coockies
 
 RE4: El sistema debe gestionar usuarios
-├── HU11: Crear cuenta
-|   ├── CA23: Vista dedicada a la creación de cuenta
-|   └── CA24: Introducir inputs habituales para crear una cuenta en cualquier aplicación
-├── HU12: Editar datos personales
-|   └── CA25: Botón en el perfil de usuario para poder editar los datos personales
-├── HU13: Posibilidad de eliminar cuenta
-|   ├── CA26: Botón en el perfil de usuario indicando la posibilidad de eliminar cuenta
-|   └── CA27: Eliminar usuario de la base de datos y toda su información
-├── HU14: Asignar roles para controlar permisos
-|   ├── CA28: Definir roles que participan en la aplicación
-|   ├── CA29: Restringir accesos a ciertas partes de la aplicación o acciones en base a tu rol
-|   └── CA30: Añadir reglas en las bases de datos según el rol que se tenga
-├── HU15: Géneros musicales al registrarse 
-|   └── CA31: Desplegar todos los géneros que tiene la aplicación como modo de selección al registrarse un usuario
-└── HU16: Visualizar perfil con información personalizada
-    ├── CA32: Botón en el navbar relacionado con el usuario para acceder al perfil
-    └── CA33: Posibilidad de a través de un botón dentro del perfil, editar información personalizada
+├── HU10: Crear cuenta
+|   ├── CA01: Vista dedicada a la creación de cuenta
+|   └── CA02: Introducir inputs habituales para crear una cuenta en cualquier aplicación
+├── HU11: Editar datos personales
+|   └── CA01: Botón en el perfil de usuario para poder editar los datos personales
+├── HU12: Posibilidad de eliminar cuenta
+|   ├── CA01: Botón en el perfil de usuario indicando la posibilidad de eliminar cuenta
+|   └── CA02: Eliminar usuario de la base de datos y toda su información
+├── HU13: Asignar roles para controlar permisos
+|   ├── CA01: Definir roles que participan en la aplicación
+|   ├── CA02: Restringir accesos a ciertas partes de la aplicación o acciones en base a tu rol
+|   └── CA03: Añadir reglas en las bases de datos según el rol que se tenga
+├── HU14: Géneros musicales al registrarse 
+|   └── CA01: Desplegar todos los géneros que tiene la aplicación como modo de selección al registrarse un usuario
+└── HU15: Visualizar perfil con información personalizada
+    ├── CA01: Botón en el navbar relacionado con el usuario para acceder al perfil
+    └── CA02: Posibilidad de a través de un botón dentro del perfil, editar información personalizada
 
 RE5: El sistema debe gestionar notificaciones
-├── HU17: Notificar al completar acción
-|   └── CA34: Personalizar las notificaciones con librerías externas para que se muestren mejor las notificaciones
-├── HU18: Notificar al actualizar catálogo de productos
-|   └── CA35: Personalizar notificaciones y enviar a través de correo electrónico asociado al usuario, además de notificarlo en la aplicación
-└── HU19: Notificar promociones y descuentos
-    └── CA36: Personalizar notificaciones y enviar a través de correo electrónico asociado al usuario, además de notificarlo en la aplicación
- HU20: Notificar interacciones entre artistas y seguidores 
- CA01: Cuando un usuario comienza a seguir a un artista se genera una notificación tipo “nuevo seguidor” para el artista.
- CA02: Cuando un artista publica un nuevo álbum o canción se envía una notificación a todos los seguidores del artista indicando el nombre del lanzamiento. 
- HU21: Personalización de notificaciones 
- CA01: El usuario puede activar o desactivar tipos específicos de notificaciones (por ejemplo: lanzamientos, compras, seguidores, promociones).
- CA02: El usuario puede seleccionar el canal de recepción (correo electrónico, notificación en la app o ambos). 
- HU22: Historial y gestión de notificaciones 
- CA01: El sistema debe almacenar todas las notificaciones generadas, con su tipo, fecha, hora y estado (leída/no leída).
- CA02: El usuario puede consultar su historial de notificaciones a través de la interfaz web.
- CA03: El usuario puede marcar notificaciones como leídas o no leídas manualmente. 
-
-└── HU19: Notificar promociones y descuentos
-    └── CA36: Personalizar notificaciones y enviar a través de correo electrónico asociado al usuario, además de notificarlo en la aplicación
+├── HU16: Notificar al completar acción
+|   └── CA01: Personalizar las notificaciones con librerías externas para que se muestren mejor las notificaciones
+├── HU17: Notificar al actualizar catálogo de productos
+|   └── CA01: Personalizar notificaciones y enviar a través de correo electrónico asociado al usuario, además de notificarlo en la aplicación
+├── HU18: Notificar promociones y descuentos
+|   └── CA01: Personalizar notificaciones y enviar a través de correo electrónico asociado al usuario, además de notificarlo en la aplicación
+├── HU19: Notificar interacciones entre artistas y seguidores 
+|   ├──CA01: Cuando un usuario comienza a seguir a un artista se genera una notificación tipo “nuevo seguidor” para el artista.
+|   └──CA02: Cuando un artista publica un nuevo álbum o canción se envía una notificación a todos los seguidores del artista indicando el nombre del |lanzamiento. 
+├── HU20: Personalización de notificaciones 
+|   ├── CA01: El usuario puede activar o desactivar tipos específicos de notificaciones (por ejemplo: lanzamientos, compras, seguidores, promociones).
+|   ├── CA02: El usuario puede seleccionar el canal de recepción (correo electrónico, notificación en la app o ambos). 
+└── HU21: Historial y gestión de notificaciones 
+    ├── CA01: El sistema debe almacenar todas las notificaciones generadas, con su tipo, fecha, hora y estado (leída/no leída).
+    ├── CA02: El usuario puede consultar su historial de notificaciones a través de la interfaz web.
+    └── CA03: El usuario puede marcar notificaciones como leídas o no leídas manualmente. 
 
 RE6: El sistema debe permitir reproducir contenido musical
-├── HU20: Reproducir canciones dentro de la aplicación
-|   ├── CA37: Crear un reproductor musical dentro de la aplicación y al seleccionar una canción, se reproduce
-|   └── CA38: Añadir al reproductor los iconos de pausar-reproducir-repetir-siguiente-anterior si se escucha un álbum
-├── HU21: Acceder a perfil del artista desde canción/álbum
-|   ├── CA39: Añadir enlace hacia artista debajo de cada título de las canciones mostradas al usuario
-|   └── CA40: Añadir enlace a artista en el reproductor de una canción
-├── HU22: Añadir comentarios dentro de canción/álbum
-|   ├── CA41: Botón en el reproductor musical para poder añadir comentarios
-|   └── CA42: En la descripción de la canción/álbum añadir botón para añadir comentarios
-└── HU23: Interacción con el contenido sin interrupciones
-    └── CA43: Formato sencillo de interacción con el contenido, incluyendo animaciones sencillas que se ejecuten en un instante de tiempo mínimo
+├── HU22: Reproducir canciones dentro de la aplicación
+|   ├── CA01: Crear un reproductor musical dentro de la aplicación y al seleccionar una canción, se reproduce
+|   └── CA02: Añadir al reproductor los iconos de pausar-reproducir-repetir-siguiente-anterior si se escucha un álbum
+├── HU23: Acceder a perfil del artista desde canción/álbum
+|   ├── CA01: Añadir enlace hacia artista debajo de cada título de las canciones mostradas al usuario
+|   └── CA02: Añadir enlace a artista en el reproductor de una canción
+├── HU24: Añadir comentarios dentro de canción/álbum
+|   ├── CA01: Botón en el reproductor musical para poder añadir comentarios
+|   └── CA02: En la descripción de la canción/álbum añadir botón para añadir comentarios
+└── HU25: Interacción con el contenido sin interrupciones
+    └── CA01: Formato sencillo de interacción con el contenido, incluyendo animaciones sencillas que se ejecuten en un instante de tiempo mínimo
 
 
 
 RE8: El sistema debe gestionar el merchandising
-├── HU28: Listar compras por filtros
-|   ├── CA50: Filtrar compras por campos
-|   ├── CA51: Definición de campos asociados a cada compra
-|   ├── CA52: Mostrar todas las compras si no existen filtrados
-|   ├── CA53: Aislamiento de datos
-|   └── CA54: Ordenar por fecha
-├── HU29: Conocer estado de la compra
-|   ├── CA55: Definir estados
-|   ├── CA56: Mostrar estados
-|   └── CA57: Mostrar progreso de estado
-├── HU30: Visualizar información de la compra
-|   ├── CA58: Visualizar precio total de compra
-|   └── CA59: Visualizar secciones completas
-├── HU31: Modificar información de compra
-└── HU32: Borrar productos de la compra
+├── HU26: Listar compras por filtros
+|   ├── CA01: Filtrar compras por campos
+|   ├── CA02: Definición de campos asociados a cada compra
+|   ├── CA03: Mostrar todas las compras si no existen filtrados
+|   ├── CA04: Aislamiento de datos
+|   └── CA05: Ordenar por fecha
+├── HU27: Conocer estado de la compra
+|   ├── CA01: Definir estados
+|   ├── CA02: Mostrar estados
+|   └── CA03: Mostrar progreso de estado
+├── HU28: Visualizar información de la compra
+|   ├── CA01: Visualizar precio total de compra
+|   └── CA02: Visualizar secciones completas
+├── HU29: Modificar información de compra
+|   ├── CA01: Acceso a compras realizadas no entregadas
+|   ├── CA02: Selección de compra a modificar
+|   ├── CA03: Modificar información compras con estado pendiente
+|   ├── CA04: Modificar campos
+|   ├── CA05: Validación de datos correctos
+|   ├── CA06: Confirmación de modificación correcta
+|   └── CA07: Registro de modificación
+└── HU30: Borrar productos de la compra
+    ├── CA01: Acceso a compras pendientes, no realizadas
+    ├── CA02: Añadir nuevos productos a la compra
+    ├── CA03: Eliminar productos de la compra
+    ├── CA04: Validación de productos existentes en compra
+    ├── CA05: Advertencia de compra vacía al eliminar producto
+    ├── CA06: Actualización constante de precio total y resumen de compra
+    └── CA07: Mensaje de confirmación indicando los cambios
 ```
 
 # Importancia de la granularidad
