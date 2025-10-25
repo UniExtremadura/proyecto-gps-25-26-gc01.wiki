@@ -8,7 +8,7 @@ Es una variación del método [Wideband Delphi](https://dharmacon.net/2023/07/05
 ## Adaptación del __Plannig Pocker__ al entorno de trabajo
 Para aplicar esta técnica a nuestro entorno de trabajo, utilizamos la herramienta web [Planning Pocker](https://planningpokeronline.com/).   
 * El **Scrum Master** (Joel Estrella Berrocal) fue el encargado de crear una nueva partidad.
-* En conjunto, el equipo decidió qué tipo de votación emplear. Tras la recomendación del profesorado, se optó por un sistema sencillo y claro: **T-shirts: XS, S, M, L, XL, ?** [Más información en el anexo](#anexo-leyenda-del-metodo-de-votacion-t-shirts)
+* En conjunto, el equipo decidió qué tipo de votación emplear. Tras la recomendación del profesorado, se optó por un sistema sencillo y claro: **T-shirts: XS, S, M, L, XL, ?** [Más información en estimación del esfuerzo y planificación de recursos](#estimación-del-esfuerzo-y-planificación-de-recursos)
 
 ## Desarrollo de la dinámica
 1. **Creación de la partida**: el **Scrum Master** convoca a todo el equipo mediante una invitación a la partida creada en la herramienta.
@@ -62,7 +62,11 @@ El proceso concluye con una **tabla resumen de estimaciones**, que refleja el es
 | HU30: Borrar productos de la compra  | XS    | XS     | XS   | XS    | XS     |   XS  |
 
 
-## Anexo: Leyenda del método de votación (T-shirts)
+## Estimación del esfuerzo y planificación de recursos
+Tras la estimación de requisitos mediante **Planning Pocker**, las tallas se convirtieron a horas de trabajo según la tabla acordada.
+Esto permitió distribuir las historias de usuario entre los distintos sprints respetando la capacidad efectiva del equipo y garantizando un uso equilibrado de los recursos.
+
+### Conversión de tallas a horas
 | Carta | Significado | Descripción | Horas Estimadas |
 |:-------:|:-------------:|:-------------:|:------------:|
 |**XS**| Muy baja complejidad | La tarea es sencilla, rápida de implementar y con poco riesgo. | 3 horas |
@@ -71,5 +75,14 @@ El proceso concluye con una **tabla resumen de estimaciones**, que refleja el es
 |**L**|Alta complejidad | La tarea requiere bastante trabajo, coordinación o puede tener riesgos importantes. | 7 a 9 horas |
 |**XL**|Muy alta complejidad | La tarea es extensa, crítica o difícil de abordar sin dividirla en subtareas más pequeñas. | 10+ horas |
 |**?**|Incertidumbre|No se dispone de suficiente información para estimar la tarea. Es necesario aclarar requisitos o dependencias. | ? |
+
+### Asignación de esfuerzo por sprint
+| Sprint | Historias incluidas | Total horas | Capacidad disponible | % utilización |
+|:--------|:------------------|:------------:|:--------------------:|:-----------:|
+| Sprint 1 | HU1,HU2,HU6,HU25,HU29,HU26,HU22,HU21,HU13,HU10,HU8 | 126 horas | 130 horas | 96% |
+| Sprint 2 | HU3,HU9,HU4,HU23,HU24,HU28,HU30,HU19,HU20,HU12,HU15 | 122 horas | 130 horas | 92% |
+| Sprint 3 | HU5,HU7,HU27,HU16,HU18,HU14,HU11,HU31| 126 horas | 130 horas | 96% |
+
+Para consultar información relacionada con **Capacidad disponible** visita [aquí](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/C%C3%A1lculo-del-esfuerzo-del-equipo)
  
  [<- Volver al índice](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/%C3%8Dndice-Primera-Entrega-GPS)
