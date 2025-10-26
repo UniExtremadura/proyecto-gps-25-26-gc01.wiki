@@ -8,6 +8,6 @@ Una vez hecho esto, se asignarán las tareas a determinados usuarios para llevar
 
 Según la planificación previamente realizada, el proyecto de JIRA tendrá la siguiente estructura
 <br>Sprint 1:</br> Se llevará a cabo entre el 29 de octubre y el 5 de noviembre y consta de las siguientes historias de usuario (HU) agrupadas en función a los requisitos a implementar (GG)
-<img width="834" height="473" alt="gc01_gps25_2025-10-26_10 08am" src="https://github.com/user-attachments/assets/823dff29-4121-49da-988e-c9d47f25af96" />
+<img width="556" height="315" alt="gc01_gps25_2025-10-26_10 08am" src="https://github.com/user-attachments/assets/823dff29-4121-49da-988e-c9d47f25af96" />
 
  
