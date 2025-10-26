@@ -213,72 +213,61 @@ Este proceso asegura trazabilidad desde la necesidad inicial hasta su validació
 
 # Dependencias
 
-Dentro del proyecto cabe destacar que para llevar acabo ciertas acciones es necesario implementar otras antes; ya sean requisitos épicos, historias de usuarios o casos de aceptación.
+En el siguiente apartado se describen las dependencias funcionales y lógicas identificadas entre las historias de usuario (HU).  
+Estas dependencias indican qué requisitos deben estar implementados o disponibles para que otros puedan ejecutarse correctamente.
 
-### **1. Interdependencias entre Requisitos Épicos**
-- **RE1 (Comprar) ↔ RE2 (Buscar)**: La búsqueda (RE2) es prerrequisito para encontrar productos para comprar (RE1)
-- **RE1 (Comprar) ↔ RE3 (Seguro)**: Las compras requieren seguridad en datos y pagos
-- **RE1 (Comprar) ↔ RE4 (Usuarios)**: Necesita usuarios registrados para completar compras
-- **RE4 (Usuarios) ↔ RE6 (Reproducir)**: Los usuarios personalizan su experiencia musical
+## Tipos de dependencias consideradas
+- **Funcional:** un requisito necesita que otro exista previamente.
+- **De datos:** un requisito depende de información generada por otro.
+- **De flujo:** un requisito se activa o ejecuta tras una acción anterior.
 
-### **2. Interdependencias Funcionales Críticas**
+### Dependencias entre historias de usuario
 
-#### **FLUJO DE COMPRA (RE1)**
-```
-HU01 (Visualizar) → HU02 (Pagos) → HU04 (Notificar)
-     ↓
-HU03 (Reseñas) → Influencia en decisión de compra
-```
+| **Código** | **Requisito** | **Depende de** | **Descripción de la dependencia** |
+|-------------|----------------|----------------|-----------------------------------|
+| **HU1** | Visualizar contenido de compra | HU26, HU27, HU28 | Requiere información sobre compras, su estado y detalles. |
+| **HU2** | Visualizar métodos de pago | HU8, HU9 | Depende de credenciales privadas y de la privacidad del método de pago. |
+| **HU3** | Visualizar reseñas de producto | HU22, HU23 | Requiere poder acceder a una canción o álbum. |
+| **HU4** | Aplicar filtro por artista | HU22, HU23 | Necesita la visualización de canciones o álbumes. |
+| **HU5** | Búsquedas más recientes | HU4, HU6, HU7 | Depende de las funcionalidades de filtrado y búsqueda implementadas. |
+| **HU6** | Filtros por género musical | HU14 | Requiere que existan géneros definidos en el registro. |
+| **HU7** | Filtrar por ventas | HU22, HU26 | Necesita datos de ventas o compras asociadas. |
+| **HU8** | Credenciales privadas | — | Requisito base de autenticación. |
+| **HU9** | Privacidad método de pago | HU8 | Depende de las credenciales privadas del usuario. |
+| **HU10** | Crear cuenta | — | Requisito base para cualquier acción personalizada. |
+| **HU11** | Editar datos personales | HU10 | Solo se puede editar si la cuenta existe. |
+| **HU12** | Eliminar cuenta | HU10 | Solo puede eliminarse una cuenta existente. |
+| **HU13** | Asignar roles para controlar permisos | HU10 | Se aplica sobre usuarios registrados. |
+| **HU14** | Géneros musicales al registrarte | HU10 | Depende del proceso de registro de usuario. |
+| **HU15** | Visualizar perfil con información personalizada | HU10, HU11, HU14 | Requiere cuenta, datos personales y géneros asociados. |
+| **HU16** | Notificar al completar acción | HU10, HU22 | Depende de usuarios autenticados y acciones realizadas. |
+| **HU17** | Notificar al actualizar catálogo de productos | HU22 | Depende de la existencia del catálogo musical. |
+| **HU18** | Notificar promociones y descuentos | HU10 | Solo se envía a usuarios registrados. |
+| **HU19** | Notificar interacciones entre artistas y seguidores | HU10, HU23 | Requiere perfiles de usuario y acceso a artistas. |
+| **HU20** | Personalización de notificaciones | HU16, HU18, HU19 | Requiere que el sistema de notificaciones esté operativo. |
+| **HU21** | Historial y gestión de notificaciones | HU16, HU18, HU19, HU20 | Depende del sistema de notificaciones y su personalización. |
+| **HU22** | Reproducir canciones dentro de la aplicación | HU10 | Solo disponible para usuarios autenticados. |
+| **HU23** | Acceder al perfil del artista desde canción/álbum | HU22 | Se accede desde la reproducción o visualización de canciones. |
+| **HU24** | Añadir comentarios dentro de canción/álbum | HU10, HU22, HU23 | Requiere usuario logueado y acceso al contenido. |
+| **HU25** | Interacción con el contenido sin interrupciones | HU22, HU24 | Depende de la reproducción y de la interacción con el contenido. |
+| **HU26** | Listar compras por filtros | HU1, HU7 | Requiere la existencia de compras y filtros definidos. |
+| **HU27** | Conocer estado de la compra | HU1 | Depende de la visualización de la compra. |
+| **HU28** | Visualizar información de la compra | HU1, HU27 | Requiere datos de compra y su estado. |
+| **HU29** | Modificar información de compra | HU1, HU28 | Solo se puede modificar una compra existente. |
+| **HU30** | Borrar productos de la compra | HU1, HU28, HU29 | Depende de la existencia y gestión de la compra. |
 
-#### **FLUJO DE USUARIO (RE4)**
-```
-HU11 (Crear cuenta) → HU12 (Editar) → HU16 (Perfil)
-     ↓
-HU15 (Géneros) → Personaliza RE2 (Búsquedas) y RE6 (Reproducción)
-```
+### Estructura jerárquica de dependencias
 
-### **3. Dependencias Técnicas Específicas**
-
-#### **BASES DE DATOS**
-- **CA06** (Reseñas) depende de **CA31** (Géneros musicales) - estructura de productos
-- **CA14** (Búsquedas recientes) depende de **CA21** (Credenciales usuarios)
-- **CA45** (Estadísticas uso) depende de **CA21** (Tabla usuarios)
-
-#### **APIs Y SERVICIOS EXTERNOS**
-- **CA04** (APIs pagos) → **CA05** (Testing APIs) → **CA22** (Seguridad pagos)
-- **CA46** (Monitorización) → **CA47** (Lansweeper) → **CA49** (Machine Learning)
-
-#### **INTERFAZ DE USUARIO**
-- **CA00** (Grid compra) ↔ **CA50** (Grid merchandising) - Componente reutilizable
-- **CA34** (Notificaciones) ↔ **CA09** (Control errores) - Sistema de notificaciones unificado
-
-### **4. Dependencias de Implementación**
-
-#### **PRIORIDADES DE DESARROLLO**
-1. **CORE**: RE4 (Usuarios) + RE3 (Seguridad) → Fundamentales para otros RE
-2. **BÚSQUEDA**: RE2 (Buscar) → Requerido para RE1 (Comprar) y RE8 (Merchandising)
-3. **COMPRA**: RE1 (Comprar) → Depende de RE2, RE3, RE4
-4. **EXPERIENCIA**: RE6 (Reproducir) + RE5 (Notificaciones) → Mejoran engagement
-
-### **5. Dependencias de Datos**
-```
-Tabla Usuarios (CA21) 
-    → Búsquedas recientes (CA14)
-    → Estadísticas (CA45)
-    → Personalización (CA31, CA33)
-
-Tabla Productos (CA06) 
-    → Reseñas (CA07, CA08)
-    → Stock (CA54)
-    → Ventas (CA19)
-```
-
-### **6. Posibles Conflictos/Cruces**
-
-#### **NOTIFICACIONES DUPLICADAS**
-- **CA10** (Personalizar notificaciones) vs **CA34** (Personalizar notificaciones) - Misma funcionalidad en diferentes HUs
-
-#### **GESTIÓN DE FILTROS**
-- **CA53** (Filtros productos) podría consolidar: CA11, CA12, CA15, CA16, CA17, CA18, CA19
- 
-
+```text
+HU8  → HU9 → HU2
+HU10 → HU11 → HU15
+      → HU12
+      → HU13
+      → HU14 → HU6 → HU5
+      → HU15
+      → HU16 → HU20 → HU21
+      → HU18 → HU20 → HU21
+      → HU19 → HU20 → HU21
+      → HU22 → HU23 → HU24 → HU25
+HU1  → HU26 → HU7 → HU5
+      → HU27 → HU28 → HU29 → HU30 
