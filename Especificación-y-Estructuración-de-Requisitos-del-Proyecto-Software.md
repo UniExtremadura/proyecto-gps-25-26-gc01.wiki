@@ -211,63 +211,86 @@ En este proyecto se identificaron tres niveles de granularidad: Alta, Media y Ba
 
 Este proceso asegura trazabilidad desde la necesidad inicial hasta su validación en la implementación.
 
-# Dependencias
+# Dependencias entre Historias de Usuario por Sprint
 
-En el siguiente apartado se describen las dependencias funcionales y lógicas identificadas entre las historias de usuario (HU).  
-Estas dependencias indican qué requisitos deben estar implementados o disponibles para que otros puedan ejecutarse correctamente.
+En este apartado se identifican las **dependencias internas** entre las historias de usuario de cada *sprint*.  
+Se han considerado únicamente las relaciones **dentro del mismo sprint**, sin incluir dependencias hacia requisitos de otros sprints.
 
-## Tipos de dependencias consideradas
-- **Funcional:** un requisito necesita que otro exista previamente.
-- **De datos:** un requisito depende de información generada por otro.
-- **De flujo:** un requisito se activa o ejecuta tras una acción anterior.
+## Criterio de análisis
+- **Predecesor:** historia que debe completarse primero.  
+- **Sucesor:** historia que depende del predecesor.  
+- **Dependencias externas** (entre sprints) se omiten para centrarse en la planificación interna.
 
-### Dependencias entre historias de usuario
+### Dependencias en Sprint 1
 
-| **Código** | **Requisito** | **Depende de** | **Descripción de la dependencia** |
-|-------------|----------------|----------------|-----------------------------------|
-| **HU1** | Visualizar contenido de compra | HU26, HU27, HU28 | Requiere información sobre compras, su estado y detalles. |
-| **HU2** | Visualizar métodos de pago | HU8, HU9 | Depende de credenciales privadas y de la privacidad del método de pago. |
-| **HU3** | Visualizar reseñas de producto | HU22, HU23 | Requiere poder acceder a una canción o álbum. |
-| **HU4** | Aplicar filtro por artista | HU22, HU23 | Necesita la visualización de canciones o álbumes. |
-| **HU5** | Búsquedas más recientes | HU4, HU6, HU7 | Depende de las funcionalidades de filtrado y búsqueda implementadas. |
-| **HU6** | Filtros por género musical | HU14 | Requiere que existan géneros definidos en el registro. |
-| **HU7** | Filtrar por ventas | HU22, HU26 | Necesita datos de ventas o compras asociadas. |
-| **HU8** | Credenciales privadas | — | Requisito base de autenticación. |
-| **HU9** | Privacidad método de pago | HU8 | Depende de las credenciales privadas del usuario. |
-| **HU10** | Crear cuenta | — | Requisito base para cualquier acción personalizada. |
-| **HU11** | Editar datos personales | HU10 | Solo se puede editar si la cuenta existe. |
-| **HU12** | Eliminar cuenta | HU10 | Solo puede eliminarse una cuenta existente. |
-| **HU13** | Asignar roles para controlar permisos | HU10 | Se aplica sobre usuarios registrados. |
-| **HU14** | Géneros musicales al registrarte | HU10 | Depende del proceso de registro de usuario. |
-| **HU15** | Visualizar perfil con información personalizada | HU10, HU11, HU14 | Requiere cuenta, datos personales y géneros asociados. |
-| **HU16** | Notificar al completar acción | HU10, HU22 | Depende de usuarios autenticados y acciones realizadas. |
-| **HU17** | Notificar al actualizar catálogo de productos | HU22 | Depende de la existencia del catálogo musical. |
-| **HU18** | Notificar promociones y descuentos | HU10 | Solo se envía a usuarios registrados. |
-| **HU19** | Notificar interacciones entre artistas y seguidores | HU10, HU23 | Requiere perfiles de usuario y acceso a artistas. |
-| **HU20** | Personalización de notificaciones | HU16, HU18, HU19 | Requiere que el sistema de notificaciones esté operativo. |
-| **HU21** | Historial y gestión de notificaciones | HU16, HU18, HU19, HU20 | Depende del sistema de notificaciones y su personalización. |
-| **HU22** | Reproducir canciones dentro de la aplicación | HU10 | Solo disponible para usuarios autenticados. |
-| **HU23** | Acceder al perfil del artista desde canción/álbum | HU22 | Se accede desde la reproducción o visualización de canciones. |
-| **HU24** | Añadir comentarios dentro de canción/álbum | HU10, HU22, HU23 | Requiere usuario logueado y acceso al contenido. |
-| **HU25** | Interacción con el contenido sin interrupciones | HU22, HU24 | Depende de la reproducción y de la interacción con el contenido. |
-| **HU26** | Listar compras por filtros | HU1, HU7 | Requiere la existencia de compras y filtros definidos. |
-| **HU27** | Conocer estado de la compra | HU1 | Depende de la visualización de la compra. |
-| **HU28** | Visualizar información de la compra | HU1, HU27 | Requiere datos de compra y su estado. |
-| **HU29** | Modificar información de compra | HU1, HU28 | Solo se puede modificar una compra existente. |
-| **HU30** | Borrar productos de la compra | HU1, HU28, HU29 | Depende de la existencia y gestión de la compra. |
+**Historias incluidas:**  
+H01, H02, H06, H08, H10, H13, H21, H22, H25, H26, H29
 
-### Estructura jerárquica de dependencias
+| **Historia** | **Depende de (mismo sprint)** | **Justificación** |
+|---------------|-------------------------------|--------------------|
+| **H01 – Visualizar contenido de compra** | H26, H29 | Requiere que las compras puedan listarse y modificarse previamente. |
+| **H02 – Visualizar métodos de pago** | H08 | Necesita credenciales privadas activas. |
+| **H06 – Filtros por género musical** | — | No depende de otras historias del sprint. |
+| **H08 – Credenciales privadas** | — | Base de autenticación del sistema. |
+| **H10 – Crear cuenta** | H08 | Requiere la gestión de credenciales. |
+| **H13 – Asignar roles para controlar permisos** | H10 | Solo posible una vez existe una cuenta. |
+| **H21 – Historial y gestión de notificaciones** | — | No depende de otras historias del mismo sprint. |
+| **H22 – Reproducir canciones dentro de la aplicación** | H10 | Necesita usuario autenticado. |
+| **H25 – Interacción con el contenido sin interrupciones** | H22 | Depende de la funcionalidad de reproducción. |
+| **H26 – Listar compras por filtros** | — | Independiente dentro del sprint. |
+| **H29 – Modificar información de compra** | H01, H26 | Solo puede modificarse una compra ya visualizada y listada. |
+
+**Diagrama de dependencias internas Sprint 1**
+```text
+H08 → H10 → H13
+H10 → H22 → H25
+H26 → H01 → H29
+```
+
+## Dependencias en Sprint 2
+
+**Historias incluidas:**  
+HU03, HU04, HU09, HU12, HU15, HU19, HU20, HU23, HU24, HU28, HU30
+
+| **Historia** | **Depende de (mismo sprint)** | **Justificación** |
+|---------------|-------------------------------|--------------------|
+| **HU03 – Visualizar reseñas de producto** | HU23 | Requiere acceso al producto/canción/álbum desde el cual se muestran las reseñas. |
+| **HU04 – Aplicar filtro por artista** | — | Independiente dentro del sprint (se apoya en navegación hacia artista, pero esa navegación está representada por HU23). |
+| **HU09 – Privacidad método de pago** | — | Conceptualmente depende de gestión de cuentas, pero no tiene dependencias internas en este sprint. |
+| **HU12 – Posibilidad de eliminar cuenta** | — | Depende de HU10 (otro sprint), por tanto no tiene dependencias internas en Sprint 2. |
+| **HU15 – Visualizar perfil con información personalizada** | — | Requiere datos de usuario (externos), no depende de otras HU del sprint. |
+| **HU19 – Notificar interacciones entre artistas y seguidores** | HU23, HU24 | Necesita acceso al perfil del artista y las acciones/comentarios que generan la interacción. |
+| **HU20 – Personalización de notificaciones** | HU19 | La personalización se hace sobre notificaciones que ya existan (p. ej. interacciones). |
+| **HU23 – Acceder al perfil del artista desde canción/álbum** | — | Funcionalidad base que habilita varias acciones dentro del sprint. |
+| **HU24 – Añadir comentarios dentro de canción/álbum** | HU23 | Requiere acceso al contenido (canción/álbum) desde el cual comentar. |
+| **HU28 – Visualizar información de la compra** | — | Dentro del sprint no depende de otras HU; depende de datos de compras (posible dependencia externa). |
+| **HU30 – Borrar productos de la compra** | — | Operación independiente dentro del sprint (gestión de la compra). |
+
+**Diagrama de dependencias internas Sprint 2**
+```text
+HU23 → HU03
+HU23 → HU24
+HU23 → HU19 → HU20
+```
+
+## Dependencias en Sprint 3
+
+**Historias incluidas:**  
+HU05, HU07, HU11, HU14, HU16, HU18, HU27
+
+| **Historia** | **Depende de (mismo sprint)** | **Justificación** |
+|--------------------------|--------------------------------|--------------------|
+| **HU05 – Búsquedas más recientes** | **HU07** | Las búsquedas recientes se apoyan en el sistema de filtrado por ventas para registrar las búsquedas realizadas. |
+| **HU07 – Filtrar por ventas** | — | Funcionalidad base que alimenta los filtros usados en las búsquedas. |
+| **HU11 – Editar datos personales** | — | Independiente dentro del sprint (depende de HU10 de otro sprint). |
+| **HU14 – Géneros musicales al registrarte** | — | No depende de ninguna otra historia del sprint. |
+| **HU16 – Notificar al completar acción** | — | Implementa la base del sistema de notificaciones. |
+| **HU18 – Notificar promociones y descuentos** | **HU16** | Se apoya en el sistema de notificaciones para enviar promociones y descuentos. |
+| **HU27 – Conocer estado de la compra** | — | No tiene dependencias internas en el sprint (depende de HU26 y HU28 de sprints anteriores). |
+
+**Diagrama de dependencias internas Sprint 2**
 
 ```text
-HU8  → HU9 → HU2
-HU10 → HU11 → HU15
-      → HU12
-      → HU13
-      → HU14 → HU6 → HU5
-      → HU15
-      → HU16 → HU20 → HU21
-      → HU18 → HU20 → HU21
-      → HU19 → HU20 → HU21
-      → HU22 → HU23 → HU24 → HU25
-HU1  → HU26 → HU7 → HU5
-      → HU27 → HU28 → HU29 → HU30 
+HU07 → HU05
+HU16 → HU18
+```
