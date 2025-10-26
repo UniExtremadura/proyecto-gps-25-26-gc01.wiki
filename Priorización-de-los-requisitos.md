@@ -52,7 +52,7 @@ Con las categorías de esta tabla se puede definir la prioridad de los requisito
 | HU28| Visualizar información de la compra                             | Should have    |
 | HU29| Modificar información de compra                                 | Must have     |
 | HU30|  Borrar productos de la compra                                  | Should have     |
-
+| HU31|  Pruebas y testing                                  | Must have     |
 
 [<- Volver al índice](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/%C3%8Dndice-Primera-Entrega-GPS)
 
