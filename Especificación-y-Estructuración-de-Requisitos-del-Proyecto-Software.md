@@ -24,7 +24,7 @@ A continuación se realizará un mapeo de **requisitos épicos** con su respecti
 |-----------------------------|--------------------------------|
 | RE1: El sistema debe permitir pagar en la tienda<br>| - HU1: Como usuario, me gustaría poder visualizar el contenido a comprar<br>- HU2: Como usuario, quiero ver los métodos de pago<br>- HU3: Como usuario, quiero ver reseñas de otros usuarios |
 | RE2: El sistema debe permitir buscar contenido | _- HU4: Como usuario, quiero aplicar filtros por artista<br>- HU5: Como usuario quiero acceder a búsquedas más recientes<br>- HU6: Como usuario, me gustaría poder aplicar filtros por géneros musicales<br>- HU7: Como usuario, me gustaría acceder a búsquedas en base a ventas_ |
-| RE3: El sistema debe ser seguro | _- HU8: Como usuario, me gustaría que mis credenciales no sean públicas<br>- HU9: Como usuario, me gustaría que no se filtrara información de mi método de pago aplicado_ |
+| RE3: El sistema debe ser seguro | _- HU8: Como usuario, me gustaría que mis credenciales no sean públicas<br>- HU9: Como usuario, me gustaría que no se filtrara información de mi método de pago aplicado_- HU31: Como usuario, me gustaría experimentar una experiencia fluida sin errores y fiable<br> |
 | RE4: El sistema debe gestionar usuarios | _- HU10: Como usuario, quiero poder crear mi cuenta en la aplicación<br>- HU11: Como usuario, quiero poder editar mis datos personales<br>- HU12: Como usuario, quiero poder eliminar mi cuenta si lo deseo<br>- HU13: Como administrador, quiero asignar roles para controlar permisos<br>- HU14: Como usuario, quiero establecer mis géneros musicales favoritos al registrarme<br>- HU15: Como usuario, quiero visualizar mi perfil con mi información personalizada_ |
 | RE5: El sistema debe gestionar notificaciones | _- HU16: Como usuario, quiero recibir notificaciones al completar una acción (comprar, amigos, novedades, etc.)<br>- HU17: Como usuario, quiero recibir notificaciones cuando se actualice el catálogo de productos<br>- HU18: Como usuario, quiero recibir notificaciones de promociones o descuentos a aplicar<br>- HU19: Como usuario, quiero que se notifique la interacción entre artistas y seguidores<br>- HU20: Como usuario, quiero poder personalizar qué tipos de notificaciones recibir y por qué canal<br>- HU21: Como usuario, quiero poder visualizar el historial de mis notificaciones dentro de la aplicación_ |
 | RE6: El sistema debe permitir reproducir contenido musical | _- HU22: Como usuario, quiero reproducir canciones dentro de la aplicación<br>- HU23: Como usuario, quiero acceder al perfil del artista desde una canción o álbum<br>- HU24: Como usuario, quiero dejar comentarios dentro de una canción o álbum<br>- HU25: Como usuario, quiero interactuar con el contenido sin interrupciones_ |
@@ -63,6 +63,7 @@ Seguidamente, se procede a mapear cada **historia de usuario** con su respectivo
 | HU28: Visualizar información de la compra |- CA01: Visualizar precio total de la compra.<br>- CA02: Mostrar secciones completas: - Pedido: Id, Fecha, Estado, Total. - Envío: Dirección completa. Productos: Nombre, imagen, precio, total | Media |
 | HU29: Modificar información de compra |- CA01: El usuario puede acceder a la lista de compras realizadas que aún no han sido entregadas.<br>- CA02: El usuario puede seleccionar una compra específica para modificarla.<br>- CA03: Solo se puede modificar información de compras que tengan estado “pendiente” o equivalente; compras entregadas no deben permitir modificaciones.<br>- CA04: El usuario puede cambiar atributos como dirección de entrega, cantidad de productos o fecha estimada de entrega (según los datos que se consideren editables).<br>- CA05: Una vez realizadas las modificaciones, el sistema valida que los datos sean correctos (por ejemplo, cantidades mayores a cero, dirección completa, productos existentes).<br>- CA06: El sistema confirma al usuario que la modificación ha sido realizada correctamente mediante mensaje visible o notificación.<br>- CA07: Las modificaciones quedan registradas en el historial de la compra para futuras referencias. | Media |
 | HU30: Borrar productos de la compra |- CA01: El usuario puede acceder a la compra pendiente y ver todos los productos actualmente añadidos.<br>- CA02: El usuario puede añadir uno o varios productos nuevos a la compra, seleccionando producto y cantidad.<br>- CA03: El usuario puede eliminar uno o varios productos existentes de la compra.<br>- CA04: El sistema valida que los productos añadidos existan en inventario y que la cantidad sea válida.<br>- CA05: El sistema impide que la compra quede vacía tras eliminar productos; debe mostrar advertencia si esto sucede.<br>- CA06: El precio total y el resumen de la compra se actualizan automáticamente tras añadir o eliminar productos.<br>- CA07: El sistema confirma al usuario mediante mensaje que los cambios se han guardado correctamente. | Media |
+| HU31: Testing y pruebas |- CA01: El servicio de usuarios debe pasar un set de pruebas unitarias<br>- CA02: El servicio de contenido debe pasar un set de pruebas unitarias<br>- CA03: El servicio de compras debe pasar un set de pruebas unitarias<br>- CA04: El servicio de pagos debe pasar un set de pruebas unitarias<br>- CA05: El servicio de notificaciones debe pasar un set de pruebas unitarias
 
 # Requisitos Fuera de Alcance
 
@@ -110,8 +111,14 @@ RE3: El sistema debe ser seguro
 ├── HU08: Credenciales privadas
 |   ├── CA01: Guardar la sesión creada de un usuario en Coockies o en JWT
 |   └── CA02: Almacenar en la tabla de usuarios las credenciales de cada usuario
-└── HU09: Privacidad métodos de pago
-    └── CA01: Guardar información relacionada a método de pago en sesión Coockies
+├── HU09: Privacidad métodos de pago
+|   └── CA01: Guardar información relacionada a método de pago en sesión Coockies
+└── HU31: Pruebas y testing
+    ├── CA01: El servicio de usuarios debe pasar un set de pruebas unitarias
+    ├── CA02: El servicio de contenido debe pasar un set de pruebas unitarias
+    ├── CA03: El servicio de compras debe pasar un set de pruebas unitarias
+    ├── CA04: El servicio de pagos debe pasar un set de pruebas unitarias
+    └── CA05: El servicio de notificaciones debe pasar un set de pruebas unitarias
 
 RE4: El sistema debe gestionar usuarios
 ├── HU10: Crear cuenta
