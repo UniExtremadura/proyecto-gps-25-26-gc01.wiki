@@ -7,10 +7,7 @@ Una vez realizados los diagramas Sprint, se utilizará un entorno de JIRA para c
 Una vez hecho esto, se asignarán las tareas a determinados usuarios para llevarlas a cabo, así como también se determinará la fecha de inicio y el fin de estas. El enlace al proyecto es el siguiente: https://gc01-gps-25.atlassian.net/browse/GG.
 
 Según la planificación previamente realizada, el proyecto de JIRA tendrá la siguiente estructura
-Sprint 1
+<br>Sprint 1:</br> Se llevará a cabo entre el 29 de octubre y el 5 de noviembre y consta de las siguientes historias de usuario (HU) agrupadas en función a los requisitos a implementar (GG)
+<img width="1668" height="945" alt="gc01_gps25_2025-10-26_10 08am" src="https://github.com/user-attachments/assets/823dff29-4121-49da-988e-c9d47f25af96" />
 
-Sprint 2
-Consta de 6 épicas que se llevarán a cabo entre el 6 y el 10 de noviembre
-<img width="1064" height="357" alt="image" src="https://github.com/user-attachments/assets/3404d860-ff61-4ea2-8db9-e8b490a2fb13" />
-
-Sprint 3
+ 
