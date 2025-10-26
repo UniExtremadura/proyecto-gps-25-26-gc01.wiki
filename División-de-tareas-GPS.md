@@ -17,5 +17,6 @@ Tabla con la información de reparto de tareas
 | Planificación en ProjectLibre | Álvaro        | 25/10/25            | ✅ Finalizado                     |       6 horas          | 
 | Mejora práctica | Álvaro y Joel       | 24/10/25            | ✅ Finalizado                     |       4 horas cada uno         | 
 | Mejora con feedbak práctica 1 | Álvaro | 25/10/25 | ✅ Finalizado | 3h, 20min |
+| Documentar tareas del S3 en Jira | Abdel | 26/10/25 | ❌ Finalizado | ? |
 
 ---
