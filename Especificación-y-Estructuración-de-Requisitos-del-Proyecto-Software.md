@@ -165,7 +165,7 @@ RE6: El sistema debe permitir reproducir contenido musical
 
 
 
-RE8: El sistema debe gestionar el merchandising
+RE7: El sistema debe gestionar el merchandising
 ├── HU26: Listar compras por filtros
 |   ├── CA01: Filtrar compras por campos
 |   ├── CA02: Definición de campos asociados a cada compra
