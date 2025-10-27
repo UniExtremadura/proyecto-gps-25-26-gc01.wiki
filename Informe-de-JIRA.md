@@ -53,7 +53,7 @@ Asignado a Alberto y se compone de las siguientes historias:
 H6 se realiza en el primer sprint, H4 en el segundo y H5 y H7 en el tercero.
 
 R3: Seguridad de sistema
-H8 es asignado a Javier y el resto de historias a Abdel
+H8 es asignado a Javier y el resto de historias a Alberto
 <img width="279" height="92" alt="image" src="https://github.com/user-attachments/assets/62580c53-222a-48ba-b8eb-f3a70713775e" />
 H8 se realiza en el primer sprint, H9 en el segundo y H31 en el tercero.
 
@@ -66,36 +66,15 @@ H14, H11 -->tercer sprint
 
 R5: Gestión de notificaciones
 <img width="387" height="162" alt="image" src="https://github.com/user-attachments/assets/76625db6-c682-4dfb-9ac7-41a5f2a4e622" />
-Asignado por Joel, en el sprint 1 H21, en el sprint 2 H19 y H20 y en el sprint 3 H16 y H18
+Asignado por Joel. En el sprint 1 realizará H21, en el sprint 2 H19 y H20 y en el sprint 3 H16 y H18
 
+R6: Reproducir contenido musical
+Asignado a Abdel. En el sprint 1 realizará H22 y H25 y en el sprint 2 H23 y H24
+<img width="405" height="132" alt="image" src="https://github.com/user-attachments/assets/1e27fc6d-4365-4352-98d6-3b803839784d" />
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-Javier: 
-Álvaro:
-Joel
-Alberto:
-
-
-R1:
-R2:
-R3:
-R4:
-R5:
-R6:
-R7:
-R8:
+R7:  Gestión de compras
+Asignado a Álvaro. En el sprint 1 realizará H29 y H26, en el sprint 2 H28 y H30, y en el sprint 3 H27
+<img width="439" height="161" alt="image" src="https://github.com/user-attachments/assets/01fc13e3-3ae6-469b-bd6f-332f87771e5e" />
 
 <h2>CONCLUSIONES</h2>
-
+Este proceso de planificación en JIRA ilustra una **implementación ágil y estructurada** del proyecto. La asignación clara de roles de JIRA (**ÉPICA** para requisitos, **TAREA** para Historias de Usuario y **SUBTAREA** para casos de aceptación) asegura la **trazabilidad** completa desde la visión estratégica hasta la implementación detallada. La división del trabajo en **tres Sprints** con fechas bien definidas (del 29 de octubre al 17 de noviembre) permite un **desarrollo iterativo** y predecible. Además, el **reparto equitativo y temático de las Historias de Usuario** entre los miembros del equipo (Alberto, Javier, Joel, Abdel y Álvaro) garantiza la **especialización** y la **responsabilidad individual**, facilitando un flujo de trabajo organizado y listo para la ejecución, tal como lo refleja el diagrama de flujo inicial de "To Do".
