@@ -27,9 +27,8 @@ Según la planificación previamente realizada, el proyecto de JIRA tendrá la s
 
 También es importante mencionar que dentro de las tareas también se registran las dependencias, el requisito al que pertenecen, los datos de quién es el responsable, la fecha, el tiempo, el estado de la tarea y quién es el informador (quien ha asignado esa tarea).
 
-<img width="327" height="212" alt="image" src="https://github.com/user-attachments/assets/a13b3cdb-e335-47df-9c65-757f87072824" />
-
 <img width="299" height="764" alt="image" src="https://github.com/user-attachments/assets/56452dbb-877a-4ee9-b8de-1f0948f9f675" />
+<img width="327" height="212" alt="image" src="https://github.com/user-attachments/assets/a13b3cdb-e335-47df-9c65-757f87072824" />
 
 <h2>DIAGRAMA DE FLUJO</h2>
 Puesto que el trabajo aún no ha sido inicializado, este sería el diagrama resultante hasta el momento:
