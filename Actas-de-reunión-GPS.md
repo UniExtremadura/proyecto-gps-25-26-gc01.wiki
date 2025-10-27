@@ -102,3 +102,27 @@ Abdel - Sprint 3 y Management
 
 Álvaro - ProjectLibre 
 Javier - Documentación Práctica 2
+
+
+
+# 🗓️ Sesión 5 de GPS
+- **Día:** 22 de octubre de 2025  
+
+- **Asistentes:**  
+
+    - Álvaro Mendo Martín  
+    - Joel Estrella Berrocal  
+    - Abdel Wahed Mahfoud Mouhandizi 
+    - Alberto Chamizo Barrio   
+    - Javier Costillo Palacios  
+
+- **Resumen:**  
+En esta sesión de laboratorio se ha trabajado con Git, creando varias ramas, haciendo commits en ellas... Después se ha explicado el flujo de ramas que deberá tener el proyecto. 
+##
+
+### ⭐ Puntos destacables
+- Se le ha preguntado al profesor algunas indicaciones sobre la primera entrega. Se van a tener que rehacer ciertas partes de la misma
+
+### 📌 Tareas pendientes:
+- Finalización del trabajo de Jira
+- Corrección primera entrega: Definición, priorización y viabilidad (Álvaro y Joel)
