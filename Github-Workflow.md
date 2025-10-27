@@ -13,7 +13,7 @@ Crear un buen conjunto de especificaciones ayuda a mantener un orden y sentido e
 * **hotfix/**: Ramas destinadas a aplicar correcciones urgentes directamente sobre producción. Se crean desde `master` y, una vez resuelto el problema, se fusionan tanto en `master` como en `develop` para mantener la coherencia del código.
 * **bugfix/**: Ramas orientadas a la corrección de errores detectados durante el desarrollo o las pruebas, sin afectar directamente a producción. Se crean desde `develop` y se integran de nuevo en ella una vez corregidos.
 ## 4. Para cada commit se deberá seguir una nomenclatura clara y especifica: 
-*<Tipo>[Opcional: Ámbito]: Mensaje breve*
+*[Opcional ID Jira][Tipo]: Mensaje breve*
 - Tipo puede ser:
     - feat: nueva funcionalidad
     - fix: corrección de bug
