@@ -44,36 +44,48 @@ Teniendo en cuenta los conceptos anteriormente citados, se comentó en grupo com
 
 RE1: El sistema debe permitir pagar en la tienda
 Asignado en su totalidad a Alberto y compone de las siguientes historias de usuarios:
+
 <img width="341" height="98" alt="image" src="https://github.com/user-attachments/assets/6913f3f2-6a3b-4491-aa1d-fed691f258eb" />
+
 H1 y H2 serán implementadas en el primer sprint, H3 en el segundo.
 
 RE2: Buscar contenido
 Asignado a Alberto y se compone de las siguientes historias:
+
 <img width="287" height="135" alt="image" src="https://github.com/user-attachments/assets/b025c2eb-e2a9-4bd0-a5fd-821bfdada334" />
+
 H6 se realiza en el primer sprint, H4 en el segundo y H5 y H7 en el tercero.
 
 R3: Seguridad de sistema
 H8 es asignado a Javier y el resto de historias a Alberto
+
 <img width="279" height="92" alt="image" src="https://github.com/user-attachments/assets/62580c53-222a-48ba-b8eb-f3a70713775e" />
+
 H8 se realiza en el primer sprint, H9 en el segundo y H31 en el tercero.
 
 R4: Gestión de usuarios
 Asignado a Javier y consta de las siguientes historias:
+
 <img width="429" height="194" alt="image" src="https://github.com/user-attachments/assets/f421adf0-3514-4429-a6a4-e9db0801a855" />
+
 H13, H10-->primer sprint 
 H12,H14 -->segundo sprint
 H14, H11 -->tercer sprint
 
 R5: Gestión de notificaciones
+
 <img width="387" height="162" alt="image" src="https://github.com/user-attachments/assets/76625db6-c682-4dfb-9ac7-41a5f2a4e622" />
+
 Asignado por Joel. En el sprint 1 realizará H21, en el sprint 2 H19 y H20 y en el sprint 3 H16 y H18
 
 R6: Reproducir contenido musical
 Asignado a Abdel. En el sprint 1 realizará H22 y H25 y en el sprint 2 H23 y H24
+
 <img width="405" height="132" alt="image" src="https://github.com/user-attachments/assets/1e27fc6d-4365-4352-98d6-3b803839784d" />
 
 R7:  Gestión de compras
 Asignado a Álvaro. En el sprint 1 realizará H29 y H26, en el sprint 2 H28 y H30, y en el sprint 3 H27
+
 <img width="439" height="161" alt="image" src="https://github.com/user-attachments/assets/01fc13e3-3ae6-469b-bd6f-332f87771e5e" />
 
 <h2>CONCLUSIONES</h2>
