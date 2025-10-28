@@ -99,5 +99,21 @@ Asignado a Álvaro. En el sprint 1 realizará H29 y H26, en el sprint 2 H28 y H3
 <img width="439" height="161" alt="image" src="https://github.com/user-attachments/assets/01fc13e3-3ae6-469b-bd6f-332f87771e5e" />
 <br></br>
 
+**Actividades de gestión: Todo el equipo**
+
+Estas actividades se realizarán por todo el equipo al final de cada Sprint para revisar el progreso del proyecto, si se están cumpliendo los plazos y posibles retoques en cuanto al siguiente Sprint.
+
+<img width="1517" height="210" alt="Captura de pantalla 2025-10-28 170836" src="https://github.com/user-attachments/assets/0e233207-045a-4287-bd38-11972417651c" />
+
+## ASIGNACIÓN DEL TRABAJO PARA LA SEGUNDA ENTREGA
+Para esta segunda entrega se ha repartido el trabajo de la siguiente manera
+* Álvaro : Corregir la primera entrega con las indicaciones del profesor
+* Alberto : Introducción de las actividades del primer Sprint en Jira
+* Joel : Introducción de las actividades del segundo Sprint en Jira y modificación de la wiki (Primera entrega)
+* Abdel : Introducción de las actividades del tercer Sprint y tareas de gestión (Sprint planning, retrospective y review) en Jira
+* Javier : Realización de la documentación de la segunda entrega
+
+
+
 <h2>CONCLUSIONES</h2>
 Este proceso de planificación en JIRA ilustra una implementación ágil y estructurada del proyecto. La asignación clara de roles de JIRA (ÉPICA para requisitos, TAREA para Historias de Usuario y SUBTAREA para casos de aceptación) asegura la trazabilidad completa desde la visión estratégica hasta la implementación detallada. La división del trabajo en tres Sprints con fechas bien definidas (del 29 de octubre al 17 de noviembre) permite un desarrollo iterativo y predecible. Además, el reparto equitativo y temático de las Historias de Usuario entre los miembros del equipo (Alberto, Javier, Joel, Abdel y Álvaro) garantiza la especialización y la responsabilidad individual, facilitando un flujo de trabajo organizado y listo para la ejecución, tal como lo refleja el diagrama de flujo inicial de "To Do".
