@@ -1,4 +1,3 @@
-# Github Workflow
 Este documento recoge las prácticas impuestas por el grupo C-01 para el desarrollo del proyecto asociado.
 Crear un buen conjunto de especificaciones ayuda a mantener un orden y sentido en el ciclo de vida del proyecto.
 
