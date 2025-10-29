@@ -7,7 +7,7 @@ Una vez elaborados los diagramas de Sprints, se utilizará JIRA para crear un pr
 
 * **SUBTAREA**: equivale a los criterios de aceptación de cada Historia de Usuario.
 
-Cada tarea se asignará a un usuario responsable, estableciendo fechas de inicio y fin. El proyecto está disponible en [JIRA GG](https://gc01-gps-25.atlassian.net/browse/GG.)
+Cada tarea se asignará a un usuario responsable, estableciendo fechas de inicio y fin. El proyecto está disponible en [JIRA GG](https://gc01-gps-25.atlassian.net/jira/software/projects/GG/boards/34/backlog)
 
 # Estructura del proyecto en JIRA
 ## ÉPICAS y TAREAS
