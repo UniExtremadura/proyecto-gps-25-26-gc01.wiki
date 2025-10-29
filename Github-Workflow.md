@@ -11,9 +11,11 @@ Crear un buen conjunto de especificaciones ayuda a mantener un orden y sentido e
 * **release/**: Rama destinada a la preparación de versiones estables antes del despliegue en producción. Se crea desde `develop` cuando el conjunto de funcionalidades está completo. Permite realizar pruebas finales, correcciones menores y ajustes de documentación. Tras su validación, se fusiona en `master` y en `develop`.
 * **hotfix/**: Ramas destinadas a aplicar correcciones urgentes directamente sobre producción. Se crean desde `master` y, una vez resuelto el problema, se fusionan tanto en `master` como en `develop` para mantener la coherencia del código.
 * **bugfix/**: Ramas orientadas a la corrección de errores detectados durante el desarrollo o las pruebas, sin afectar directamente a producción. Se crean desde `develop` y se integran de nuevo en ella una vez corregidos.
-### 4. Para cada commit se deberá seguir una nomenclatura clara y especifica: 
-*[Opcional ID Jira][Tipo]: Mensaje breve*
-- Tipo puede ser:
+### 4. Se usará SmartCommits con Jira:
+- Un SmartCommit no puede ser superior a una línea
+- <texto> <ISSUE_ID> <texto> #<comando> <opcional – parámetros del comando>
+- Cualquier texto entre el ID de la Issue y el comando es ignorado 
+- comando puede ser:
     - feat: nueva funcionalidad
     - fix: corrección de bug
     - docs: documentación
