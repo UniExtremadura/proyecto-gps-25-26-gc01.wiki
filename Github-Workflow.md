@@ -3,7 +3,7 @@ Crear un buen conjunto de especificaciones ayuda a mantener un orden y sentido e
 
 ### 1. Se usará la plataforma de GitHub para mantener cada uno de los repositorios y ejecutar el control de versiones.
 ### 2. Se creará un repositorio por cada servicio del proyecto. 
-- El nombre de los repositorios deberá respetar la estructura: [nombre-proyecto]_gc01-gps25_[nombre-servicio]. Por ejemplo: undersounds_gc01-gps25_content-service
+- El nombre de los repositorios deberá respetar la estructura: *[nombre-proyecto]\_gc01-gps25\_[nombre-servicio]*. Por ejemplo: undersounds\_gc01-gps25\_content-service
 ### 3. Se hará uso del workflow típico para proyectos en GitHub. Se cuenta con las siguientes ramas:
 * **master**: Rama principal para producción. Protegida de base. Solo se actualiza mediante *pull requests* revisados y aprobados.
 * **develop**: Rama de desarrollo. De esta surgen todas las ramas para implementación de *features* y se unen a ella una vez terminadas. Además podrá usar:
