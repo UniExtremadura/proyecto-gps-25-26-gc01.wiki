@@ -96,12 +96,12 @@ El profesor introdujo la práctica 2, la cual se realizará con Jira, un softwar
 
 ### 📌 Tareas pendientes:
 Realización del segunda práctica trabajando con Jira, se reparte el trabajo por Sprints:
-Alberto - Sprint 1
-Joel - Sprint 2 y retocar wiki Práctica 1
-Abdel - Sprint 3 y Management
+* Alberto - Sprint 1
+* Joel - Sprint 2 y retocar wiki Práctica 1
+* Abdel - Sprint 3 y Management
 
-Álvaro - ProjectLibre 
-Javier - Documentación Práctica 2
+* Álvaro - ProjectLibre 
+* Javier - Documentación Práctica 2
 
 
 
@@ -126,3 +126,19 @@ En esta sesión de laboratorio se ha trabajado con Git, creando varias ramas, ha
 ### 📌 Tareas pendientes:
 - Finalización del trabajo de Jira
 - Corrección primera entrega: Definición, priorización y viabilidad (Álvaro y Joel)
+
+
+# 🗓️ Sesión 6 de GPS
+- **Día:** 29 de octubre de 2025  
+
+- **Asistentes:**  
+
+    - Álvaro Mendo Martín  
+    - Joel Estrella Berrocal  
+    - Abdel Wahed Mahfoud Mouhandizi 
+    - Alberto Chamizo Barrio   
+    - Javier Costillo Palacios  
+
+- **Resumen:**  
+En esta sesión de laboratorio se ha explicado el flujo de trabajo que deberemos seguir en la segunda práctica de la asignatura. Asociando los commits de github a las tareas planificadas en Jira
+##
