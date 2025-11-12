@@ -141,4 +141,35 @@ En esta sesión de laboratorio se ha trabajado con Git, creando varias ramas, ha
 
 - **Resumen:**  
 En esta sesión de laboratorio se ha explicado el flujo de trabajo que deberemos seguir en la segunda práctica de la asignatura. Asociando los commits de github a las tareas planificadas en Jira
+
+
+# 🗓️ Sesión 7 de GPS
+- **Día:**  05 de Noviembre de 2025  
+
+- **Asistentes:**  
+
+    - Álvaro Mendo Martín  
+    - Joel Estrella Berrocal  
+    - Abdel Wahed Mahfoud Mouhandizi 
+    - Alberto Chamizo Barrio   
+    - Javier Costillo Palacios  
+
+- **Resumen:**  
+Esta semana debido a la cancelación de las clases, la reunión del equipo se hizo de forma telemática a través de discord. Se hizo el Sprint review y restrospective del primer Sprint, parte del trabajo está atrasado y no se ha realizado correctamente la subida de commits. Para el segundo sprint debe de mejorarse
+
+# 🗓️ Sesión 8 de GPS
+- **Día:**  12 de Noviembre de 2025  
+
+- **Asistentes:**  
+
+    - Álvaro Mendo Martín  
+    - Joel Estrella Berrocal  
+    - Abdel Wahed Mahfoud Mouhandizi 
+    - Alberto Chamizo Barrio   
+
+- **Resumen:**  
+Se están atravesando dificultades debido a querer agrupar los proyectos con los docker-compose y que no sea necesario desplegar todos los servicios en local. Se ha hablado con el profesor sobre este problema y se han reazilado el Sprint review y restrospective del segundo Sprint. Así como un planning del tercer Sprint, teniendo que compensar alguna tarea pendiente que ha quedado atrasada.
+
+### ⭐ Puntos destacables
+- Se debe decidir a lo largo del fin de semana si finalmente se desplegarán los proyectos en docker o en un solo equipo.
 ##
