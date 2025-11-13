@@ -235,7 +235,7 @@ H01, H02, H06, H08, H10, H13, H21, H22, H25, H26, H29
 
 | **Historia** | **Depende de (mismo sprint)** | **Justificación** |
 |---------------|-------------------------------|--------------------|
-| **H01 – Visualizar contenido de compra** | H26, H29 | Requiere que las compras puedan listarse y modificarse previamente. |
+| **H01 – Visualizar contenido de compra** | - | No depende de otras historias del sprint. |
 | **H02 – Visualizar métodos de pago** | H08 | Necesita credenciales privadas activas. |
 | **H06 – Filtros por género musical** | — | No depende de otras historias del sprint. |
 | **H08 – Credenciales privadas** | — | Base de autenticación del sistema. |
@@ -243,15 +243,19 @@ H01, H02, H06, H08, H10, H13, H21, H22, H25, H26, H29
 | **H13 – Asignar roles para controlar permisos** | H10 | Solo posible una vez existe una cuenta. |
 | **H21 – Historial y gestión de notificaciones** | — | No depende de otras historias del mismo sprint. |
 | **H22 – Reproducir canciones dentro de la aplicación** | H10 | Necesita usuario autenticado. |
-| **H25 – Interacción con el contenido sin interrupciones** | H22 | Depende de la funcionalidad de reproducción. |
+| **H25 – Interacción con el contenido sin interrupciones** | H26 | Depende de la funcionalidad de reproducción. |
 | **H26 – Listar compras por filtros** | — | Independiente dentro del sprint. |
 | **H29 – Modificar información de compra** | H01, H26 | Solo puede modificarse una compra ya visualizada y listada. |
 
 **Diagrama de dependencias internas Sprint 1**
-```text
-H08 → H10 → H13
-H10 → H22 → H25
-H26 → H01 → H29
+```mermaid
+graph TD;  
+     H01-->H29;
+     H26-->H29;
+     H08-->H02;
+     H10-->H13;
+     H10-->H22;
+     H26-->H25;
 ```
 
 ## Dependencias en Sprint 2
@@ -274,12 +278,16 @@ HU03, HU04, HU09, HU12, HU15, HU19, HU20, HU23, HU24, HU28, HU30
 | **HU30 – Borrar productos de la compra** | — | Operación independiente dentro del sprint (gestión de la compra). |
 
 **Diagrama de dependencias internas Sprint 2**
-```text
-HU23 → HU03
-HU23 → HU24
-HU23 → HU19 → HU20
-```
 
+```mermaid
+graph TD;  
+     H23-->H03;
+     H23-->H19;
+     H24-->H19;
+     H19-->H24;
+     H23-->H24;
+     H26-->H25;
+```
 ## Dependencias en Sprint 3
 
 **Historias incluidas:**  
@@ -294,10 +302,18 @@ HU05, HU07, HU11, HU14, HU16, HU18, HU27
 | **HU16 – Notificar al completar acción** | — | Implementa la base del sistema de notificaciones. |
 | **HU18 – Notificar promociones y descuentos** | **HU16** | Se apoya en el sistema de notificaciones para enviar promociones y descuentos. |
 | **HU27 – Conocer estado de la compra** | — | No tiene dependencias internas en el sprint (depende de HU26 y HU28 de sprints anteriores). |
+| **HU31 - Test de pruebas** | HU07,HU11,HU14,HU16,HU18,HU27 | Se deben completar todas las tareas del sprint 3 antes de hacer los tests. |
 
 **Diagrama de dependencias internas Sprint 2**
 
-```text
-HU07 → HU05
-HU16 → HU18
+```mermaid
+graph TD;  
+     H07-->H05;
+     H16-->H18;
+     H07-->H31;
+     H11-->H31;
+     H14-->H31;
+     H16-->H31;
+     H18-->H31;
+     H27-->H31;
 ```
