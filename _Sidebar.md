@@ -5,10 +5,10 @@
 ## 🧭 Planificación Inicial
 
 * [Home](Home)
-* [Definición de idea o producto a desarrollar](Definición de idea o producto a desarrollar)
-* [Definición de la empresa de desarrollo software y del equipo](Definición de la empresa de desarrollo software y del equipo)
-* [Identificación del modelo del proceso de desarrollo a seguir](Identificación del modelo del proceso de desarrollo a seguir)
-* [Definición del proceso de desarrollo](Definición del proceso de desarrollo)
+* [Definición de idea o producto a desarrollar](Definicion-de-idea-o-producto-a-desarrollar)
+* [Definición de la empresa de desarrollo software y del equipo](Definicion-de-la-empresa-de-desarrollo-software-y-del-equipo)
+* [Identificación del modelo del proceso de desarrollo a seguir](Identificacion-del-modelo-del-proceso-de-desarrollo-a-seguir)
+* [Definición del proceso de desarrollo](Definicion-del-proceso-de-desarrollo)
 
 ---
 
