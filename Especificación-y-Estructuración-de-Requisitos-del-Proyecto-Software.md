@@ -304,7 +304,7 @@ HU05, HU07, HU11, HU14, HU16, HU18, HU27
 | **HU27 – Conocer estado de la compra** | — | No tiene dependencias internas en el sprint (depende de HU26 y HU28 de sprints anteriores). |
 | **HU31 - Test de pruebas** | HU07,HU11,HU14,HU16,HU18,HU27 | Se deben completar todas las tareas del sprint 3 antes de hacer los tests. |
 
-**Diagrama de dependencias internas Sprint 2**
+**Diagrama de dependencias internas Sprint 3**
 
 ```mermaid
 graph TD;  
