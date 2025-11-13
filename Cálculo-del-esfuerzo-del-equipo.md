@@ -76,6 +76,6 @@ H27 - Recomendaciones sobre mejoras de rendimiento| Won’t | 0 | —
 Sumando el esfuerzo de todos los requisitos, nos da un total de 104 horas dedicadas a la implementación de lo mismo. Esto nos da un margen de 25 horas para corregir imprevistos o implementar requisitos menos prioritarios.
 
 > ¡IMPORTANTE! -> La capacidad efectiva que tiene un miembro del equipo a la semana, para ASEE+GPS, no tiene por qué completarse al 100%, pueden existir variaciones que luego se compensarán en la tarea de **TESTING**, dedicada para ser realizada en el tercer sprint.
-Además, en las horas estimadas a cada historia de usuario, se hace uso de las horas representadas en la columna **Horas implementación** en la **Tabla Horas-Esfuerzo Semanales**
+Además, para definir las horas estimadas a cada historia de usuario, se hace uso de las horas representadas en la columna **Horas implementación** en la **Tabla Horas-Esfuerzo Semanales**. Esto se debe a que para completar y cumplir con cada historia de usuario, solo se usarán horas de implementación.
 
 [<- Volver al índice](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/%C3%8Dndice-Primera-Entrega-GPS)
