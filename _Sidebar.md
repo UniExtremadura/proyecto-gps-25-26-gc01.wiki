@@ -14,10 +14,10 @@
 
 ## 📋 Requisitos y Estimación
 
-* [Especificación y Estructuración de Requisitos del Proyecto Software](Especificación y Estructuración de Requisitos del Proyecto Software)
-* [Estimación de los requisitos con Planning Pocker](Estimación de los requisitos con Planning Pocker)
-* [Cálculo del esfuerzo del equipo](Cálculo del esfuerzo del equipo)
-* [Cálculo del coste del proyecto](Cálculo del coste del proyecto)
+* [Especificación y Estructuración de Requisitos del Proyecto Software](Especificación-y-Estructuración-de-Requisitos-del-Proyecto-Software)
+* [Estimación de los requisitos con Planning Pocker](Estimación-de-los-requisitos-con-Planning-Pocker)
+* [Cálculo del esfuerzo del equipo](Cálculo-del-esfuerzo-del-equipo)
+* [Cálculo del coste del proyecto](Cálculo-del-coste-del-proyecto)
 
 ---
 
