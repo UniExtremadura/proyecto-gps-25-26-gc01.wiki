@@ -23,9 +23,9 @@
 
 ## 👥 Tareas y Seguimiento
 
-* [División de tareas ASEE](División de tareas ASEE)
-* [División de tareas GPS](División de tareas GPS)
+* [División de tareas ASEE](División-de-tareas-ASEE)
+* [División de tareas GPS](División-de-tareas-GPS)
 * [Actas de reunión ASEE](Actas-de-reunión-ASEE)
 * [Actas de reunión GPS](Actas-de-reunión-GPS)
-* [Informe de JIRA](Informe de JIRA)
-* [Github Workflow](Github Workflow)
+* [Informe de JIRA](Informe-de-JIRA)
+* [Github Workflow](Github-Workflow)
