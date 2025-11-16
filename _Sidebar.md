@@ -1,6 +1,6 @@
 # 📚 Índice de la Wiki
 
----
+ 
 
 ## 🧭 Planificación Inicial
 
@@ -12,7 +12,7 @@
 * [Definición del proceso de desarrollo](Definición-del-proceso-de-desarrollo)
 * [Team Charter](Team-Charter)
 
----
+ 
 
 ## 📋 Requisitos y Estimación
 
@@ -22,7 +22,8 @@
 * [Cálculo del esfuerzo del equipo](Cálculo-del-esfuerzo-del-equipo)
 * [Cálculo del coste del proyecto](Cálculo-del-coste-del-proyecto)
 
----
+
+## 🛠️ Proceso de desarrollo
 
 ## 👥 Tareas y Seguimiento
 
