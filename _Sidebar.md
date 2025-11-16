@@ -25,6 +25,13 @@
 
 ## 🛠️ Proceso de desarrollo
 
+* [Proceso de desarrollo](Proceso-de-desarrollo)
+* [Informes Sprint 1](Informes-Sprint-1)
+* [Informes Sprint 2](Informes-Sprint-2)
+* [Informes Sprint 3](Informes-Sprint-3)
+* [Incidencias registradas](Incidencias-registradas)
+
+
 ## 👥 Tareas y Seguimiento
 
 * [División de tareas ASEE](División-de-tareas-ASEE)
