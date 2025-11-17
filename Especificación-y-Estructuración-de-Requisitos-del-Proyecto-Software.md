@@ -28,7 +28,7 @@ A continuación se realizará un mapeo de **requisitos épicos** con su respecti
 | RE4: El sistema debe gestionar usuarios | _- HU10: Como usuario, quiero poder crear mi cuenta en la aplicación<br>- HU11: Como usuario, quiero poder editar mis datos personales<br>- HU12: Como usuario, quiero poder eliminar mi cuenta si lo deseo<br>- HU13: Como administrador, quiero asignar roles para controlar permisos<br>- HU14: Como usuario, quiero establecer mis géneros musicales favoritos al registrarme<br>- HU15: Como usuario, quiero visualizar mi perfil con mi información personalizada_ |
 | RE5: El sistema debe gestionar notificaciones | _- HU16: Como usuario, quiero recibir notificaciones al completar una acción (comprar, amigos, novedades, etc.)<br>- HU17: Como usuario, quiero recibir notificaciones cuando se actualice el catálogo de productos<br>- HU18: Como usuario, quiero recibir notificaciones de promociones o descuentos a aplicar<br>- HU19: Como usuario, quiero que se notifique la interacción entre artistas y seguidores<br>- HU20: Como usuario, quiero poder personalizar qué tipos de notificaciones recibir y por qué canal<br>- HU21: Como usuario, quiero poder visualizar el historial de mis notificaciones dentro de la aplicación_ |
 | RE6: El sistema debe permitir reproducir contenido musical | _- HU22: Como usuario, quiero reproducir canciones dentro de la aplicación<br>- HU23: Como usuario, quiero acceder al perfil del artista desde una canción o álbum<br>- HU24: Como usuario, quiero dejar comentarios dentro de una canción o álbum<br>- HU25: Como usuario, quiero interactuar con el contenido sin interrupciones_ |
-| RE7: El sistema debe gestionar compras | _- HU26: Como usuario, quiero listar las compras realizadas aplicando filtros<br>- HU27: Como usuario, quiero conocer el estado en el que se encuentra mi compra<br>- HU28: Como usuario, quiero obtener información de la compra realizada<br>- HU29: Como usuario, quiero poder modificar información de una compra pendiente<br>- HU30: Como usuario, quiero poder añadir o borrar uno o varios productos a la compra_ |
+| RE7: El sistema debe gestionar compras y consultar pagos | _- HU26: Como usuario, quiero listar las compras realizadas aplicando filtros<br>- HU27: Como usuario, quiero conocer el estado en el que se encuentra mi compra<br>- HU28: Como usuario, quiero obtener información de la compra realizada<br>- HU29: Como usuario, quiero poder modificar información de una compra pendiente<br>- HU30: Como usuario, quiero poder añadir o borrar uno o varios productos a la compra<br>- HU31: Como artista (o administrador), quiero poder consultar un listado de todos los pagos asociados a un artista específico.<br>- HU32: Como artista (o administrador), quiero poder consultar un listado ordenado de los pagos asociados a un artista específico._ |
 
 Seguidamente, se procede a mapear cada **historia de usuario** con su respectivo **criterio de aceptación** e **importacia**:
 | Historia de Usuario | Criterio de Aceptación | Importancia |
@@ -63,7 +63,9 @@ Seguidamente, se procede a mapear cada **historia de usuario** con su respectivo
 | HU28: Visualizar información de la compra |- CA01: Visualizar precio total de la compra.<br>- CA02: Mostrar secciones completas: - Pedido: Id, Fecha, Estado, Total. - Envío: Dirección completa. Productos: Nombre, imagen, precio, total | Media |
 | HU29: Modificar información de compra |- CA01: El usuario puede acceder a la lista de compras realizadas que aún no han sido entregadas.<br>- CA02: El usuario puede seleccionar una compra específica para modificarla.<br>- CA03: Solo se puede modificar información de compras que tengan estado “pendiente” o equivalente; compras entregadas no deben permitir modificaciones.<br>- CA04: El usuario puede cambiar atributos como dirección de entrega, cantidad de productos o fecha estimada de entrega (según los datos que se consideren editables).<br>- CA05: Una vez realizadas las modificaciones, el sistema valida que los datos sean correctos (por ejemplo, cantidades mayores a cero, dirección completa, productos existentes).<br>- CA06: El sistema confirma al usuario que la modificación ha sido realizada correctamente mediante mensaje visible o notificación.<br>- CA07: Las modificaciones quedan registradas en el historial de la compra para futuras referencias. | Media |
 | HU30: Borrar productos de la compra |- CA01: El usuario puede acceder a la compra pendiente y ver todos los productos actualmente añadidos.<br>- CA02: El usuario puede añadir uno o varios productos nuevos a la compra, seleccionando producto y cantidad.<br>- CA03: El usuario puede eliminar uno o varios productos existentes de la compra.<br>- CA04: El sistema valida que los productos añadidos existan en inventario y que la cantidad sea válida.<br>- CA05: El sistema impide que la compra quede vacía tras eliminar productos; debe mostrar advertencia si esto sucede.<br>- CA06: El precio total y el resumen de la compra se actualizan automáticamente tras añadir o eliminar productos.<br>- CA07: El sistema confirma al usuario mediante mensaje que los cambios se han guardado correctamente. | Media |
-| HU31: Testing y pruebas |- CA01: El servicio de usuarios debe pasar un set de pruebas unitarias<br>- CA02: El servicio de contenido debe pasar un set de pruebas unitarias<br>- CA03: El servicio de compras debe pasar un set de pruebas unitarias<br>- CA04: El servicio de pagos debe pasar un set de pruebas unitarias<br>- CA05: El servicio de notificaciones debe pasar un set de pruebas unitarias | Alta |
+| HU31: Consultar pagos por artista |- CA01: El sistema debe proveer un endpoint (`/artist/{artistId}`) que acepte un ID de artista como parámetro (PathVariable).<br>- CA02: Si el artista existe y tiene pagos asociados, el sistema debe devolver un código 200 (OK) y la lista de `PaymentDTO` correspondiente.<br>- CA03: Si el artista existe pero no tiene ningún pago asociado, el sistema debe devolver un 200 (OK) y una lista vacía.<br>- CA04: Si el ID del artista no existe (el servicio lanza `EntityNotFoundException`), el sistema debe devolver un código 404 (Not Found). | Media |
+| HU32: Consultar pagos ordenados por artista |- CA01: El sistema debe proveer un endpoint (`/artist/{artistId}/ordered`) que acepte un ID de artista.<br>- CA02: Si el artista existe, el sistema debe devolver un 200 (OK) y la lista de `PaymentDTO` ordenada según el criterio definido en el servicio (`getPaymentsByArtistOrdered`).<br>- CA03: Si el artista existe pero no tiene pagos, el sistema debe devolver un 200 (OK) y una lista vacía.<br>- CA04: Si el ID del artista no existe (el servicio lanza `EntityNotFoundException`), el sistema debe devolver un 404 (Not Found).<br>- CA05: La ordenación de los pagos debe ser consistente y verificable (p.ej., por fecha, cantidad, etc.). | Media |
+| HU33: Testing y pruebas |- CA01: El servicio de usuarios debe pasar un set de pruebas unitarias<br>- CA02: El servicio de contenido debe pasar un set de pruebas unitarias<br>- CA03: El servicio de compras debe pasar un set de pruebas unitarias<br>- CA04: El servicio de pagos debe pasar un set de pruebas unitarias<br>- CA05: El servicio de notificaciones debe pasar un set de pruebas unitarias | Alta |
 
 # Requisitos Fuera de Alcance
 
@@ -172,7 +174,7 @@ RE6: El sistema debe permitir reproducir contenido musical
 
 
 
-RE7: El sistema debe gestionar el merchandising
+RE7: El sistema debe gestionar compras
 ├── HU26: Listar compras por filtros
 |   ├── CA01: Filtrar compras por campos
 |   ├── CA02: Definición de campos asociados a cada compra
@@ -195,13 +197,25 @@ RE7: El sistema debe gestionar el merchandising
 |   ├── CA06: Confirmación de modificación correcta
 |   └── CA07: Registro de modificación
 └── HU30: Borrar productos de la compra
-    ├── CA01: Acceso a compras pendientes, no realizadas
-    ├── CA02: Añadir nuevos productos a la compra
-    ├── CA03: Eliminar productos de la compra
-    ├── CA04: Validación de productos existentes en compra
-    ├── CA05: Advertencia de compra vacía al eliminar producto
-    ├── CA06: Actualización constante de precio total y resumen de compra
-    └── CA07: Mensaje de confirmación indicando los cambios
+|   ├── CA01: Acceso a compras pendientes, no realizadas
+|   ├── CA02: Añadir nuevos productos a la compra
+|   ├── CA03: Eliminar productos de la compra
+|   ├── CA04: Validación de productos existentes en compra
+|   ├── CA05: Advertencia de compra vacía al eliminar producto
+|   ├── CA06: Actualización constante de precio total y resumen de compra
+|   └── CA07: Mensaje de confirmación indicando los cambios
+└── HU31: Consultar pagos por artista
+|   ├── CA01: El sistema debe proveer un endpoint (`/artist/{artistId}`) que acepte un ID de artista como parámetro (PathVariable)
+|   ├── CA02: Si el artista existe y tiene pagos asociados, el sistema debe devolver un código 200 (OK) y la lista de `PaymentDTO` correspondiente.
+|   ├── CA03: Si el artista existe pero no tiene ningún pago asociado, el sistema debe devolver un 200 (OK) y una lista vacía
+|   └── CA04: Si el ID del artista no existe (el servicio lanza `EntityNotFoundException`), el sistema debe devolver un código 404 (Not Found) 
+└── HU32: Consultar pagos ordenados por artista
+    ├── CA01: El sistema debe proveer un endpoint (`/artist/{artistId}/ordered`) que acepte un ID de artista.
+    ├── CA02: Si el artista existe, el sistema debe devolver un 200 (OK) y la lista de `PaymentDTO` ordenada según el criterio definido en el servicio    (`getPaymentsByArtistOrdered`).
+    ├── CA03: Si el artista existe pero no tiene pagos, el sistema debe devolver un 200 (OK) y una lista vacía.
+    ├── CA04: Si el ID del artista no existe (el servicio lanza `EntityNotFoundException`), el sistema debe devolver un código 404 (Not Found)
+    └── CA05: La ordenación de los pagos debe ser consistente y verificable (p.ej., por fecha, cantidad, etc.).
+
 ```
 
 # Importancia de la granularidad
@@ -302,7 +316,9 @@ HU05, HU07, HU11, HU14, HU16, HU18, HU27
 | **HU16 – Notificar al completar acción** | — | Implementa la base del sistema de notificaciones. |
 | **HU18 – Notificar promociones y descuentos** | **HU16** | Se apoya en el sistema de notificaciones para enviar promociones y descuentos. |
 | **HU27 – Conocer estado de la compra** | — | No tiene dependencias internas en el sprint (depende de HU26 y HU28 de sprints anteriores). |
-| **HU31 - Test de pruebas** | HU07,HU11,HU14,HU16,HU18,HU27 | Se deben completar todas las tareas del sprint 3 antes de hacer los tests. |
+| **HU31: Consultar pagos por artista** | — | No tiene dependencias internas en el sprint (depende de HU1 de sprints anteriores). |
+| **HU32: Consultar pagos ordenados por artista** | — | No tiene dependencias internas en el sprint (depende de HU1 de sprints anteriores). |
+| **HU33 - Test de pruebas** | HU07,HU11,HU14,HU16,HU18,HU27 | Se deben completar todas las tareas del sprint 3 antes de hacer los tests. |
 
 **Diagrama de dependencias internas Sprint 3**
 
