@@ -18,6 +18,6 @@ A lo largo del desarrollo de la práctica se han detectado diversas incidencias 
 En la sección [Incidencias registradas](Incidencias-registradas) se habla de ello con más detalle.
 
 ## Estructuras de commits
-Vease la sección [Estructura de Commits](Estructura-de-commits) 
+Vease la sección [Estructura de Commits](Estructuras-de-commits) 
 
 ## Ramas de repositorios
