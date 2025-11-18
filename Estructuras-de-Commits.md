@@ -3,28 +3,29 @@
 
 Para cada caso de aceptación, de los que se componen las historias de usuario, se ha realizado un commit.
 En medida de lo posible, la estructura seguida (de forma general) para nombrarlo ha sido la misma que el texto que se copia de JIRA al darle al botón de crear confirmación. Para mayor especificación, a cada commit se le añadió un comentario para describir su funcionalidad. 
+Cuando se ejecuta el comando `git log`, la información de cada commit se presenta con la siguiente estructura básica:
 
-Cuando se ejecuta git log la información de los commits se presenta con la siguiente estructura básica:
+#### 1. Hash (Identificador Único)
 
-1. Hash (Identificador Único)
-Formato: Una cadena alfanumérica larga (ej: 0a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t).
-Descripción: Es el ID único del commit. Es lo que se usa para referenciar el commit, moverte a él (checkout), o aplicar sus cambios en otro lugar.
+* **Formato:** Una cadena alfanumérica larga (ej: `0a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t`).
+* **Descripción:** Es el **ID único** del commit. Es lo que se usa para referenciar el commit, moverse a él (`checkout`), o aplicar sus cambios en otro lugar.
 
-2. Autor
-Formato: Author: Nombre del Autor <email@ejemplo.com>
-Descripción: Indica quién realizó el cambio.
+#### 2. Autor
 
-3. Fecha
-Formato: Date: Tue Oct 24 10:30:00 2023 +0100
-Descripción: El momento en que el commit fue creado y registrado.
+* **Formato:** `Author: Nombre del Autor <email@ejemplo.com>`
+* **Descripción:** Indica quién realizó el cambio.
 
-4. Mensaje (Subject)
-Formato: Una o más líneas de texto, comenzando con una línea de asunto.
+#### 3. Fecha
 
-5. Descripción:
-Línea de Asunto: Es un resumen conciso del cambio (a menudo la primera línea).
-Cuerpo del Mensaje (Opcional): Proporciona una explicación más detallada de por qué del cambio.
+* **Formato:** `Date: Tue Oct 24 10:30:00 2023 +0100`
+* **Descripción:** El momento en el que el commit fue creado y registrado.
 
+#### 4. Mensaje (Subject y Body)
+
+* **Formato:** Una o más líneas de texto, comenzando con una línea de asunto.
+* **Descripción:**
+    * **Línea de Asunto:** Es un resumen **conciso** del cambio (a menudo la primera línea).
+    * **Cuerpo del Mensaje (Opcional):** Proporciona una explicación más detallada del **por qué** del cambio.
 
 <h2>Registro de tiempo</h2>
 
