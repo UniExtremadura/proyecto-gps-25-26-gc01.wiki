@@ -18,25 +18,6 @@ A lo largo del desarrollo de la práctica se han detectado diversas incidencias 
 En la sección [Incidencias registradas](Incidencias-registradas) se habla de ello con más detalle.
 
 ## Estructuras de commits
- 
- 
- 
+Vease la sección [Estructura de Commits](Estructura-de-commits) 
 
-------
- CALIDAD DEL INFORME
- Trabajo, longitud
- Redacción
- Inclusión y análisis de informes de Jira
- Configuración de la conexión con GH
- USO DE SMARTCOMMITS Y MERGE
- Creación de ramas para cada feature/HU
- Uso de ids de las issues de Jira para identificar las ramas
- Uso de ids de las issues de Jira para identificar los commits
- Uso de un único commit por tarea
- Árbol de commits y merge correcto (uso de merge non fast forward)
- Uso de la imputación de tiempo en cada tarea
- Inclusión de comentarios en los commits
- Cambios de estados en las tareas
- Opcional (uso de pull request y ramas protegidas)
- TRABAJO DEL GRUPO
- Se han entregado las acta
+## Ramas de repositorios
