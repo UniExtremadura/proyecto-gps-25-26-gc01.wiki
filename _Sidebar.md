@@ -1,5 +1,11 @@
 # 📚 Índice de la Wiki
 
+
+## 📄 Entregas
+
+* [Índice Primera Entrega GPS](Índice-Primera-Entrega-GPS)
+* [Índice Segunda Entrega](Índice-Segunda-Entrega)
+* [Índice Tercera Entrega](Índice-de-la-tercera-entrega)
  
 
 ## 🧭 Planificación Inicial
@@ -41,9 +47,3 @@
 * [Actas de reunión GPS](Actas-de-reunión-GPS)
 * [Informe de JIRA](Informe-de-JIRA)
 * [Github Workflow](Github-Workflow)
-
-## 📄 Entregas
-
-* [Índice Primera Entrega GPS](Índice-Primera-Entrega-GPS)
-* [Índice Segunda Entrega](Índice-Segunda-Entrega)
-* [Índice Tercera Entrega](Índice-de-la-tercera-entrega)
