@@ -15,7 +15,8 @@ Los informes de Sprints se encuentran documentados en las siguientes páginas:
 
 ## Estructuras de commits
 Vease la sección [Estructura de Commits](Estructuras-de-commits) 
- 
+## Árboles de commits (1 por proyecto)
+[Diagramas de Árboles de Commits](Diagramas-de-Árboles-de-Commits) 
 ## Incidencias
 A lo largo del desarrollo de la práctica se han detectado diversas incidencias y conflictos. Algunos por malentendidos dentro del equipo, otros por falta de una planificación ideal adecuada (lo cual ha llevado a retrasos de tareas). No obstante, el equipo se ha comprometido en medida de lo posible para subsanar las incidencias, de tal modo que, si bien la planificación no ha sido exactamente como iba a ser inicialmente, el desarrollo del proceso de software se podría considerar relativamente favorable.
 En la sección [Incidencias registradas](Incidencias-registradas) se habla de ello con más detalle.
