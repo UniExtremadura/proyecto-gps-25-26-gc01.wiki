@@ -9,7 +9,7 @@ Dado que la entrega de GPS tiene de plazo para el 23 de noviembre, mientras que 
 <img width="1646" height="500" alt="image" src="https://github.com/user-attachments/assets/8a50eaab-10d0-4e91-bd5d-1a7965e5b933" />
 <img width="1650" height="492" alt="image" src="https://github.com/user-attachments/assets/8cc75f2b-7d5c-4193-9b91-0a4bc6110bb0" />
 
-<h2>Diagramas de flujo</h2>
+<h2>Diagrama de flujo</h2>
 Para este diagrama se toma como fecha inicial la fecha de inicio del tercer sprint hasta hoy (19 de noviembre). Dado que este diagrama muestra las actividades de forma global en todo el proyecto, no hay distinción entre sprint, pero sí que se puede ver como progresivamente aumentan las actividades en proceso de realización y realizadas 
 <img width="1687" height="416" alt="image" src="https://github.com/user-attachments/assets/542a8363-19b0-48b5-a1a8-e01356aa2ead" />
 
