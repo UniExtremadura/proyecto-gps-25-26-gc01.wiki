@@ -36,7 +36,9 @@
 * [Informes Sprint 2](Informes-Sprint-2)
 * [Informes Sprint 3](Informes-Sprint-3)
 * [Estructuras de Commits](Estructuras-de-Commits)
+* [Diagramas de Árboles de Commits](Diagramas-de-Árboles-de-Commits)
 * [Incidencias registradas](Incidencias-registradas)
+
 
 ## 👥 Tareas y Seguimiento
 
