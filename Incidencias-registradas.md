@@ -1,12 +1,8 @@
 <h2>Incidencias de JIRA</h2>
 
 A lo largo de la realización del proyecto han surgido una serie de imprevistos, los cuales han provocado retrasos en las actividades, aumento del alcance de trabajo, entre muchos otros problemas. Aquí algunas de las incidencias registradas:
-
-<img width="816" height="725" alt="image" src="https://github.com/user-attachments/assets/9ae8eeb3-2c42-475d-8a0a-62abd4412278" />
-
-
-<img width="791" height="713" alt="image" src="https://github.com/user-attachments/assets/6f01c251-48c8-4b18-8e2c-8f1cff2646b9" />
-
+<img width="1635" height="844" alt="image" src="https://github.com/user-attachments/assets/51b0c8d9-f161-44e8-8eb6-0cc662894c91" />
+<img width="1640" height="828" alt="image" src="https://github.com/user-attachments/assets/1843e749-6871-4735-8a55-518a14ddccd9" />
 
 <img width="830" height="781" alt="image" src="https://github.com/user-attachments/assets/1153979d-aa62-4fc9-bbdd-844809da5ba6" />
 
