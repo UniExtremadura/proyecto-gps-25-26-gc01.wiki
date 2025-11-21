@@ -11,5 +11,7 @@ Dado que la entrega de GPS tiene de plazo para el 23 de noviembre, mientras que 
 
 <h2>Diagrama de flujo</h2>
 Para este diagrama se toma como fecha inicial la fecha de inicio del tercer sprint hasta hoy (19 de noviembre). Dado que este diagrama muestra las actividades de forma global en todo el proyecto, no hay distinción entre sprint, pero sí que se puede ver como progresivamente aumentan las actividades en proceso de realización y realizadas 
-<img width="1687" height="416" alt="image" src="https://github.com/user-attachments/assets/542a8363-19b0-48b5-a1a8-e01356aa2ead" />
+<img width="1687" height="416" alt="image" src="https://github.com/user-attachments/assets/542a8363-19b0-48b5-a1a8-e01356aa2ead" />  
+
+[Volver al proceso de desarrollo](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/Proceso-de-desarrollo)
 
