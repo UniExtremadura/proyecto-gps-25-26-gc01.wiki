@@ -13,4 +13,4 @@ Son los inversos a los diagramas anteriores
 Tomando como referencia la fecha de inicio del segundo sprint hasta hoy (19 de noviembre) este sería el diagrama de flujo obtenido:
 <img width="1687" height="494" alt="image" src="https://github.com/user-attachments/assets/c616b5f9-ed8d-4bc3-8eea-bd9e43f270e5" />
 
-
+[Volver al proceso de desarrollo](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/Proceso-de-desarrollo)
