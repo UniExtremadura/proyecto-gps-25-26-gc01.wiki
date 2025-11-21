@@ -20,4 +20,6 @@ Este diagrama representa un informe del trabajo pendiente. Dado que el sprint ya
 <img width="1694" height="407" alt="image" src="https://github.com/user-attachments/assets/d4c89c40-a393-4991-923c-b6a5602dce32" />
 
 Este diagrama representa los estados de las tareas conforme avanzan los días, para este caso, el informe ha sido registrado durante el período del primer sprint. No obstante, las tareas de los sprints posteriores siguen apareciendo en morado, lo que hace que el diagrama mantenga una forma rectangular.
+
+[Volver al proceso de desarrollo](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/Proceso-de-desarrollo)
  
