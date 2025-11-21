@@ -34,3 +34,4 @@ Para facilitar la gestión y el seguimiento del tiempo dedicado a cada tarea, se
 Se intentó también hacer #close para tratar de registrar desde el commit que la tarea se finalizó, pero no fue posible registrarlo con el smart commit y se tuvo que hacer a mano desde la web de JIRA.
 
 
+[Volver al proceso de desarrollo](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/Proceso-de-desarrollo)
