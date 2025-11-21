@@ -31,6 +31,6 @@ Cuando se ejecuta el comando `git log`, la información de cada commit se presen
 
 <img width="1322" height="140" alt="image" src="https://github.com/user-attachments/assets/90d850e4-aa9b-4342-afaa-0400f6d110d6" />
 Para facilitar la gestión y el seguimiento del tiempo dedicado a cada tarea, se registra el tiempo consumido directamente en la línea de asunto o en el cuerpo del mensaje del commit cuando este se realiza desde la terminal. El formato utilizado para el registro de tiempo es: #time <horas><unidad>. Este método permite tener un registro granular del esfuerzo empleado, directamente asociado a la confirmación de código.
-Se intentó también hacer #close para tratar de registrar del commit que la tarea se finalizó, pero no fue posible hacerlo manualmente.
+Se intentó también hacer #close para tratar de registrar desde el commit que la tarea se finalizó, pero no fue posible registrarlo con el smart commit y se tuvo que hacer a mano desde la web de JIRA.
 
 
