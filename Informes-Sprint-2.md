@@ -10,7 +10,7 @@ Son los inversos a los diagramas anteriores
 <img width="1666" height="488" alt="image" src="https://github.com/user-attachments/assets/b0d9dabf-35c0-48e6-9d65-09ff2f08c038" />
 
 <h2>Diagrama de flujo acumulado </h2>
-Tomando como referencia la fecha de inicio del primer sprint hasta hoy (19 de noviembre) este sería el diagrama de flujo obtenido:
+Tomando como referencia la fecha de inicio del segundo sprint hasta hoy (19 de noviembre) este sería el diagrama de flujo obtenido:
 <img width="1687" height="494" alt="image" src="https://github.com/user-attachments/assets/c616b5f9-ed8d-4bc3-8eea-bd9e43f270e5" />
 
 
