@@ -29,3 +29,5 @@ Encargado de la gestión de usuarios
 
 ## Servicio de contenido
 <img width="712" height="910" alt="image" src="https://github.com/user-attachments/assets/0ecdac55-3c6e-4d7d-9b34-76536008604a" />
+
+[Volver al proceso de desarrollo](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/Proceso-de-desarrollo)
