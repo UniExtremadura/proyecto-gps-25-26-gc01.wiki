@@ -95,19 +95,27 @@ dependencies {
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 }
 
+Las siguientes incidencias a resolver son leves, pero muy repetitivas, pues consisten básicamente en aquellas clases que han sido importadas a las clases implementadas en el proyecto, pero no han sido utilizadas. Para resolverlas basta con revisar en el repositorio las clases indicadas por SonarCloud y borrar las líneas de los imports que aparezcan subrayadas.
 
+<img width="1573" height="701" alt="image" src="https://github.com/user-attachments/assets/4b1514a3-2e52-42e6-99aa-578835764f3f" />
 
+Otra incidencia también se da cuando el código ha sido duplicado. Esta en concreto fue detectada en la clase ArtistController.kt, puesto que existían tres funciones de obtener el artista (cada una de una forma distinta) las cuales retornaban el mismo mensaje de "Artista obtenido correctamente". Para resolver estas incidencias basta con que los mensajes dejen de ser iguales, en mi caso, he cambiado los comentarios especificando mediante qué método el artista es obtenido para cada uno de ellos.
 
+<img width="1578" height="802" alt="image" src="https://github.com/user-attachments/assets/792bc47f-1f87-46b1-97f0-760f0ec7b4af" />
 
+Y la última incidencia detectada, esta sí de categoría grave, está relacionada con la forma en la que se acceden a los datos del artista en ArtistSpecs.kt
 
+<img width="1596" height="719" alt="image" src="https://github.com/user-attachments/assets/cd69f69a-08b5-4366-a8a3-2e2d127b47bc" />
 
+La incidencia fue solventada mediante el siguiente commit:
 
+<img width="1841" height="722" alt="image" src="https://github.com/user-attachments/assets/c5dd8926-a85f-4840-b28d-464fe1856098" />
 
+<h3>SALUD DEL PROYECTO</h3>
 
+Por último, pero no menos importante, en el activity se percibe un esquema de como las incidencias detectadas se han ido resolviendo en un intervalo de tiempo que empieza con el análisis inicial hasta el último análisis realizado.
 
-
-
-
+<img width="1545" height="777" alt="image" src="https://github.com/user-attachments/assets/75011f38-a305-460e-8097-47d6e1359705" />
 
 <h3>ENLACES</h3>
 
