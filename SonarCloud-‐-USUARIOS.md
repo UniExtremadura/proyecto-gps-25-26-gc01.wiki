@@ -115,7 +115,7 @@ La incidencia fue solventada mediante el siguiente commit:
 
 Por último, pero no menos importante, en el activity se percibe un esquema de como las incidencias detectadas se han ido resolviendo en un intervalo de tiempo que empieza con el análisis inicial hasta el último análisis realizado.
 
-<img width="1545" height="777" alt="image" src="https://github.com/user-attachments/assets/75011f38-a305-460e-8097-47d6e1359705" />
+<img width="777" height="777" alt="image" src="https://github.com/user-attachments/assets/75011f38-a305-460e-8097-47d6e1359705" />
 
 <h3>ENLACES</h3>
 
