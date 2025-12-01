@@ -105,11 +105,11 @@ Otra incidencia también se da cuando el código ha sido duplicado. Esta en conc
 
 Y la última incidencia detectada, esta sí de categoría grave, está relacionada con la forma en la que se acceden a los datos del artista en ArtistSpecs.kt
 
-<img width="1596" height="719" alt="image" src="https://github.com/user-attachments/assets/cd69f69a-08b5-4366-a8a3-2e2d127b47bc" />
+<img width="796" height="719" alt="image" src="https://github.com/user-attachments/assets/cd69f69a-08b5-4366-a8a3-2e2d127b47bc" />
 
 La incidencia fue solventada mediante el siguiente commit:
 
-<img width="1841" height="722" alt="image" src="https://github.com/user-attachments/assets/c5dd8926-a85f-4840-b28d-464fe1856098" />
+<img width="920" height="722" alt="image" src="https://github.com/user-attachments/assets/c5dd8926-a85f-4840-b28d-464fe1856098" />
 
 <h3>SALUD DEL PROYECTO</h3>
 
