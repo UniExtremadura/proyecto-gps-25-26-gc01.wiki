@@ -52,3 +52,4 @@
 
 ## ✨ Análisis de Calidad con SonarCloud
 * [SonarCloud USUARIOS](SonarCloud-‐-USUARIOS)
+* [SonarCloud COMPRAS](SonarCloud---COMPRAS)
