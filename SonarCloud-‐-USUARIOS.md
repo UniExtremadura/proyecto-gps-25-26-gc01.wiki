@@ -117,6 +117,14 @@ Por último, pero no menos importante, en el activity se percibe un esquema de c
 
 <img width="777" height="777" alt="image" src="https://github.com/user-attachments/assets/75011f38-a305-460e-8097-47d6e1359705" />
 
+Historial de commits totales a lo largo del análisis de calidad:
+
+<img width="1410" height="858" alt="image" src="https://github.com/user-attachments/assets/e2925c6c-0066-441f-b9c7-1a79ac213748" />
+<img width="1410" height="879" alt="image" src="https://github.com/user-attachments/assets/2184673d-2b92-411b-a8ac-5a07cace8188" />
+<img width="1410" height="487" alt="image" src="https://github.com/user-attachments/assets/d56d5986-1c95-4941-aa01-c97b604bdd47" />
+
+
+
 <h3>ENLACES</h3>
 
 * Repositorio: https://github.com/UniExtremadura/FORK_undersounds_gps25-gc01_user-service/actions
