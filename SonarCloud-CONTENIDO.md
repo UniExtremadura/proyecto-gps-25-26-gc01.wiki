@@ -39,3 +39,5 @@ Estas últimas incidencias tienen que ver con importanciones sin uso. Se trata d
 
 ***
 # Resoluciones
+
+Primero se van a resolver los problemas 2, 3 y 4 puesto que son incidencias fácilmente solventables. Para ello 
