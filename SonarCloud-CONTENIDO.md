@@ -3,15 +3,18 @@ Una vez finalizada la fase inicial de desarrollo se procede a analizar con Sonar
 ## Análisis inicial
 <img width="1138" height="213" alt="image" src="https://github.com/user-attachments/assets/6a099a0b-5aa2-4764-aa27-afac5efa9df9" />
 
+En el primer análisis no resaltan muchas incidencias, para mejorar la comprobación se realiza un segundo análisis desde el propio IDE de Intellij y se muestran las siguientes: 
+
+<img width="907" height="326" alt="image" src="https://github.com/user-attachments/assets/b9c00eb2-4644-4cf6-911e-d90f8ab5a0a5" />
+
 ***
 
-Las incidencias encontradas tienen que ver con problemas de **Mantenibilida**, ordenados de más grave a menos son concretamente los siguientes: 
+Las incidencias encontradas tienen que ver con problemas de **Mantenibilida**, haciendo un total de 23 incidencias. Ordenadass de más grave a menos son concretamente los siguientes: 
 
 **1. Completar tarea TODO**
 
 <img width="1126" height="144" alt="image" src="https://github.com/user-attachments/assets/0a2ff5b0-eef7-45fa-8a5b-41af28d115cb" />
 <img width="1126" height="395" alt="image" src="https://github.com/user-attachments/assets/55e4e7c3-8344-4f8f-b3cf-17408e9a10bd" />
-
 
 Este método en la comunicación con el servicio de usuarios **no se ha implementado** y es URGENTE resolver el problema. 
 
@@ -37,7 +40,75 @@ En el servicio de canciones la comprobación del precio está duplicada. El mét
 
 Estas últimas incidencias tienen que ver con importanciones sin uso. Se trata de un problema menor. 
 
+**5. Indexación con Kotlin**
+
+El servicio de canciones utiliza filtros programáticos con la API de org.springframework.data.jpa.domain.Specification. SonarCloud recomineda utilizar el método de indexación con estructuras de datos.<br>
+
+Se pide pasar de esto: 
+
+<img width="892" height="170" alt="image" src="https://github.com/user-attachments/assets/56d37e7f-c68b-42b9-bcbf-087f763a1c6f" />
+
+A esto: 
+
+<img width="895" height="220" alt="image" src="https://github.com/user-attachments/assets/a3db3aa7-1f8e-4ee5-b78d-f1f492b3313b" />
+
+Este problema afecta a **12 incidencias en total**. 
+
+**6. Dependencias desorganizadas**
+
+Problemas con el orden y jerarquía de las dependencias. Problema menor fácilmente solucionable. 
+
 ***
 # Resoluciones
 
-Primero se van a resolver los problemas 2, 3 y 4 puesto que son incidencias fácilmente solventables. Para ello 
+Primero se van a resolver los problemas 2, 3 y 4 puesto que son incidencias fácilmente solventables. Para ello primero se va a instalar la extensión **SonarQube for IDE en IntelliJ**: 
+
+<img width="953" height="225" alt="image" src="https://github.com/user-attachments/assets/158ed908-9722-46fc-9cd4-9ee94b473886" />
+
+A continuación se procede a enlazar el proyecto con el IDE haciendo uso del token privado. 
+
+## Solución problema 4
+<img width="1275" height="753" alt="image" src="https://github.com/user-attachments/assets/88d3be43-4173-4924-a1d5-58ca8a4060e7" />
+
+En la imágen se pueden apreciar los imports inútiles, se eliminan y se hace un commit desde la rama /develop/maintanability
+
+<img width="997" height="161" alt="image" src="https://github.com/user-attachments/assets/0b36b85f-7c7b-4433-82ca-176688c95485" />
+
+## Solución problema 3
+En la misma rama se procede a solucionar el problema 3 con el servicio de canciones
+
+<img width="1090" height="406" alt="image" src="https://github.com/user-attachments/assets/fa2b9375-656e-4062-9744-955064ad408b" />
+
+Seguidamente se hace commit del fix. 
+
+<img width="1001" height="143" alt="image" src="https://github.com/user-attachments/assets/4b80e92e-7afa-481a-a5ef-76c7782e2089" />
+
+## Solución problema 2
+
+De la misma forma se soluciona la incidencia con la comprobación compleja de la entidad Song.
+
+<img width="1108" height="189" alt="image" src="https://github.com/user-attachments/assets/2142a2b4-243e-46b5-a546-51b1680cc1ce" />
+
+Ahora la comprobación es más idiomatica. Seguidamente se hace commit: 
+
+<img width="1002" height="132" alt="image" src="https://github.com/user-attachments/assets/0a1cdd40-5811-4ae3-84b6-528321b49a74" />
+
+## Solución problema 5 
+
+Se cambia el método get() por indexación en todos los métodos y se hace commit. En total afectará a 3 archivos.
+
+
+
+## Solución problema 6
+
+Se cambia el orden de las dependencias y se hace commit. 
+
+<img width="1000" height="101" alt="image" src="https://github.com/user-attachments/assets/44808ed0-efc2-4db6-bbdf-7c76052440bc" />
+ 
+
+***
+# Tercer análisis
+
+Antes de continuar se realiza un tercer análisis sobre el repositorio
+
+
