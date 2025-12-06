@@ -9,7 +9,7 @@ En el primer análisis no resaltan muchas incidencias, para mejorar la comprobac
 
 ***
 
-Las incidencias encontradas tienen que ver con problemas de **Mantenibilida**, haciendo un total de 23 incidencias. Ordenadass de más grave a menos son concretamente los siguientes: 
+Las incidencias encontradas tienen que ver con problemas de **Mantenibilida**, haciendo un total de 18 incidencias. Ordenadass de más grave a menos son concretamente los siguientes: 
 
 **1. Completar tarea TODO**
 
