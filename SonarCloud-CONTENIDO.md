@@ -109,6 +109,12 @@ Se cambia el orden de las dependencias y se hace commit.
 ***
 # Tercer análisis
 
-Antes de continuar se realiza un tercer análisis sobre el repositorio
+Antes de continuar se realiza un tercer análisis sobre el repositorio.
 
+<img width="930" height="282" alt="image" src="https://github.com/user-attachments/assets/b582d643-a504-4e47-aab4-0cc45ad30952" />
+
+Con los cambios ejecutados solo queda implementar la función del cliente de compras.
+
+***
+# Última incidencia
 
