@@ -55,3 +55,4 @@
 * [SonarCloud COMPRAS](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/SonarCloud-%E2%80%90-COMPRAS)
 * [SonarCloud NOTIFICACIONES](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/SonarCloud-%E2%80%90-NOTIFICACIONES)
 * [SonarCloud CONTENIDOS](https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/SonarCloud-CONTENIDO)
+* [SonarCloud PAGOS}(https://github.com/UniExtremadura/proyecto-gps-25-26-gc01/wiki/SonarCloud-%E2%80%90-PAGOS)
