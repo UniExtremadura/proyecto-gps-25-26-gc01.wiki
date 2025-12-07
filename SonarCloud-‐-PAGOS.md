@@ -2,8 +2,6 @@
 
 Para evaluar la calidad del código desarrollado en el repositorio notifications-service del grupo GC01, se ha utilizado la plataforma SonarCloud. Este servicio en la nube ofrece revisiones automáticas del código con el objetivo de identificar fallos, riesgos de seguridad y aspectos que puedan afectar a la calidad del proyecto.
 Para integrar este análisis continuo en el repositorio de notifications-service, se siguieron las indicaciones del tema 7, lo que permitió conectar SonarCloud con el proyecto y habilitar la ejecución automática de los controles de calidad.
-Se verá que hay un fallo de cobertura, el fallo de cobertura se debe a que la refactorización de System.out a Logger afecta a muchas líneas de código. Al ser un cambio puramente de infraestructura de logging y corrección de 'Code Smells', no se ha modificado la lógica de negocio, por lo que el riesgo funcional es nulo aunque la métrica de cobertura de código nuevo haya bajado.
-
 ## ANÁLISIS INICIAL
 Tras el análisis inicial, se detectan la cantidad de incidencias registradas en el repositorio de payments-service. Siendo todos los issues de mantenimiento:
 <img width="1433" height="263" alt="image" src="https://github.com/user-attachments/assets/3e3cec19-90b3-46d2-b915-50fe7c047af0" />
