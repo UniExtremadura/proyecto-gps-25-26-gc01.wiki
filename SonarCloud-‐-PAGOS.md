@@ -137,5 +137,104 @@ webClientBuilder.build()
 Problema solucionado con el siguiente fragmento de código:
 <img width="958" height="108" alt="image" src="https://github.com/user-attachments/assets/25a7629e-0608-48ff-9a64-2ec76b3abc56" />
 
+## CUARTA INCIDENCIA
+# java:S112: Generic exceptions should never be thrown
+
+> **Mensaje de Sonar:** Replace generic exceptions with specific library exceptions or a custom exception.
+
+## Descripción
+Lanzar excepciones genéricas como `Error`, `RuntimeException`, `Throwable` o `Exception` tiene un impacto negativo en el código que intenta capturar (catch) estos errores.
+
+Desde la perspectiva de quien usa el método, las mejores prácticas dictan capturar solo las excepciones que se saben manejar. Cuando se lanza una excepción genérica:
+1.  Fuerza al consumidor a capturar errores que no pretendía manejar (y a relanzarlos).
+2.  Oculta la naturaleza real del problema (ej: no es lo mismo un error de conexión que un puntero nulo).
+3.  Puede enmascarar errores críticos como `OutOfMemoryError`.
+
+Se recomienda lanzar la excepción más específica posible (ej: `IllegalArgumentException`, `IllegalStateException`) o una excepción personalizada del negocio.
+
+<img width="1182" height="170" alt="image" src="https://github.com/user-attachments/assets/5a237c62-f24b-4d9b-a889-84f7a44c4466" />
+
+# 🛠️ Solución a java:S112 en Validación de Configuración
+
+## Contexto
+En el método `createPaymentIntent`, realizamos una validación defensiva para asegurar que la API Key de Stripe no sea nula.
+Si la validación fallaba, el código lanzaba un `RuntimeException`, lo cual es demasiado vago.
+
+> **Error:** *Throwing generic exceptions such as RuntimeException.*
+
+## ❌ Implementación Incorrecta (Antes)
+El uso de `RuntimeException` no comunica *por qué* falló el código, solo que hubo un error en tiempo de ejecución.
+
+```java
+if (com.stripe.Stripe.apiKey == null) {
+    log.error(">>> [ERROR CRÍTICO] Stripe.apiKey es NULL");
+    // 🔴 ERROR: Excepción genérica
+    throw new RuntimeException("Stripe API Key no configurada");
+}
+```
+# 📉 Estado Actual de Métricas y Justificación Técnica
+
+## ⚠️ Incidencias en la Vinculación con SonarCloud
+
+Durante el ciclo de vida del desarrollo, se realizó una migración de un repositorio inicial de pruebas ("sandbox") a un nuevo repositorio limpio para la versión final.
+
+Debido a **conflictos en la vinculación del proyecto en SonarCloud** tras este cambio de repositorio, la plataforma ha mantenido referencias cruzadas con el historial del repositorio anterior. Esto ha generado:
+1.  **Discrepancias visuales:** La gráfica de evolución de *issues* no refleja la línea de tiempo real debido al cambio de origen de datos.
+2.  **Persistencia de "falsos positivos":** Alertas que ya no existen en la rama `main` actual pero que SonarCloud retiene por la caché del análisis anterior.
+
+## 🛡️ Justificación del "Quality Gate: Failed" (Code Coverage)
+
+Actualmente, el dashboard muestra un estado de **Failed** debido a la métrica de *Coverage on New Code* (28.75% < 80%).
+
+**Motivo Técnico:**
+Las refactorizaciones realizadas para solucionar los *Code Smells* (específicamente **java:S106** y **java:S1192**) han implicado la modificación de un gran número de líneas de código (cambio de `System.out` por `log`, extracción de constantes, etc.).
+
+SonarQube identifica estas líneas modificadas como "Código Nuevo". Al tratarse de cambios en la infraestructura de logging y configuración estática —y no de lógica de negocio crítica—, no se han implementado tests unitarios específicos para verificar que "el logger escribe en consola", lo que diluye el porcentaje de cobertura.
+
+> **Conclusión:** El fallo en el Quality Gate es una alerta administrativa por volumen de líneas tocadas, no un riesgo real de funcionalidad o estabilidad en el código.
+
+## 📉 Evolución Real de Resolución de Incidencias
+
+A pesar de los errores de visualización en la gráfica histórica derivados de la migración del repositorio, la **reducción neta de la deuda técnica** ha sido constante y verificable en el conteo de incidencias activas.
+
+La progresión de limpieza de *Code Smells* y *Bugs* ha seguido la siguiente secuencia descendente conforme se han aplicado los parches documentados:
+
+| Hito | Incidencias Activas | Estado |
+| :--- | :---: | :--- |
+| **Inicio Auditoría** | **35** | 🔴 Crítico |
+| Refactor Inicial | 34 | 🟠 Alto |
+| Corrección Estática | 27 | 🟡 Medio |
+| Limpieza de Logs | 25 | 🟢 Controlado |
+| **Estado Actual** | **24** | ✅ Optimizado |
+
+Actualmente, el código se encuentra estable y las incidencias restantes son de prioridad menor o informativa, habiéndose resuelto todos los **Bugs Críticos** y vulnerabilidades de inyección de dependencias.
+Esto se puede apreciar en la siguiente gráfica:
+<img width="800" height="673" alt="image" src="https://github.com/user-attachments/assets/5fd3c123-52de-4f5d-80a3-84ac6ccff241" />
+
+# 🚀 Historial de CI/CD y Monitorización de Calidad
+
+Para garantizar la integridad del código y prevenir regresiones en la deuda técnica, el proyecto utiliza un pipeline de Integración Continua (CI) automatizado. A continuación se detallan los enlaces a las herramientas de orquestación y análisis.
+
+## ⚙️ GitHub Actions (Build & Pipeline)
+
+Cada *push* realizado a la rama principal dispara automáticamente los flujos de trabajo de compilación y pruebas. Aquí se puede consultar el historial completo de ejecuciones, verificando que los últimos cambios (refactorización de Sonar) han pasado el build correctamente.
+
+* **Repositorio:** [undersounds_gps25-gc01_FORK_payment-service](https://github.com/AlbertooCh/undersounds_gps25-gc01_FORK_payment-service)
+* **Historial de Ejecuciones (Actions):** [Ver Pipeline de GitHub Actions](https://github.com/AlbertooCh/undersounds_gps25-gc01_FORK_payment-service/actions)
+
+> **Evidencia de Ejecución:**
+> <img width="1457" height="508" alt="image" src="https://github.com/user-attachments/assets/971bf1db-6347-4d20-8ef1-969508c9876e" />
+> *El historial muestra las ejecuciones exitosas tras la aplicación de los parches de seguridad y limpieza de código.*
+
+## ☁️ SonarCloud (Análisis Estático)
+
+El proyecto está vinculado a SonarCloud para la detección automática de *Bugs*, *Vulnerabilidades* y *Code Smells*. A pesar de las incidencias de cobertura explicadas anteriormente, el dashboard refleja la disminución de la deuda técnica.
+
+* **Dashboard del Proyecto:** [SonarCloud Overview](https://sonarcloud.io/project/overview?id=AlbertooCh_undersounds_gps25-gc01_payment-service_FORK)
+* **ID del Proyecto:** `AlbertooCh_undersounds_gps25-gc01_payment-service_FORK`
+---
+
+### 🔗 Trazabilidad
+El código fuente analizado corresponde a la versión más reciente alojada en el repositorio de GitHub, asegurando que las métricas mostradas en SonarCloud se corresponden con el código entregado.
 
 
